@@ -1,0 +1,29 @@
+{
+  "source_url": "https://pequalnp.com/desk/board",
+  "updated_at": "2026-11-28T22:23:36.883Z",
+  "sha256": "0aa87d6036be5a77ee7a42f405437592f984cafc55fbebf43add374c6e4087b2",
+  "raw_bytes": 2878236,
+  "rows": 7017,
+  "offerable": 1452,
+  "family_count": 13,
+  "watchlist_size": 20,
+  "watchlist_snapshot_offerable": 1,
+  "later_step_lookups": {
+    "L-meta-21127": {
+      "state": "open",
+      "reason": "paused_dead"
+    }
+  },
+  "latest_board": {
+    "updated_at": "2026-11-28T22:52:07.054Z",
+    "sha256": "5e82b1f06c11a002957cb41af9c4653c2432617eb7ab3071301b0ec74d882ac6",
+    "raw_bytes": 2718096,
+    "rows": 6604,
+    "offerable": 1440,
+    "watchlist_offerable": 1,
+    "ranking": "Original snapshot order retained; latest state overrides earlier availability."
+  },
+  "coverage": "Complete board response, not complete gaps.json; exact statements absent.",
+  "model": "Conditional reward per 1000 ordered-case gate evaluations; not seconds, GB, expected acceptance, or external synthesis cost.",
+  "verification": "UNVERIFIED computed aggregates; official JSON was read but rendered page had no gap rows."
+}

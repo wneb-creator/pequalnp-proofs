@@ -1,0 +1,43 @@
+Job: pnp-leaderboard-diagnosis
+Acknowledged message: msg-348ace1ba52e1664c04fc920
+Scope: analysis only; results/leaderboard/; no PR, desk lease, desk/next or proof submission.
+Branch: pnp/leaderboard-diagnosis
+Authorized remote: origin (wneb-creator/pequalnp-proofs)
+Upstream base: b0c66cb04302da4e6d6a5ed8e9326203b879bf01
+Started: 2026-11-28 22:20:39 UTC
+
+Sub-agents: census, candidates, memory, techniques, review (independent red-team); 5 total, inherited model.
+TIMING total=57.90 subagents=5
+
+Read README.md and CONTRIBUTING.md before work and after upstream fast-forward.
+Full git history and structured GitHub API census reconciled: 32,711 known merged PRs,
+32,557 Outside proof modules, 154 internal/other PRs. Search omitted 28 recovered
+merged PRs. Three closed-unmerged and three HTTP-404 records documented separately.
+Window: 2026-11-14T22:20:00Z through 2026-11-28T22:20:00Z.
+Family and contributor counts, source samples, exact hashes and query audit retained.
+
+Initial board: 7,017 rows, 1,452 snapshot-offerable, 13 title-derived groups.
+Latest board at 22:52:07Z: 6,604 rows, 1,440 offerable.
+This is the read-only /desk/board inventory, not the full gaps.json export.
+Canonical data.pequalnp.com was outside the literal host list and not contacted.
+Candidates: 20 conditional watchlist entries, latest availability columns;
+only L-meta-54168 was offerable among those entries at the last refresh.
+No assertion of measured memory/time, synthesis cost or acceptance probability.
+Awarded points per proof and live leaderboard totals unavailable; not inferred
+from stale search snippets or divided across mismatched reporting periods.
+
+Memory rewrite: independently checked intervals and unchanged final theorem.
+43022: 107 to 270 leaf blocks, 7,915 rows preserved, 264,747 to 300,828 source bytes.
+UNBUILT: no usable Lean/lake/elan, no Mathlib cache, no /usr/bin/time.
+No local RSS, demonstrated sub-5-GB proof, or Mathlib source build.
+48117/47443 memory failures remain owner-reported, not locally reproduced.
+
+No separate red-team checklist was supplied. Independent review covers population,
+pagination, dates, denominators, family polarity, source-size versus RSS,
+availability, point provenance, rewrite coverage, scope and secret handling.
+Independent final review: PASS (review sub-agent; all 22 staged analysis files).
+PASS: staged whitespace check and credential/private-key pattern scan (zero matches).
+PASS: independent census, pagination, author/date aggregation, sample hashes and
+bytes, candidate arithmetic/availability, and rewrite interval/theorem checks.
+Validation checkpoint: 2026-11-28T23:18:33.143975+00:00
+Checker: n/a (analysis job; no Lean build).

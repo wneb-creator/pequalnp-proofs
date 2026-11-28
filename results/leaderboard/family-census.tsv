@@ -1,0 +1,23 @@
+family	proof_modules	share_percent	median_bytes	min_bytes	max_bytes	points_per_accepted_proof	figure_status
+six_input_monotone_comparison	8287	25.4538	223806	21451	523461	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+edge_one_not_elimination	6589	20.2384	251710	12571	523679	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+R_subunit	3723	11.4353	5520	872	314474	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_meta	3535	10.8579	36475	157	524261	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+six_input_one_two_hot_upper	2667	8.1918	1280	527	5804	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_representation_upper	2217	6.8096	1471	452	87906	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_lib	872	2.6784	33497.5	460	520658	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+nested_cover_readback_bounds	832	2.5555	18171.0	978	491855	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_one_two_hot_upper	757	2.3252	1230	487	2122	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_monotone	702	2.1562	5894.0	550	524276	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_general_circuit_upper	460	1.4129	1237.0	458	91035	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+V_exact_size	354	1.0873	135836.5	1736	505412	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_circuit_lower_bound	295	0.9061	348979	6442	524258	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_pcx	287	0.8815	54155	4996	522602	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_representation_exact_or_relation	268	0.8232	24627.0	1192	474124	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_representation_lower	252	0.7740	109435.0	6596	521659	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_general_relation	115	0.3532	46927	534	458386	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_monotone_comparison	115	0.3532	46094	10349	521317	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+bipartite_representation_general	90	0.2764	38635.0	2836	521931	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_gct	82	0.2519	17433.5	233	474893	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+other_clb	57	0.1751	64607	3454	213584	NA	UNVERIFIED: git/API-derived, not public-page aggregate
+one_two_hot_lower	1	0.0031	45562	45562	45562	NA	UNVERIFIED: git/API-derived, not public-page aggregate

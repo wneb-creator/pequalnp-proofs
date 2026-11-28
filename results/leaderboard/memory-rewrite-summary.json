@@ -1,0 +1,12 @@
+{
+  "status": "UNVERIFIED_NO_LEAN_BUILD_NO_RSS_MEASUREMENT",
+  "source_sha256": "404ec476f93bd02b581caf0c7fc2c5851dea266948d483554c248619f19dc366",
+  "output_sha256": "808a735fda92fc454a7ca689e92cd5d641226df962d09a494fa4aa3fa6db10ad",
+  "source_bytes": 264747,
+  "output_bytes": 300828,
+  "original_blocks": 107,
+  "rewritten_blocks": 88,
+  "resulting_leaf_blocks": 270,
+  "maximum_leaf_rows": 32,
+  "covered_rows": 7915
+}
