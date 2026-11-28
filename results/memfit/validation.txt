@@ -1,0 +1,81 @@
+Job: pnp-memfit-analysis
+Acknowledged message: msg-46a40f571c8a7d63a09a70a5
+Scope: analysis only; no proof edits, no PR, no desk lease or desk/next call.
+Branch: pnp/memfit-analysis
+Authorized push remote: origin, wneb-creator/pequalnp-proofs
+Upstream base: c1e93bb72335aa515f97fcf8bbd10142842284cc
+Started: 2026-11-28 20:55:47 UTC
+Validation checkpoint: 2026-11-28 21:06:48 UTC (before commit/push)
+
+Sub-agents: corpus (merged-source and atlas census), baseline (tool availability and public failure evidence), features (feature analysis and reproducible artifacts), review (independent red-team validation); 4 total, inherited model.
+TIMING total=11.02 subagents=4
+
+PASS: read root CONTRIBUTING.md and README.md before work and again after upstream update.
+PASS: clean starting branch fast-forwarded to fetched upstream main; analysis paths only changed.
+PASS: exact authorized fork origin verified without displaying credentials.
+PASS: complete public inventory downloaded and parsed as an object with gaps and checked arrays.
+  Source: https://data.pequalnp.com/data/desk/gaps.json
+  updated_at: 2026-11-28T20:55:01.205Z
+  desk_read_at: 2026-11-28T20:55:01.378Z
+  Raw bytes: 18810092
+  SHA256: 3d28e3ff9a1c44f2655171e70173eb1a5e9bcfb765df01548e441aab588b29f2
+  Exact prefix + Monoton selection: 292 unique records, preserved unchanged in snapshot.json.
+  Points: all selected records have weight 50; no invented award amounts.
+PASS: every duplicate HI/LO occurrence agrees; both words are unsigned 32-bit values.
+PASS: independent truth-table calculations verified all 492 candidate/evidence rows with all-subset comparisons.
+  Checked monotonicity, minima, maximal false assignments, support, popcount, and six cofactor literal sums.
+  Separate 32-input cofactor calculation verifies the minimal-term literal identity.
+PASS: full discovered SBf-source census: 405 paths, exactly 196 six-input family proofs.
+  All 196 appear in the raw inventory checked list; all source hashes match the pinned checkout.
+  195 six-slice layouts and one ten-slice/inner layout (43706).
+  33 six-slice sources match the normalized pre-SBf prefix of 40411.
+  Prefix fingerprints do not assert equivalence of helpers after SBf.
+PASS: all 1376 observed table rows, definition-line counts, UTF-8 byte ranges, and N-function cases independently checked.
+  Missing failed/candidate generated-table sizes are NA/UNVERIFIED, not zero or transplant estimates.
+PASS: deterministic TSV check: python3 results/memfit/reproduce.py --check
+  candidates=292, known=200, certificate_tables=1376, source_hashes_verified=196.
+  Predictions: yes=79 (low confidence), no=4 (owner-reported only), unsure=209.
+  All 196 merged-source examples satisfy the empirical screen; none of the 4 reported failures does.
+  This is in-sample agreement, not independently validated memory accuracy.
+PASS: ranking points descending, offerable first for ties, then numeric gap ID.
+  Exactly 10 of the 79 predicted positives are offerable in the snapshot.
+  Top ten, all 50 points: 47066, 48069, 48089, 48117, 48553, 48717, 48825, 48827, 48831, 49449.
+PASS: complete fork branch census paginated through 465 branches; none named for the four failed gaps.
+PASS: public pages read on 2026-11-28, quoted and linked in rule.md.
+  PR 51489: merged, ACCEPTED (checker exit 0), for 43022.
+  PR 51601: merged, for 43706.
+  PR 53464: 20-minute timeout / exit 124 for another contributor's 41134 construction.
+  The public timeout is not evidence of the owner's separate reported >16 GiB memory failure.
+
+BASELINE NOT RUN / UNVERIFIED:
+  lake, lean, elan, /usr/bin/time, lean/.lake/packages, and lean/.lake/build absent.
+  Exact documented binary locations checked without traversing the home directory.
+  No Lean build attempted, so no Mathlib source build or toolchain installation occurred.
+  No peak RSS or checker wall time measured. No new candidate is memory-verified.
+  Approximate 6.5 GB budget and >16 GiB failure reports are user-provided and unverified here.
+
+RESEARCH LIMITATIONS:
+  46 numeric features examined before selecting thresholds; only 4 negative reports.
+  Historical merged proofs have unknown memory caps and several template implementations.
+  s0..s5 sizes alone do not determine combined-atlas checking cost.
+  Same exact cofactor/mask/bound can have different generated certificate sizes.
+  Raw failed generated sources/logs unavailable; numerical sizes cannot be recovered uniquely from truth table.
+  All calculated figures are UNVERIFIED as independently published measurements, but locally cross-checked.
+  The browser could not render gaps.json; direct read of the allowed public endpoint succeeded.
+
+Independent red-team data/narrative review: PASS, by review sub-agent using a separate all-subsets implementation.
+No separate red-team checklist was supplied in the brief; review covered completeness, arithmetic,
+source provenance, layout/prefix distinctions, confidence, missing-data labels, ranking, scope,
+and credential handling. Final independent staged review: PASS; exactly seven authorized
+regular analysis files, no extra files or tracked edits, whitespace check passed, and
+credential/private-key pattern scan found no matches without printing matched contents.
+
+Complete diagnostics retained under /tmp/oec/pnp-memfit-analysis/:
+  upstream-fetch.log, upstream-merge.log
+  gaps-fetch.stdout, gaps-fetch.stderr, gaps.json
+  baseline-capabilities.json, baseline-algorithm-notes.md
+  features-rule-analysis.json, features-rule-analysis.log
+  reproduce-check.stdout, reproduce-check.stderr, reproduce-final.stdout, reproduce-final.stderr
+  review-independent.py, review-independent.stdout, review-independent.stderr
+
+Checker verdict: n/a (analysis job; no local Lean check).
