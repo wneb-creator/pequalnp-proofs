@@ -1,0 +1,36 @@
+{
+  "new_table": 18369334885703273600,
+  "old_cofactor": 18212768827375091712,
+  "new_fixed": 1,
+  "old_fixed": 0,
+  "new_to_old_coordinates": [
+    3,
+    0,
+    5,
+    1,
+    4,
+    2
+  ],
+  "swaps": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "swap_codes": [
+    48,
+    49,
+    82
+  ],
+  "lean_ms_expression": "[swapRows 48,swapRows 49,swapRows 82] ++ fixRows 2 0",
+  "all_64_rows_checked": true,
+  "lean_application_template": "slice_correct (ms:=[swapRows 48,swapRows 49,swapRows 82] ++ fixRows 2 0) (by decide +kernel) (by decide +kernel) (proper_of _ (by decide +kernel)) (OLD_BOUNDS OLD_CERTIFICATE)"
+}

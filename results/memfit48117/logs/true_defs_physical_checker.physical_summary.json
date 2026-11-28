@@ -1,0 +1,11 @@
+{
+  "rss_kib": 13126676,
+  "pss_kib": 12949553,
+  "anon_kib": 6814180,
+  "file_kib": 6698319,
+  "cgroup_current_bytes": 17179869184,
+  "cgroup_anon_bytes": 7445245952,
+  "cgroup_kernel_bytes": 1052192768,
+  "min_mem_available_kib": 9290340,
+  "note": "Each sampled maximum is independent; cgroup values cover entire container, not an isolated checker scope."
+}

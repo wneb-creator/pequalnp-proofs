@@ -1,0 +1,12 @@
+{
+  "input": "/tmp/oec/pnp-memfit-48117/research/L_meta_43022.lean",
+  "input_bytes": 264747,
+  "input_sha256": "404ec476f93bd02b581caf0c7fc2c5851dea266948d483554c248619f19dc366",
+  "minimal_imports": true,
+  "output": "/tmp/oec/pnp-memfit-48117/strategy/L_meta_43022_imports.lean",
+  "output_bytes": 264845,
+  "output_sha256": "6faf8f88177525da4e5a07f2c7cf77d21ed0beeae47a7c4d302cb713491c02cf",
+  "posted_theorem_sha256": "981fa033502cbbfb990c3085e1ba096cc5c206c2a11ab63d69392079655e5658",
+  "posted_theorem_unchanged": true,
+  "within_512_kib": true
+}

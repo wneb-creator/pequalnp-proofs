@@ -1,0 +1,280 @@
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:123:53: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nrm, bit_prime, ha, hb, bit_bin, bit_neg, Bool.false_and, Bool.and_true, Bool.and_false,
+    Bool.false_or, Bool.or_false, Bool.true_or, Bool.or_true, Bool.false_eq_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:123:67: warning: This simp argument is unused:
+  Bool.false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nrm, bit_prime, ha, hb, bit_bin, bit_neg, Bool.true_and, Bool.and_true, Bool.and_false,
+    Bool.false_or, Bool.or_false, Bool.true_or, Bool.or_true, Bool.false_eq_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:123:111: warning: This simp argument is unused:
+  Bool.false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nrm, bit_prime, ha, hb, bit_bin, bit_neg, Bool.true_and, Bool.false_and, Bool.and_true,
+    Bool.and_false, Bool.or_false, Bool.true_or, Bool.or_true, Bool.false_eq_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:124:22: warning: This simp argument is unused:
+  Bool.true_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nrm, bit_prime, ha, hb, bit_bin, bit_neg, Bool.true_and, Bool.false_and, Bool.and_true,
+    Bool.and_false, Bool.false_or, Bool.or_false, Bool.or_true, Bool.false_eq_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:125:58: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hy, bit_neg, bit_prime]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:125:61: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, bit_neg, bit_prime]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:125:64: warning: This simp argument is unused:
+  bit_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, hy, bit_prime]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:125:72: warning: This simp argument is unused:
+  bit_prime
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, hy, bit_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+linting took 122ms
+linting took 125ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:463:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:463:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:464:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:464:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+type checking took 127ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:637:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [eqv]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:667:60: warning: This simp argument is unused:
+  er
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+linting took 113ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:862:47: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+linting took 110ms
+simp took 1.49s
+simp took 3s
+simp took 103ms
+simp took 170ms
+simp took 3.05s
+simp took 1.79s
+simp took 1.8s
+simp took 949ms
+simp took 909ms
+simp took 898ms
+simp took 876ms
+simp took 921ms
+simp took 864ms
+simp took 887ms
+simp took 896ms
+simp took 874ms
+simp took 869ms
+simp took 904ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1009:6: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [column, ite_true, BitVec.getLsbD_and, BitVec.getLsbD_not, i.isLt, decide_true, (correct.2 a i).1,
+    (correct.2 a i).2, hp, hn, Bool.not_false, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1320:26: warning: Variable name `raw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _raw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+simp took 180ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1474:14: warning: This simp argument is unused:
+  List.length_ofFn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+type checking took 23.9s
+type checking took 24s
+type checking took 24.2s
+type checking took 24.3s
+type checking took 24.5s
+type checking took 24.6s
+type checking took 24.8s
+type checking took 24.9s
+type checking took 25s
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1654:22: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1655:22: warning: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_true
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1708:15: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1712:15: warning: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_true
+simp took 101ms
+simp took 279ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1804:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1849:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1849:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1849:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1917:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1918:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1918:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1925:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+simp took 312ms
+simp took 261ms
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1935:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1936:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1936:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1945:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1935:99: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1936:52: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1936:109: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:1945:91: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+tactic execution of Lean.Parser.Tactic.simp took 107ms
+tactic execution of Lean.Parser.Tactic.exact took 167ms
+simp took 183ms
+tactic execution of Lean.Parser.Tactic.simp took 104ms
+simp took 306ms
+simp took 331ms
+simp took 328ms
+simp took 337ms
+simp took 313ms
+simp took 305ms
+simp took 305ms
+simp took 323ms
+simp took 347ms
+simp took 293ms
+simp took 294ms
+simp took 142ms
+simp took 141ms
+simp took 133ms
+simp took 135ms
+simp took 118ms
+simp took 138ms
+simp took 152ms
+simp took 126ms
+simp took 159ms
+simp took 136ms
+simp took 141ms
+simp took 130ms
+simp took 152ms
+simp took 126ms
+simp took 152ms
+simp took 130ms
+simp took 120ms
+simp took 135ms
+simp took 161ms
+simp took 133ms
+simp took 154ms
+simp took 132ms
+simp took 142ms
+simp took 124ms
+simp took 152ms
+simp took 132ms
+simp took 162ms
+simp took 136ms
+simp took 156ms
+simp took 114ms
+simp took 144ms
+simp took 130ms
+simp took 164ms
+simp took 142ms
+simp took 158ms
+simp took 138ms
+simp took 167ms
+tactic execution of Mathlib.Tactic.Tauto.tauto took 1.19s
+/tmp/oec/pnp-memfit-48117/strategy/baseline_prefixes/before_s0K5.lean:2137:12: warning: `List.Sublist.cons₂` has been deprecated: Use `List.Sublist.cons_cons` instead
+
+Hint: Replace the deprecated name:
+  List.Sublist.cons₂̵_̲c̲o̲n̲s̲

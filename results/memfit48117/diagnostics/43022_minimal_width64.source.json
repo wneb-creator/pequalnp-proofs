@@ -1,0 +1,19 @@
+{
+  "input": "lean/PEqualNP/Outside/L_meta_43022.lean",
+  "input_bytes": 264747,
+  "input_sha256": "404ec476f93bd02b581caf0c7fc2c5851dea266948d483554c248619f19dc366",
+  "minimal_imports": true,
+  "output": "/tmp/oec/pnp-memfit-48117/measure/43022_minimal_width64.lean",
+  "output_bytes": 262506,
+  "output_sha256": "0122c4b47cc333919158c59c87ba47536d683a9d24dd356e12e5f8e7742958af",
+  "posted_theorem_sha256": "981fa033502cbbfb990c3085e1ba096cc5c206c2a11ab63d69392079655e5658",
+  "posted_theorem_unchanged": true,
+  "six_input_width": {
+    "compacted_signature_literals": 14,
+    "hash_modulus": 2305843009213693951,
+    "hash_periodic_multiplier": 2396745,
+    "input_columns": 6,
+    "signature_bits": 64
+  },
+  "within_512_kib": true
+}

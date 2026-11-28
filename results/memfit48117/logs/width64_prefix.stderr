@@ -1,0 +1,23 @@
+cumulative profiling times:
+	attribute application 9.56ms
+	compilation (IR) 6.52ms
+	compilation (LCNF base) 107ms
+	compilation (LCNF impure) 27.6ms
+	compilation (LCNF mono) 54.3ms
+	congr simp thm 211ms
+	declTypeLinter 91.6ms
+	elaboration 1.51s
+	fix level params 11.4ms
+	instantiate metavars 76.1ms
+	interpretation 0.182ms
+	let-to-have transformation 6.57ms
+	linting 2.08s
+	module linting 0.346ms
+	parsing 302ms
+	process pre-definitions 335ms
+	share common exprs 230ms
+	simp 17.6s
+	tactic execution 4.16s
+	tacticAnalysis 189ms
+	type checking 67.4s
+	typeclass inference 2.34s

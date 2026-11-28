@@ -1,0 +1,23 @@
+{
+  "command": [
+    "node",
+    "tools/check-lean.mjs",
+    "lean/PEqualNP/Outside/L_memfit_probe.lean",
+    "/tmp/oec/pnp-memfit-48117/probe/statement.txt",
+    "check"
+  ],
+  "cwd": "/workspace/pequalnp-proofs",
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_s": 68.235,
+  "gnu_time_max_rss_kib": 13129928,
+  "sampled_tree_peak_kib": 14205044,
+  "sampled_lean_hwm_kib": 13129928,
+  "files": {
+    "stdout": "/tmp/oec/pnp-memfit-48117/probe/true_defs_physical_checker.stdout",
+    "stderr": "/tmp/oec/pnp-memfit-48117/probe/true_defs_physical_checker.stderr",
+    "time": "/tmp/oec/pnp-memfit-48117/probe/true_defs_physical_checker.time.txt",
+    "samples": "/tmp/oec/pnp-memfit-48117/probe/true_defs_physical_checker.rss.csv",
+    "result": "/tmp/oec/pnp-memfit-48117/probe/true_defs_physical_checker.json"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/tmp/oec/pnp-memfit-48117/runtime/lean-4.36.0-linux/bin/lake",
+    "env",
+    "lean",
+    "PEqualNP/Outside/L_meta_43022.lean"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_s": 309.976,
+  "gnu_time_max_rss_kib": 9139884,
+  "sampled_tree_peak_kib": 0,
+  "sampled_lean_hwm_kib": 0,
+  "files": {
+    "stdout": "/tmp/oec/pnp-memfit-48117/measure/43022_baseline.stdout",
+    "stderr": "/tmp/oec/pnp-memfit-48117/measure/43022_baseline.stderr",
+    "time": "/tmp/oec/pnp-memfit-48117/measure/43022_baseline.time.txt",
+    "samples": "/tmp/oec/pnp-memfit-48117/measure/43022_baseline.rss.csv",
+    "result": "/tmp/oec/pnp-memfit-48117/measure/43022_baseline.json"
+  }
+}

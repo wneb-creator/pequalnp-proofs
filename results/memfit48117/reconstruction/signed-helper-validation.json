@@ -1,0 +1,16 @@
+{
+  "scope": "Six concrete 48117 cofactor transfer implications, including dual transfer; old Lower bounds are hypotheses here",
+  "source_sha256": "0a456bc2725dc17a1f89cf5f5b89133f2b5ffa2a2d6bfee8a6edaf28df4c932b",
+  "signed_helpers_sha256": "99ce26ae60fca4dd915b909f29cd71a0e5c52deed2c272cb10051d3d02e215f6",
+  "threads": 1,
+  "profiler": true,
+  "signature_bits": 512,
+  "max_rss_kib": 3166376,
+  "wall_time": "0:22.11",
+  "exit_status": 0,
+  "full_logs": [
+    "/tmp/oec/pnp-memfit-48117/strategy/slice_transfer_closed_tests.stdout",
+    "/tmp/oec/pnp-memfit-48117/strategy/slice_transfer_closed_tests.stderr",
+    "/tmp/oec/pnp-memfit-48117/strategy/slice_transfer_closed_tests.time"
+  ]
+}

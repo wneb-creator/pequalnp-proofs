@@ -1,0 +1,13 @@
+GNU time runtime recovery
+Read public source page https://github.com/gnu-time/time on 2026-11-28; README says: time measures CPU resources such as time and memory.
+Original /usr/bin/time: absent.
+Binary: /tmp/oec/pnp-memfit-48117/runtime/time-dist/time
+Binary SHA256: 855f1e3561ab85aef653986dcc51392ccce50acebf29c2c6370f3f3a48c59b75
+Source distribution: https://github.com/ctfhubio/GNU-time commit f0a3d312fe5273b12a1fcc232db3fcb50783151b
+Upstream source: https://github.com/gnu-time/time v1.9 commit d0a4b03f564a282da1efa981dc806b47c94871a2
+All five files under src match upstream v1.9 byte-for-byte.
+Configure and make completed; no source patches, only generated-file mtimes adjusted to avoid autotools regeneration.
+Smoke test: 64 MiB bytearray; GNU time max RSS 71936 KiB; child getrusage self max RSS 71808 KiB; exit 0.
+Build logs time19-configure.stdout/stderr and time19-make.stdout/stderr kept beside this note.
+No saved Lean/cache located in explicit plausible /opt, /usr/local and /workspace locations. No root or HOME traversal performed.
+Use GNU time binary path above with -v -o timing.txt command arguments.

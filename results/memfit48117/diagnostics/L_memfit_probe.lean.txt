@@ -1,0 +1,4 @@
+import PEqualNP.Defs
+
+theorem PEqualNP.Outside.L_memfit_probe : True := by
+  trivial

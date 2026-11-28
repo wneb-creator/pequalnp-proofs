@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-11-28 22:22:59 UTC",
+  "base_commit": "4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc",
+  "branch": "pnp/memfit-48117",
+  "message_id": "msg-5e308bf1b9996b921bc578c8",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "memory_max_bytes": 17179869184,
+  "cpu_max": "400000 100000",
+  "sources": {
+    "lean/lean-toolchain": {
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "bytes": 25
+    },
+    "lean/lake-manifest.json": {
+      "sha256": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+      "bytes": 3155
+    },
+    "lean/PEqualNP/Outside/L_meta_40411.lean": {
+      "sha256": "ca644d4231e0a143a8bdba3ec44fdc31ec39786c1bef6ca8451904c22fda76e6",
+      "bytes": 289663
+    },
+    "lean/PEqualNP/Outside/L_meta_43022.lean": {
+      "sha256": "404ec476f93bd02b581caf0c7fc2c5851dea266948d483554c248619f19dc366",
+      "bytes": 264747
+    },
+    "tools/check-lean.mjs": {
+      "sha256": "c8fc4b209e678f76adc3cf4e988be55675ef9384e44cd388203c95c6afb68846",
+      "bytes": 15710
+    },
+    "lean/CheckLemma.lean": {
+      "sha256": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+      "bytes": 30349
+    }
+  },
+  "runtime_recovery": "No preinstalled Lean, warm Mathlib cache, prepared marker, or /usr/bin/time was present. Recovered pinned Lean release and Mathlib cache; built unmodified GNU time 1.9 from source verified against official tag. No Mathlib mathematical source was built.",
+  "time_binary": "/tmp/oec/pnp-memfit-48117/runtime/time-dist/time"
+}

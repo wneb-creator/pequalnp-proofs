@@ -1,0 +1,50 @@
+Checker resource accounting (inspected 2026-11-28)
+
+Authoritative workflow .github/workflows/authoritative.yml:
+- Lines 423-438 place checker and descendants in one systemd scope with MemoryMax.
+- Cap in KiB = max(min(MemTotal - 1572864, 6815744), MemTotal - 3145728).
+- 6815744 KiB is 6.5 GiB, approximately 6.98 decimal GB. Cap grows on larger machines.
+- Lines 440-443: 1200s + 240s per listed outside module, at most 2700s.
+- Lines 484-488: at time limit, KILL whole scope; timeout backstop at limit+60s, KILL after another30s.
+- Lines 516-528: default two CPU cores and three Lean threads. All cores only when trusted dispatch CORES=all. Reduction always two/three, 600s.
+- Lines 490-497: poll cgroup memory.peak each second. This is total charged memory of scope and descendants, not maximum single-process RSS or RSS sum.
+- MemoryMax has no MemorySwapMax companion; swapping is allowed if available.
+
+.github/scripts/memory-watch.sh:
+- Samples every 15s, reads scope memory.current and memory.peak and machine MemAvailable.
+- Does not kill at a fraction of its own cap; cap is only displayed.
+- Kills on two consecutive samples with machine available <5% total, or pressure full avg60 integer >40 and two consecutive samples available <15%.
+- Separate no-progress trigger: scope CPU usage fails to grow by 2s over 32 samples (8min).
+
+Advisory workflow lines134-140 still caps at min(MemTotal-1.5GiB,6.5GiB), two cores,1200s.
+Wrapper tools/check-lean.mjs has30min timeout for each spawnSync operation and strips caller LEAN_/LAKE_ settings; authoritative locked build threads arrive via PNP_LEAN_THREADS.
+
+Verifier minimum overhead: lean/CheckLemma.lean355 always loads complete Mathlib and PEqualNP.Defs;380 loads proof;411 loads definition base;413+417 replays project declarations. Even True incurs whole statement environment. This is a code-derived conclusion, not a benchmark yet.
+Probe source prepared: probe/PEqualNP/Outside/L_memfit_probe.lean (import Mathlib, theorem : True); statement.txt contains True. Not built or run yet.
+
+Primary accounting source read2026-11-28: https://github.com/torvalds/linux/blob/master/Documentation/admin-guide/cgroup-v2.rst
+Quote (memory.current): The total amount of memory currently being used by the cgroup and its descendants.
+Source also lists page cache, anonymous memory, kernel objects and socket buffers as charged categories; memory.peak records the maximum since creation/reset. RSS sums can double-count shared mappings while excluding unmapped cache/kernel charges, so no fixed conversion is justified.
+
+Pinned inspected repository revision: 4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc.
+Exact code citations:
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/.github/workflows/authoritative.yml#L423-L438 (scope and adaptive cap)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/.github/workflows/authoritative.yml#L440-L447 (time limit)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/.github/workflows/authoritative.yml#L478-L529 (whole-scope watchdog, peak, core/thread defaults)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/.github/workflows/advisory.yml#L128-L140 (advisory retains 6.5GiB ceiling)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/.github/scripts/memory-watch.sh#L15-L80 (sample interval, cgroup vs machine metrics, kill conditions)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/tools/check-lean.mjs#L141-L153 (environment filtering)
+- https://github.com/brilliant-hq/pequalnp-proofs/blob/4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc/lean/CheckLemma.lean#L344-L419 (whole Mathlib statement environment and replay)
+
+Difference from task brief: the brief describes a checker limit about6.5GB and20min. Current authoritative code instead uses the adaptive cgroup cap above and adds4min for each outside module; advisory still uses6.5GiB. Neither is a5GB per-process RSS limit. The user-requested under-about5GB Lean RSS experiment target remains UNCHANGED. Measurements must clearly distinguish decimalGB (KiB*1024/1e9), GiB (KiB/1048576), process RSS, and cgroup charged memory. Pipeline equivalence cannot be inferred from an unisolated RSS sample sum alone.
+
+Diagnostic True probe results (not proofs of L-meta-48117):
+true_checker: return=-15; stopped=tree_rss_limit; wall=51.932s; GNUtime maxRSS=NoneKiB; sampled Lean/verifier HWM=11763676KiB; sampled RSS sum=12600244KiB.
+true_defs_checker: return=-15; stopped=tree_rss_limit; wall=35.772s; GNUtime maxRSS=NoneKiB; sampled Lean/verifier HWM=11504844KiB; sampled RSS sum=12612504KiB.
+true_defs_physical_checker: return=0; stopped=None; wall=68.235s; GNUtime maxRSS=13129928KiB; sampled Lean/verifier HWM=13129928KiB; sampled RSS sum=14205044KiB.
+First probe source imports Mathlib; second/third source imports only PEqualNP.Defs. Both prove True by trivial.
+The first two runs were stopped by our local12GiB sampled-RSS-sum guard; no checker verdict, no claim they reached pipeline cap. GNUtime does not emit final statistics when it is terminated with the child process group, so those peak figures are censored sample lower bounds.
+Third rerun raised local RSS guard to36GiB and separately sampled smaps_rollup and machine/cgroup counters every~1s. Stop conditions: container anon+kernel>12GiB or machine MemAvailable<2GiB. Neither fired. Real repo checker ACCEPTED(check), axioms[],1715 re-checked constants, GNUtime wall68.04s and maxRSS13129928KiB (12.521675GiB,13.445046272decimalGB).
+The probe demonstrates substantial fixed verifier overhead in this recovered runtime. It is not proof that another memory/swap/runner configuration cannot lower resident pages, nor a48117 success.
+Probe runs used available5-core CPU affinity, same local wrapper as other measurements. This differs from pipeline default2-core affinity; wrapper build queue defaults3 Lean threads. No isolated checker cgroup was created, so cgroup current samples are whole-container context, not pipeline-comparable peaks.
+Temporary lean/PEqualNP/Outside/L_memfit_probe.lean was removed after all runs; scratch sources and full logs retained.

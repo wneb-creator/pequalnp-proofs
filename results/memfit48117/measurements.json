@@ -1,0 +1,50 @@
+{
+  "units": "GNU time Linux KiB; decimal GB = KiB*1024/1e9; GiB = KiB/1048576",
+  "runs": [
+    {
+      "variant": "43022_baseline",
+      "scope": "43022 full proof, direct Lean",
+      "peak_rss_kib": 9139884,
+      "peak_rss_GB": 9.359241216,
+      "peak_rss_GiB": 8.716472625732422,
+      "wall_seconds": 309.78,
+      "exit_status": 0,
+      "time_log": "logs/43022_baseline.time.txt"
+    },
+    {
+      "variant": "43022_minimal_imports",
+      "scope": "43022 full proof, direct Lean",
+      "peak_rss_kib": 4756408,
+      "peak_rss_GB": 4.870561792,
+      "peak_rss_GiB": 4.536064147949219,
+      "wall_seconds": 314.99,
+      "exit_status": 0,
+      "time_log": "logs/43022_minimal_imports.time.txt"
+    },
+    {
+      "variant": "43022_width64",
+      "scope": "43022 full proof, direct Lean",
+      "peak_rss_kib": 4912544,
+      "peak_rss_GB": 5.030445056,
+      "peak_rss_GiB": 4.684967041015625,
+      "wall_seconds": 323.04,
+      "exit_status": 0,
+      "time_log": "logs/43022_width64.time.txt"
+    },
+    {
+      "variant": "true_defs_physical_checker",
+      "scope": "True diagnostic, real repository checker",
+      "peak_rss_kib": 13129928,
+      "peak_rss_GB": 13.445046272,
+      "peak_rss_GiB": 12.521675109863281,
+      "wall_seconds": 68.04,
+      "exit_status": 0,
+      "time_log": "logs/true_defs_physical_checker.time.txt"
+    }
+  ],
+  "notes": [
+    "43022_width64 completed with GNU time exit 0, but environment interruption prevented harness JSON finalization.",
+    "Baseline process-tree samples unavailable; zero sample fields do not mean zero memory. GNU time statistics are valid.",
+    "Direct Lean compilation is not the independent repository checker. The only completed real-checker run proves True."
+  ]
+}

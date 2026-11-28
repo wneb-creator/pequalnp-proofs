@@ -1,0 +1,7 @@
+{
+  "chunk12_preserves_final_declaration": true,
+  "slices_preserves_final_declaration": true,
+  "width64_preserves_final_declaration": true,
+  "slice_helper_collision_refused": true,
+  "oversize_refused_before_write": true
+}

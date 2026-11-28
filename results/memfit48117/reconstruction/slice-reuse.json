@@ -1,0 +1,4512 @@
+{
+  "target_hex": "0xfee8eac8f8e88880",
+  "templates_examined": 405,
+  "matches": [
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_16303.lean",
+        "source_sha256": "71bef96a10adbbc42187878fb4e2c6f418f50f531a622ea306c2ea0f0e6ccee3",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xee88aa00aa880000",
+        "q_new_to_old": [
+          2,
+          3,
+          0,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32,
+          49
+        ],
+        "lean_moves": "[swapRows 32,swapRows 49] ++ fixRows 1 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_15191.lean",
+        "source_sha256": "2722fe34bd36259132110e8a78c426aaa7f924dd3f9ae83acbbf7b880958d821",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xe8a0c080e8a0c080",
+        "q_new_to_old": [
+          5,
+          0,
+          2,
+          3,
+          1,
+          4
+        ],
+        "swap_codes": [
+          80,
+          81,
+          84
+        ],
+        "lean_moves": "[swapRows 80,swapRows 81,swapRows 84] ++ fixRows 1 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_15403.lean",
+        "source_sha256": "515bdb924f65c5897d525638e983413adfcac0b92a1e6c8d1713be4342b201e0",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xea88a000ea88a000",
+        "q_new_to_old": [
+          5,
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "swap_codes": [
+          80,
+          49,
+          82
+        ],
+        "lean_moves": "[swapRows 80,swapRows 49,swapRows 82] ++ fixRows 1 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_16309.lean",
+        "source_sha256": "399d9f5699a7d347ee6fbbf09a0bb462c55f54cf6bedcec7b42579233cea853a",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xee88aa00cc008800",
+        "q_new_to_old": [
+          2,
+          0,
+          3,
+          4,
+          1,
+          5
+        ],
+        "swap_codes": [
+          32,
+          33,
+          50,
+          67
+        ],
+        "lean_moves": "[swapRows 32,swapRows 33,swapRows 50,swapRows 67] ++ fixRows 1 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30324.lean",
+        "source_sha256": "ded7c48e26d4d0e4e4cd9f3cb62009456e4218755ff5957239d467d86f558c7e",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30328.lean",
+        "source_sha256": "df04ebcbf8a7558e752ee3d93d6fc8c975c4e61a01fd29d1141e915d99163eea",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32774.lean",
+        "source_sha256": "afdbe20f853968d782890a4ee4b102242307fc3e824e67a0f77d5fbf93f29c38",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32800.lean",
+        "source_sha256": "446e2398c7bab7fdbac1655202835a3f1333f03bf845d665c0603df40bd94a79",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32882.lean",
+        "source_sha256": "cce6d14d254aba93607da7ca0733c68ddb21a716d370b00cfd151babbfae8f8d",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32884.lean",
+        "source_sha256": "b121997f6149d3bbf4b73d9695fa6c68e496fb948cac4ad6ec130a4547236b01",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33088.lean",
+        "source_sha256": "4a033e3c26ad8d21b77a420c467ca8fff4a9e59a879b6f4c6e803d4bbc145041",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33278.lean",
+        "source_sha256": "8f732a4f6ac0ccf57605b63e3aa7976a8fe5f9a3f6b3914196f443e0638ab6c7",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33932.lean",
+        "source_sha256": "b2d534ae8dd5f8123abb9dd49c0a7561f4bea908c5f722612559347845d3b361",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34066.lean",
+        "source_sha256": "8aa068d25fd2752137e006f2efea1d734e185e4823151aa8f0f3bc9ab551d99a",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34158.lean",
+        "source_sha256": "d96fc6e146d91b071ac5a5fe8fa431f0e00588860f39f06de23f4a7f699c125c",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34558.lean",
+        "source_sha256": "a2df9e3d84f300184b7db6505e0ac646006ce3bbeb8c397049cfe943cfaf5417",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34592.lean",
+        "source_sha256": "ba0977704818d15b7561aebd80140be8b98bcc1f1e34d1e6e43a6f0d13fef815",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34622.lean",
+        "source_sha256": "85a0aed436c24291b30580fae28e3131104a77f3796ad77a57320de4042bde3b",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34652.lean",
+        "source_sha256": "f91591fe98c0d36d648495b494318dfd2b4603dc04d6473da080058d4c8fcdeb",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_35592.lean",
+        "source_sha256": "24c9923bad7d553ff7f3b690a70e658fdfc116aabad8024e9c4922500efbf9d4",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeaaeeeeee88",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_17095.lean",
+        "source_sha256": "7918a593dab25db0e763cb06341822ca5bcd3097d39940aaedc1b5388d12627c",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfeeefeeefce8fce8",
+        "q_new_to_old": [
+          4,
+          2,
+          1,
+          3,
+          0,
+          5
+        ],
+        "swap_codes": [
+          64,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_17095.lean",
+        "source_sha256": "7918a593dab25db0e763cb06341822ca5bcd3097d39940aaedc1b5388d12627c",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefafce8fefafce8",
+        "q_new_to_old": [
+          5,
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        "swap_codes": [
+          80,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30324.lean",
+        "source_sha256": "ded7c48e26d4d0e4e4cd9f3cb62009456e4218755ff5957239d467d86f558c7e",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30328.lean",
+        "source_sha256": "df04ebcbf8a7558e752ee3d93d6fc8c975c4e61a01fd29d1141e915d99163eea",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30474.lean",
+        "source_sha256": "f10e60dc9267b32298333447f2e57f90e6427fd77db4db3b367e1270758d3023",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfeeefeeefce8fce8",
+        "q_new_to_old": [
+          4,
+          2,
+          1,
+          3,
+          0,
+          5
+        ],
+        "swap_codes": [
+          64,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30474.lean",
+        "source_sha256": "f10e60dc9267b32298333447f2e57f90e6427fd77db4db3b367e1270758d3023",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefafce8fefafce8",
+        "q_new_to_old": [
+          5,
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        "swap_codes": [
+          80,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32774.lean",
+        "source_sha256": "afdbe20f853968d782890a4ee4b102242307fc3e824e67a0f77d5fbf93f29c38",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32800.lean",
+        "source_sha256": "446e2398c7bab7fdbac1655202835a3f1333f03bf845d665c0603df40bd94a79",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32882.lean",
+        "source_sha256": "cce6d14d254aba93607da7ca0733c68ddb21a716d370b00cfd151babbfae8f8d",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_32884.lean",
+        "source_sha256": "b121997f6149d3bbf4b73d9695fa6c68e496fb948cac4ad6ec130a4547236b01",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33088.lean",
+        "source_sha256": "4a033e3c26ad8d21b77a420c467ca8fff4a9e59a879b6f4c6e803d4bbc145041",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33278.lean",
+        "source_sha256": "8f732a4f6ac0ccf57605b63e3aa7976a8fe5f9a3f6b3914196f443e0638ab6c7",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33461.lean",
+        "source_sha256": "77b68088cbe676695fec3b23af3edbecb60533ee7f729c60f95b03630c00c7cc",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeecceeeeee88",
+        "q_new_to_old": [
+          2,
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33706.lean",
+        "source_sha256": "9cf7e957c257838b8d96a2e649198407b24b9ede22f97ec0601d652a5990d72d",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfffff8f8fafae8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33840.lean",
+        "source_sha256": "916e829f86f0e32129ab37e1ca97e2211efc9e05cb0572a2138978829ac5da54",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeecceeeeee88",
+        "q_new_to_old": [
+          2,
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33848.lean",
+        "source_sha256": "a8e805efa3953e25475970b8e2842a59e4455a8756004acbcec06698fad9be58",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfffff8f8fafae8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33912.lean",
+        "source_sha256": "9d8958c2c30e9f6deabd2267f0c38fc927c3f586c5b272e132a0e2055cc58d22",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeecceeeeee88",
+        "q_new_to_old": [
+          2,
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          32,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33932.lean",
+        "source_sha256": "b2d534ae8dd5f8123abb9dd49c0a7561f4bea908c5f722612559347845d3b361",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34066.lean",
+        "source_sha256": "8aa068d25fd2752137e006f2efea1d734e185e4823151aa8f0f3bc9ab551d99a",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34158.lean",
+        "source_sha256": "d96fc6e146d91b071ac5a5fe8fa431f0e00588860f39f06de23f4a7f699c125c",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34558.lean",
+        "source_sha256": "a2df9e3d84f300184b7db6505e0ac646006ce3bbeb8c397049cfe943cfaf5417",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34592.lean",
+        "source_sha256": "ba0977704818d15b7561aebd80140be8b98bcc1f1e34d1e6e43a6f0d13fef815",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34606.lean",
+        "source_sha256": "06b26a52c0d95a75364d209e5442dfd22d7c3e2619fd013c4c4edaa02320edcc",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfffff8f8fafae8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34622.lean",
+        "source_sha256": "85a0aed436c24291b30580fae28e3131104a77f3796ad77a57320de4042bde3b",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34652.lean",
+        "source_sha256": "f91591fe98c0d36d648495b494318dfd2b4603dc04d6473da080058d4c8fcdeb",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_35592.lean",
+        "source_sha256": "24c9923bad7d553ff7f3b690a70e658fdfc116aabad8024e9c4922500efbf9d4",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeaeeeee8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_36150.lean",
+        "source_sha256": "d08958502edbcd46c42cb0b8037bc30a3b61d03ea59fa57065be3cc8a25f2505",
+        "old_slice": 1,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfffffaaafafafaa0",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          16,
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_11285.lean",
+        "source_sha256": "4e374ed97197a446a0dd7ac2ea5fa0019cca7b98cd7a05135c566cf6a9d22121",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_11876.lean",
+        "source_sha256": "72c6ca7a72d2933816ec59a11999dd637d54fc7e49e553d24bc0f7b1bba29d5b",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_11894.lean",
+        "source_sha256": "dbe03c239f4492c419e42ca3e5192b41eb21493009ffb9d882c13c29b4d4d427",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_14978.lean",
+        "source_sha256": "a09ff13940e331db95959200628a53adb462648b6b73005cde10c029bbd6f817",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26133.lean",
+        "source_sha256": "6c9c87f0209892b8ab44c6d5798cc3d871ec04a69c1e1e608c7ea488fd2e574f",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26135.lean",
+        "source_sha256": "0337aba405739b4f29ee2fc07468af3e506b0c3806f732938a004dfd658c7949",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26141.lean",
+        "source_sha256": "27e009280fbf0f9901df0ea571b573157d69b45599bcaacf7f8dd620cf6e9d55",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26191.lean",
+        "source_sha256": "b54ec0c4335b420417ffdfa2ecdfdf4491245fcc4a986801ab53165eb3971f06",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26211.lean",
+        "source_sha256": "acb6e5016205fb713436b6982f5d07fe7b6dc5898fcb1c072d9f5fa63e2b7dd6",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26217.lean",
+        "source_sha256": "f143781e1e37fc2c803337d40997da4b9e58d7c25ee67223d86c531c27c4fe52",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26233.lean",
+        "source_sha256": "c3d9931593fd2bfa9baedd2d15c129bb1800a57d8c8db5561ef26ad08fc6508b",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26237.lean",
+        "source_sha256": "fb4c73466702be2d146283ca81fc77866005592fe7d4c40abbd6500c3481153e",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26247.lean",
+        "source_sha256": "e5edeae72ab1a8972595a84c174b0a1a086f293810f698543d3e41869a348ed1",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26273.lean",
+        "source_sha256": "b6a666bd2f6d975906bd7e0d81e2484429f0db0fc39c092854ef5290bd5e6b0b",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26345.lean",
+        "source_sha256": "ebf4ccd236a4c4dffe275b936f4c30a56bc9211e39700356a903f1f86b512e7b",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26347.lean",
+        "source_sha256": "9a40240e8231cfe06c5498f46d6a5a3e4fecd4175ff9184bc7029d590391dc60",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26359.lean",
+        "source_sha256": "710762e26d001f1637bb19117ad04d734da41e2a0855391b4bfa02edfcabddf7",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26412.lean",
+        "source_sha256": "67e9d23e975f6cb32a8e39508cc048890f07fa591337d112b074b7729f3176d2",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26422.lean",
+        "source_sha256": "b5628eafb865e7bdc7e7be07f85098c806e588779785b3f07fea45454cca87c6",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26426.lean",
+        "source_sha256": "e15d93798c1565aa3e73604f089ad7565781ea72d868a6c50e68dd5f48547d72",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26438.lean",
+        "source_sha256": "abaef481ccfb631188cc9f7b4671956c0ccb55ed9ab4de7aac2191daba46e651",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26440.lean",
+        "source_sha256": "50b2d0c40ea7793b6278c5e29a9fd0b08f09dd6285f6ba99191841ed0055bf51",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26450.lean",
+        "source_sha256": "47f44891300575d9508d1949ec6ec216ae3c4281d1829531dd4fda07db5f554b",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26466.lean",
+        "source_sha256": "17146e88e5824600f4debe7035dee97bfff0df3722bf25a53bc59def116ac970",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26484.lean",
+        "source_sha256": "57284f17e4eb6b05cc25975167782958689c2611b70f98cbcaeb09a7eb3e1ab7",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26506.lean",
+        "source_sha256": "7bfd59a0190e07093a39107e520f59bc9999bf7a227b4abd75b38cbca3fd3586",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26528.lean",
+        "source_sha256": "61458f8232d055cfde6f7cf3cc6627e4a313c488925874deb7dfa9445aae3757",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26530.lean",
+        "source_sha256": "403d7af4819441c98f8438836976bcb119c500659be2e49cc2d0a24536e84c4f",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26536.lean",
+        "source_sha256": "da7252c4e32c8cb13128ec92ca0c8dd707cddebad51d22764a751f59ce98f610",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefefcfcfafae8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26536.lean",
+        "source_sha256": "da7252c4e32c8cb13128ec92ca0c8dd707cddebad51d22764a751f59ce98f610",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfefcfefceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          3,
+          2,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26536.lean",
+        "source_sha256": "da7252c4e32c8cb13128ec92ca0c8dd707cddebad51d22764a751f59ce98f610",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26965.lean",
+        "source_sha256": "2c2a1edc13479a79ac555367eea0d74bee6cf3a3f386fbf340aa0435b4d79b92",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_27819.lean",
+        "source_sha256": "646ab0f84d69a2d9726dcb704123c08634026fe6124425204ce5867607cfdca0",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_28023.lean",
+        "source_sha256": "d68c97cb03cb5a97a3ddae99f3c2d29380dcf3b718cb86476d50846c60abca63",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_28029.lean",
+        "source_sha256": "13c94a847b3288af199b6171a23a3f918f4a801d580ff1ba1a58bc4d38c1a24f",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_28314.lean",
+        "source_sha256": "46de79b6f4ffefe16537629c2056b8fc9ac7c99c01d785ab27f42142c05cb907",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_29094.lean",
+        "source_sha256": "465b0418ad266144d65be95b7972792046e76f97f8ce5c6e060f384452c40327",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfefcfefceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          3,
+          2,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_29094.lean",
+        "source_sha256": "465b0418ad266144d65be95b7972792046e76f97f8ce5c6e060f384452c40327",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30606.lean",
+        "source_sha256": "23fa3881be04c77c0b25344c58f5b3b48ba874473593f68da6bbb8cfeccc34cc",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33064.lean",
+        "source_sha256": "1cab0e874dd7a090e000f290f59f35377efd6f7a0fec42e5d24c17294bc3e400",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfefcfefceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          3,
+          2,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33418.lean",
+        "source_sha256": "2fb8e8a6252c1c666ef47c482d2ca3893f384d49a7a80edb162c19559512509f",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33461.lean",
+        "source_sha256": "77b68088cbe676695fec3b23af3edbecb60533ee7f729c60f95b03630c00c7cc",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececeeeee8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33706.lean",
+        "source_sha256": "9cf7e957c257838b8d96a2e649198407b24b9ede22f97ec0601d652a5990d72d",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33840.lean",
+        "source_sha256": "916e829f86f0e32129ab37e1ca97e2211efc9e05cb0572a2138978829ac5da54",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececeeeee8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33848.lean",
+        "source_sha256": "a8e805efa3953e25475970b8e2842a59e4455a8756004acbcec06698fad9be58",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33912.lean",
+        "source_sha256": "9d8958c2c30e9f6deabd2267f0c38fc927c3f586c5b272e132a0e2055cc58d22",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececeeeee8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34028.lean",
+        "source_sha256": "d5645c56599d95b8ac186b7f93d3667e18b394db418bcac037d3b0c8bbed1c46",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfefcfefceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          3,
+          2,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34402.lean",
+        "source_sha256": "6e6a36becad45824d2fb4dccedd333c6209c60c7661f58467ddacb3f33675bb2",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefefcfcfafae8e8",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          4,
+          1,
+          5
+        ],
+        "swap_codes": [
+          48,
+          49,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34402.lean",
+        "source_sha256": "6e6a36becad45824d2fb4dccedd333c6209c60c7661f58467ddacb3f33675bb2",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34606.lean",
+        "source_sha256": "06b26a52c0d95a75364d209e5442dfd22d7c3e2619fd013c4c4edaa02320edcc",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34662.lean",
+        "source_sha256": "06296c2254edfa80bd26ff467e152dbfe05335a7450c0660dd36cb191c0b6461",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefeeeeefefea8a8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          5,
+          4,
+          2
+        ],
+        "swap_codes": [
+          48,
+          50,
+          83
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34668.lean",
+        "source_sha256": "4d601f5241ec0845b7d22316ac0781791f520dc9d020c8eb7371ad9c58405764",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfeeefea8feeefea8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        "swap_codes": [
+          80,
+          82,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34670.lean",
+        "source_sha256": "28ab8fb35599e50a3213b7bc58cf7997ffaec276aaf6aa2bca6d77639bb15e1e",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34682.lean",
+        "source_sha256": "46b868dbf040f19c90c6bbe90884effe39d68922cf64be8fcc8a75680bd9fa62",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34898.lean",
+        "source_sha256": "0abb80259b0369cba883e6caf749b23a86a94e452089288cdc3d81274f52c963",
+        "old_slice": 1,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 61,
+        "old_word_hex": "0xffffffaafafaaaa0",
+        "q_new_to_old": [
+          1,
+          5,
+          0,
+          3,
+          4,
+          2
+        ],
+        "swap_codes": [
+          16,
+          81,
+          82
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34898.lean",
+        "source_sha256": "0abb80259b0369cba883e6caf749b23a86a94e452089288cdc3d81274f52c963",
+        "old_slice": 2,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffffaaeeaaee88",
+        "q_new_to_old": [
+          2,
+          3,
+          0,
+          1,
+          5,
+          4
+        ],
+        "swap_codes": [
+          32,
+          49,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34898.lean",
+        "source_sha256": "0abb80259b0369cba883e6caf749b23a86a94e452089288cdc3d81274f52c963",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeafafae8e8",
+        "q_new_to_old": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          33,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34898.lean",
+        "source_sha256": "0abb80259b0369cba883e6caf749b23a86a94e452089288cdc3d81274f52c963",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffeaffeaeee8eee8",
+        "q_new_to_old": [
+          4,
+          1,
+          0,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34898.lean",
+        "source_sha256": "0abb80259b0369cba883e6caf749b23a86a94e452089288cdc3d81274f52c963",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefaeee8fefaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_36150.lean",
+        "source_sha256": "d08958502edbcd46c42cb0b8037bc30a3b61d03ea59fa57065be3cc8a25f2505",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffeaeafafae8e8",
+        "q_new_to_old": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48,
+          33,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_17095.lean",
+        "source_sha256": "7918a593dab25db0e763cb06341822ca5bcd3097d39940aaedc1b5388d12627c",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefeeeeefafae8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          5,
+          2,
+          4
+        ],
+        "swap_codes": [
+          48,
+          50,
+          83,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26369.lean",
+        "source_sha256": "9d1da6ed97981adb4b266e2191f40ea13dd0c540ddd3dfb51743b6bbd989906d",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefceee8fefceee8",
+        "q_new_to_old": [
+          5,
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          81,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26406.lean",
+        "source_sha256": "d009e855d7132dbf5e3119d0d193b6e6246438696dc3d271e1bbf8242f7d262e",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefceee8fefceee8",
+        "q_new_to_old": [
+          5,
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          81,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26448.lean",
+        "source_sha256": "de26e0dceb2b45f900a42ffbf2cb3d2efffc97fd78268c98ebd4953da80d39bc",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfefceee8fefceee8",
+        "q_new_to_old": [
+          5,
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "swap_codes": [
+          80,
+          81,
+          82,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26506.lean",
+        "source_sha256": "7bfd59a0190e07093a39107e520f59bc9999bf7a227b4abd75b38cbca3fd3586",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26965.lean",
+        "source_sha256": "2c2a1edc13479a79ac555367eea0d74bee6cf3a3f386fbf340aa0435b4d79b92",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_27819.lean",
+        "source_sha256": "646ab0f84d69a2d9726dcb704123c08634026fe6124425204ce5867607cfdca0",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_28314.lean",
+        "source_sha256": "46de79b6f4ffefe16537629c2056b8fc9ac7c99c01d785ab27f42142c05cb907",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30474.lean",
+        "source_sha256": "f10e60dc9267b32298333447f2e57f90e6427fd77db4db3b367e1270758d3023",
+        "old_slice": 3,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefeeeeefafae8e8",
+        "q_new_to_old": [
+          3,
+          1,
+          0,
+          5,
+          2,
+          4
+        ],
+        "swap_codes": [
+          48,
+          50,
+          83,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_30606.lean",
+        "source_sha256": "23fa3881be04c77c0b25344c58f5b3b48ba874473593f68da6bbb8cfeccc34cc",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33064.lean",
+        "source_sha256": "1cab0e874dd7a090e000f290f59f35377efd6f7a0fec42e5d24c17294bc3e400",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xffeaeee8ffeaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          83,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33418.lean",
+        "source_sha256": "2fb8e8a6252c1c666ef47c482d2ca3893f384d49a7a80edb162c19559512509f",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34612.lean",
+        "source_sha256": "d3b294d102c388ad35e0fab855ec26be26aa59a10ba82e54188ff607349f2849",
+        "old_slice": 5,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 31,
+        "old_word_hex": "0xffeaeee8ffeaeee8",
+        "q_new_to_old": [
+          5,
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "swap_codes": [
+          80,
+          82,
+          83,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34668.lean",
+        "source_sha256": "4d601f5241ec0845b7d22316ac0781791f520dc9d020c8eb7371ad9c58405764",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfff8fff8fea8fea8",
+        "q_new_to_old": [
+          4,
+          0,
+          3,
+          1,
+          2,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          50,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34670.lean",
+        "source_sha256": "28ab8fb35599e50a3213b7bc58cf7997ffaec276aaf6aa2bca6d77639bb15e1e",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34682.lean",
+        "source_sha256": "46b868dbf040f19c90c6bbe90884effe39d68922cf64be8fcc8a75680bd9fa62",
+        "old_slice": 4,
+        "new_slice": 0,
+        "bound": 7,
+        "top": 6,
+        "old_root_mask": 47,
+        "old_word_hex": "0xffecffeceee8eee8",
+        "q_new_to_old": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          66,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 157
+      }
+    ],
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_15335.lean",
+        "source_sha256": "d178d3c27b637ba443185e30cd14ec2f77bf29051f6ba663d2751d3b16b09783",
+        "old_slice": 5,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 31,
+        "old_word_hex": "0xeaa0c000eaa0c000",
+        "q_new_to_old": [
+          2,
+          5,
+          0,
+          3,
+          4,
+          1
+        ],
+        "swap_codes": [
+          32,
+          81
+        ],
+        "lean_moves": "[swapRows 32,swapRows 81] ++ fixRows 2 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_15195.lean",
+        "source_sha256": "5035780c4cbac4d56542f83fc676f73b24d3fe8ae8b06e42bd0ddbd1d60bbed2",
+        "old_slice": 5,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 31,
+        "old_word_hex": "0xe888e000e888e000",
+        "q_new_to_old": [
+          0,
+          5,
+          2,
+          1,
+          3,
+          4
+        ],
+        "swap_codes": [
+          81,
+          83,
+          84
+        ],
+        "lean_moves": "[swapRows 81,swapRows 83,swapRows 84] ++ fixRows 2 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_36629.lean",
+        "source_sha256": "78155c89650243d7b5ab80948abe349f731e8bd7dd9985aa3bbf8987636a20c8",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xeaeac0c0c0c00000",
+        "q_new_to_old": [
+          5,
+          3,
+          2,
+          4,
+          1,
+          0
+        ],
+        "swap_codes": [
+          80,
+          49,
+          67
+        ],
+        "lean_moves": "[swapRows 80,swapRows 49,swapRows 67] ++ fixRows 2 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33064.lean",
+        "source_sha256": "1cab0e874dd7a090e000f290f59f35377efd6f7a0fec42e5d24c17294bc3e400",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffeeccffaaee88",
+        "q_new_to_old": [
+          0,
+          2,
+          1,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          33
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26506.lean",
+        "source_sha256": "7bfd59a0190e07093a39107e520f59bc9999bf7a227b4abd75b38cbca3fd3586",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececfafae8e8",
+        "q_new_to_old": [
+          0,
+          3,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33418.lean",
+        "source_sha256": "2fb8e8a6252c1c666ef47c482d2ca3893f384d49a7a80edb162c19559512509f",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececfafae8e8",
+        "q_new_to_old": [
+          0,
+          3,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33706.lean",
+        "source_sha256": "9cf7e957c257838b8d96a2e649198407b24b9ede22f97ec0601d652a5990d72d",
+        "old_slice": 4,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfff8fff8eee8eee8",
+        "q_new_to_old": [
+          0,
+          4,
+          2,
+          1,
+          3,
+          5
+        ],
+        "swap_codes": [
+          65,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33848.lean",
+        "source_sha256": "a8e805efa3953e25475970b8e2842a59e4455a8756004acbcec06698fad9be58",
+        "old_slice": 4,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfff8fff8eee8eee8",
+        "q_new_to_old": [
+          0,
+          4,
+          2,
+          1,
+          3,
+          5
+        ],
+        "swap_codes": [
+          65,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34606.lean",
+        "source_sha256": "06b26a52c0d95a75364d209e5442dfd22d7c3e2619fd013c4c4edaa02320edcc",
+        "old_slice": 4,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfff8fff8eee8eee8",
+        "q_new_to_old": [
+          0,
+          4,
+          2,
+          1,
+          3,
+          5
+        ],
+        "swap_codes": [
+          65,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34668.lean",
+        "source_sha256": "4d601f5241ec0845b7d22316ac0781791f520dc9d020c8eb7371ad9c58405764",
+        "old_slice": 1,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfffffff0faaafaa0",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          32,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34668.lean",
+        "source_sha256": "4d601f5241ec0845b7d22316ac0781791f520dc9d020c8eb7371ad9c58405764",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffff88eeeeee88",
+        "q_new_to_old": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ],
+        "swap_codes": [
+          33,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34670.lean",
+        "source_sha256": "28ab8fb35599e50a3213b7bc58cf7997ffaec276aaf6aa2bca6d77639bb15e1e",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececfafae8e8",
+        "q_new_to_old": [
+          0,
+          3,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34682.lean",
+        "source_sha256": "46b868dbf040f19c90c6bbe90884effe39d68922cf64be8fcc8a75680bd9fa62",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xffffececfafae8e8",
+        "q_new_to_old": [
+          0,
+          3,
+          1,
+          2,
+          4,
+          5
+        ],
+        "swap_codes": [
+          49,
+          50
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_26506.lean",
+        "source_sha256": "7bfd59a0190e07093a39107e520f59bc9999bf7a227b4abd75b38cbca3fd3586",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffffcceeaaee88",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33064.lean",
+        "source_sha256": "1cab0e874dd7a090e000f290f59f35377efd6f7a0fec42e5d24c17294bc3e400",
+        "old_slice": 3,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfffffcfceaeae8e8",
+        "q_new_to_old": [
+          2,
+          3,
+          0,
+          1,
+          5,
+          4
+        ],
+        "swap_codes": [
+          32,
+          49,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33418.lean",
+        "source_sha256": "2fb8e8a6252c1c666ef47c482d2ca3893f384d49a7a80edb162c19559512509f",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffffcceeaaee88",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33706.lean",
+        "source_sha256": "9cf7e957c257838b8d96a2e649198407b24b9ede22f97ec0601d652a5990d72d",
+        "old_slice": 1,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfffffff0fafaaaa0",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          4,
+          5,
+          3
+        ],
+        "swap_codes": [
+          32,
+          67,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_33848.lean",
+        "source_sha256": "a8e805efa3953e25475970b8e2842a59e4455a8756004acbcec06698fad9be58",
+        "old_slice": 1,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfffffff0fafaaaa0",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          4,
+          5,
+          3
+        ],
+        "swap_codes": [
+          32,
+          67,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34606.lean",
+        "source_sha256": "06b26a52c0d95a75364d209e5442dfd22d7c3e2619fd013c4c4edaa02320edcc",
+        "old_slice": 1,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfffffff0fafaaaa0",
+        "q_new_to_old": [
+          2,
+          1,
+          0,
+          4,
+          5,
+          3
+        ],
+        "swap_codes": [
+          32,
+          67,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34670.lean",
+        "source_sha256": "28ab8fb35599e50a3213b7bc58cf7997ffaec276aaf6aa2bca6d77639bb15e1e",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffffcceeaaee88",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_34682.lean",
+        "source_sha256": "46b868dbf040f19c90c6bbe90884effe39d68922cf64be8fcc8a75680bd9fa62",
+        "old_slice": 2,
+        "new_slice": 1,
+        "bound": 6,
+        "top": 5,
+        "old_root_mask": 59,
+        "old_word_hex": "0xffffffcceeaaee88",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 23
+      }
+    ],
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_40059.lean",
+        "source_sha256": "3d5ba1392969ab5427d49241f4d605051698c96cfa34aff92e38091c8b1a136f",
+        "old_slice": 0,
+        "new_slice": 2,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0c0c0ccc0c000",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": "[swapRows 16,swapRows 33,swapRows 84] ++ fixRows 4 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1522
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_40914.lean",
+        "source_sha256": "4dd3f149c654b1eb8c22ac7dd520b045c96ba1df13cd260a0bde0f70157d88de",
+        "old_slice": 0,
+        "new_slice": 2,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0c0c0ccc0c000",
+        "q_new_to_old": [
+          1,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "swap_codes": [
+          16,
+          33,
+          84
+        ],
+        "lean_moves": "[swapRows 16,swapRows 33,swapRows 84] ++ fixRows 4 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1522
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_39527.lean",
+        "source_sha256": "342f395d21c0a84990786d3678b40d420c2742de59158aa706e98fd54796492d",
+        "old_slice": 4,
+        "new_slice": 2,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfeeafeeaeee8eee8",
+        "q_new_to_old": [
+          0,
+          1,
+          4,
+          3,
+          5,
+          2
+        ],
+        "swap_codes": [
+          66,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1522
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_39527.lean",
+        "source_sha256": "342f395d21c0a84990786d3678b40d420c2742de59158aa706e98fd54796492d",
+        "old_slice": 5,
+        "new_slice": 2,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfeeceee8feeceee8",
+        "q_new_to_old": [
+          1,
+          0,
+          5,
+          3,
+          4,
+          2
+        ],
+        "swap_codes": [
+          16,
+          82
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1522
+      }
+    ],
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_39593.lean",
+        "source_sha256": "1c267669c017805976d5e03501d4148f3e0aba9d85912d506177e9fc6300b81c",
+        "old_slice": 3,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 55,
+        "old_word_hex": "0xe8e8e0e0e8e88080",
+        "q_new_to_old": [
+          0,
+          2,
+          1,
+          3,
+          4,
+          5
+        ],
+        "swap_codes": [
+          33
+        ],
+        "lean_moves": "[swapRows 33] ++ fixRows 8 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1901
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_40519.lean",
+        "source_sha256": "615d24823e272eb45731f099c2508f90fbeea79292c387e2787cdf85a23152fe",
+        "old_slice": 0,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0ccc0fcc0c000",
+        "q_new_to_old": [
+          3,
+          1,
+          2,
+          0,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48
+        ],
+        "lean_moves": "[swapRows 48] ++ fixRows 8 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1901
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_40523.lean",
+        "source_sha256": "314ac7823dd118077e7642702a41d0bdf25609537e987ac083c0bbc80b960494",
+        "old_slice": 0,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0ccc0fcc0c000",
+        "q_new_to_old": [
+          3,
+          1,
+          2,
+          0,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48
+        ],
+        "lean_moves": "[swapRows 48] ++ fixRows 8 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1901
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_40525.lean",
+        "source_sha256": "0cbcae5890c323a41df7dfbe2316e7c37aa3043a3b77ae6bab2f7b9b5ca77051",
+        "old_slice": 0,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0ccc0fcc0c000",
+        "q_new_to_old": [
+          3,
+          1,
+          2,
+          0,
+          4,
+          5
+        ],
+        "swap_codes": [
+          48
+        ],
+        "lean_moves": "[swapRows 48] ++ fixRows 8 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1901
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_43576.lean",
+        "source_sha256": "2cabea4ab33cc4ab5ab779f52630646bd02dd6931a1b7a27288404e5fe098965",
+        "old_slice": 1,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 61,
+        "old_word_hex": "0xfaaaa0a0faa0a000",
+        "q_new_to_old": [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ],
+        "swap_codes": [
+          64,
+          65,
+          67
+        ],
+        "lean_moves": "[swapRows 64,swapRows 65,swapRows 67] ++ fixRows 8 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1901
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_37115.lean",
+        "source_sha256": "ef31892696c4091545f8fb001a99fe1442e476c88f4802dd87ba86eec2dc136b",
+        "old_slice": 5,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfee8eae8fee8eae8",
+        "q_new_to_old": [
+          1,
+          0,
+          2,
+          5,
+          3,
+          4
+        ],
+        "swap_codes": [
+          16,
+          83,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1900
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_39531.lean",
+        "source_sha256": "92e2ab3d231ab71db151c71dab004026afc8cbcad14461233c8801abf5cf776e",
+        "old_slice": 4,
+        "new_slice": 3,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfeeafeeafaa0faa0",
+        "q_new_to_old": [
+          3,
+          0,
+          2,
+          4,
+          5,
+          1
+        ],
+        "swap_codes": [
+          48,
+          49,
+          67,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1900
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_45010.lean",
+        "source_sha256": "44f777b004265f897d7aed90aa8e858d18c09760970b8cd9f421a8f55b4cad2e",
+        "old_slice": 4,
+        "new_slice": 3,
+        "bound": 5,
+        "top": 4,
+        "old_root_mask": 47,
+        "old_word_hex": "0xfee8fee8fcc8fcc8",
+        "q_new_to_old": [
+          3,
+          1,
+          2,
+          4,
+          0,
+          5
+        ],
+        "swap_codes": [
+          48,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := [swapRows 50]",
+        "certificate_rows": 1
+      }
+    ],
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_36631.lean",
+        "source_sha256": "c6d20bc05a3ffc77a28594253de320f2989b0b972da4a603533337843d03a3fe",
+        "old_slice": 2,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 59,
+        "old_word_hex": "0xeeaaaa00ee880000",
+        "q_new_to_old": [
+          0,
+          4,
+          1,
+          5,
+          2,
+          3
+        ],
+        "swap_codes": [
+          65,
+          66,
+          83
+        ],
+        "lean_moves": "[swapRows 65,swapRows 66,swapRows 83] ++ fixRows 16 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_38875.lean",
+        "source_sha256": "b7e65772f5a4ebf934fbd66e2c25f7022338c4decf37e596e097d544cedb99e8",
+        "old_slice": 0,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0ccc0fc00c000",
+        "q_new_to_old": [
+          3,
+          1,
+          5,
+          4,
+          0,
+          2
+        ],
+        "swap_codes": [
+          48,
+          82,
+          67
+        ],
+        "lean_moves": "[swapRows 48,swapRows 82,swapRows 67] ++ fixRows 16 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_36685.lean",
+        "source_sha256": "6ff470ff3796bef7cdbd6747e2cd0d57a18696a3f66de97bf5d87242db5ead42",
+        "old_slice": 2,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 59,
+        "old_word_hex": "0xeeaaaa00ee008800",
+        "q_new_to_old": [
+          0,
+          3,
+          1,
+          5,
+          2,
+          4
+        ],
+        "swap_codes": [
+          49,
+          50,
+          83,
+          84
+        ],
+        "lean_moves": "[swapRows 49,swapRows 50,swapRows 83,swapRows 84] ++ fixRows 16 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_38867.lean",
+        "source_sha256": "a73bb5182fba61b12cd9c067be9def5cc198b3719dae2aca228787587f1a39ee",
+        "old_slice": 0,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 62,
+        "old_word_hex": "0xfcc0ccc0f0c0c000",
+        "q_new_to_old": [
+          1,
+          2,
+          4,
+          5,
+          0,
+          3
+        ],
+        "swap_codes": [
+          16,
+          33,
+          66,
+          83
+        ],
+        "lean_moves": "[swapRows 16,swapRows 33,swapRows 66,swapRows 83] ++ fixRows 16 0",
+        "dual": false,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_37263.lean",
+        "source_sha256": "ec5f8064dbd3ffdf3c8cd4c715b11988f1a640922ba00bc8a420798d3af8a2e6",
+        "old_slice": 5,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfeeaece8feeaece8",
+        "q_new_to_old": [
+          0,
+          1,
+          4,
+          3,
+          5,
+          2
+        ],
+        "swap_codes": [
+          66,
+          84
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      },
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_39527.lean",
+        "source_sha256": "342f395d21c0a84990786d3678b40d420c2742de59158aa706e98fd54796492d",
+        "old_slice": 3,
+        "new_slice": 4,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 55,
+        "old_word_hex": "0xfefeeaeaecece8e8",
+        "q_new_to_old": [
+          0,
+          1,
+          5,
+          4,
+          3,
+          2
+        ],
+        "swap_codes": [
+          82,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1842
+      }
+    ],
+    [
+      {
+        "source": "lean/PEqualNP/Outside/L_meta_37161.lean",
+        "source_sha256": "69a0f66d8c4a9c4699d0022dd3d017da0ac93f14e75e801c47ec08c7682a3a03",
+        "old_slice": 5,
+        "new_slice": 5,
+        "bound": 8,
+        "top": 7,
+        "old_root_mask": 31,
+        "old_word_hex": "0xfee8fca8fee8fca8",
+        "q_new_to_old": [
+          0,
+          3,
+          2,
+          4,
+          1,
+          5
+        ],
+        "swap_codes": [
+          49,
+          67
+        ],
+        "lean_moves": null,
+        "dual": true,
+        "mirror_steps": "def mirrorSteps : List Move := []",
+        "certificate_rows": 1156
+      }
+    ]
+  ],
+  "selected": [
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_16303.lean",
+      "source_sha256": "71bef96a10adbbc42187878fb4e2c6f418f50f531a622ea306c2ea0f0e6ccee3",
+      "old_slice": 2,
+      "new_slice": 0,
+      "bound": 7,
+      "top": 6,
+      "old_root_mask": 59,
+      "old_word_hex": "0xee88aa00aa880000",
+      "q_new_to_old": [
+        2,
+        3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "swap_codes": [
+        32,
+        49
+      ],
+      "lean_moves": "[swapRows 32,swapRows 49] ++ fixRows 1 0",
+      "dual": false,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 157
+    },
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_15335.lean",
+      "source_sha256": "d178d3c27b637ba443185e30cd14ec2f77bf29051f6ba663d2751d3b16b09783",
+      "old_slice": 5,
+      "new_slice": 1,
+      "bound": 6,
+      "top": 5,
+      "old_root_mask": 31,
+      "old_word_hex": "0xeaa0c000eaa0c000",
+      "q_new_to_old": [
+        2,
+        5,
+        0,
+        3,
+        4,
+        1
+      ],
+      "swap_codes": [
+        32,
+        81
+      ],
+      "lean_moves": "[swapRows 32,swapRows 81] ++ fixRows 2 0",
+      "dual": false,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 23
+    },
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_40059.lean",
+      "source_sha256": "3d5ba1392969ab5427d49241f4d605051698c96cfa34aff92e38091c8b1a136f",
+      "old_slice": 0,
+      "new_slice": 2,
+      "bound": 8,
+      "top": 7,
+      "old_root_mask": 62,
+      "old_word_hex": "0xfcc0c0c0ccc0c000",
+      "q_new_to_old": [
+        1,
+        2,
+        0,
+        3,
+        5,
+        4
+      ],
+      "swap_codes": [
+        16,
+        33,
+        84
+      ],
+      "lean_moves": "[swapRows 16,swapRows 33,swapRows 84] ++ fixRows 4 0",
+      "dual": false,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 1522
+    },
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_39593.lean",
+      "source_sha256": "1c267669c017805976d5e03501d4148f3e0aba9d85912d506177e9fc6300b81c",
+      "old_slice": 3,
+      "new_slice": 3,
+      "bound": 8,
+      "top": 7,
+      "old_root_mask": 55,
+      "old_word_hex": "0xe8e8e0e0e8e88080",
+      "q_new_to_old": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "swap_codes": [
+        33
+      ],
+      "lean_moves": "[swapRows 33] ++ fixRows 8 0",
+      "dual": false,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 1901
+    },
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_36631.lean",
+      "source_sha256": "c6d20bc05a3ffc77a28594253de320f2989b0b972da4a603533337843d03a3fe",
+      "old_slice": 2,
+      "new_slice": 4,
+      "bound": 8,
+      "top": 7,
+      "old_root_mask": 59,
+      "old_word_hex": "0xeeaaaa00ee880000",
+      "q_new_to_old": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "swap_codes": [
+        65,
+        66,
+        83
+      ],
+      "lean_moves": "[swapRows 65,swapRows 66,swapRows 83] ++ fixRows 16 0",
+      "dual": false,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 1842
+    },
+    {
+      "source": "lean/PEqualNP/Outside/L_meta_37161.lean",
+      "source_sha256": "69a0f66d8c4a9c4699d0022dd3d017da0ac93f14e75e801c47ec08c7682a3a03",
+      "old_slice": 5,
+      "new_slice": 5,
+      "bound": 8,
+      "top": 7,
+      "old_root_mask": 31,
+      "old_word_hex": "0xfee8fca8fee8fca8",
+      "q_new_to_old": [
+        0,
+        3,
+        2,
+        4,
+        1,
+        5
+      ],
+      "swap_codes": [
+        49,
+        67
+      ],
+      "lean_moves": null,
+      "dual": true,
+      "mirror_steps": "def mirrorSteps : List Move := []",
+      "certificate_rows": 1156
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+PARTIAL EXPERIMENT; no complete L-meta-48117 proof or real-checker verdict.
+KIT-MESSAGE-ID msg-5e308bf1b9996b921bc578c8 acknowledged.
+Base: 4a4ee25fa9fd8d9810286572a0e7f1f96dab82bc
+Branch: pnp/memfit-48117; fork-only delivery; no PR.
+
+Completed:
+- 43022 unchanged proof: Lean exit 0, GNU time 9139884 KiB / 309.78 s.
+- 43022 minimal imports: Lean exit 0, GNU time 4756408 KiB / 314.99 s; source guard PASS.
+- 43022 minimal imports + width64/hash preservation: Lean exit 0, 4912544 KiB / 323.04 s.
+- Real repository checker diagnostic True: ACCEPTED (check), axioms [], 13129928 KiB / 68.04 s.
+- Six concrete 48117 slice transfer implications: Lean exit 0, 3166376 KiB / 22.11 s; old lower bounds are hypotheses.
+- Source contracts, signature-hash preservation, exhaustive symmetry/dead-input checks: PASS.
+- 14-gate 48117 circuit: independent Python scalar evaluation of all64 rows PASS; not a Lean/optimality proof.
+
+Outstanding:
+- Complete48117 template proof and baseline not reconstructed; historical7.1 GB UNVERIFIED.
+- Full48117 checker run and <5 GB fit NOT established.
+- Optimized43022 real-checker run NOT done; direct Lean success is not checker acceptance.
+- Chunk12 and separate-slice variants generated, not compiled.
+- Corrected actual six-slice certificate bundle not rerun; earlier full run exited1 on shape mismatch.
+
+Measurement caveats: /usr/bin/time and saved Lean/cache absent. Recovered pinned Lean/cache and GNU time1.9. Baseline sampled tree peaks are unavailable; GNU time peaks valid. Width64 wrapper interrupted after GNU time exit0, so no wrapper JSON. True probe used a higher local RSS guard and is not a pipeline-cap test.
+
+Independent red-team review: PASS for explicitly partial fork-only publication (checker_research).
+Reviewed: import-only proof diff and final theorem identity; source guard; all GNU time figures and unit conversions; 7915-row chunk coverage; periodic hash preservation; exact posted statement; credential-pattern scan; results-only file scope.
+Review housekeeping resolved: corrected bundle marked unrun; stale helper references removed; measured width64 requires both options.
+Delivery regeneration: minimal imports and width64 outputs reproduce the measured files byte-for-byte; 14-gate circuit independently rechecked on all64 rows.
+CSV line endings normalized from CRLF to LF for Git; all rows preserved.
+Git diff whitespace check: PASS.
+Sub-agents: certificate_generation, checker_research, mono_synthesis, proof_strategy, runtime_recovery, mono_synthesis/factor_search (6 total).
+TIMING total=66.1 subagents=6

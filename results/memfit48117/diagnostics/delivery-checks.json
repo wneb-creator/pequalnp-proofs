@@ -1,0 +1,8 @@
+{
+  "imports_reproduces_measured_source": true,
+  "width64_reproduces_measured_source": true,
+  "imports_sha256": "6faf8f88177525da4e5a07f2c7cf77d21ed0beeae47a7c4d302cb713491c02cf",
+  "width64_sha256": "0122c4b47cc333919158c59c87ba47536d683a9d24dd356e12e5f8e7742958af",
+  "circuit14_rows_checked": 64,
+  "circuit14_matches_posted_table": true
+}
