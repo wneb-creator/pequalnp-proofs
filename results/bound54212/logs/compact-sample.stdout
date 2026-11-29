@@ -1,0 +1,32 @@
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:211:4: warning: This simp argument is unused:
+  show 135 + i.val < 270 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sep, separates, i.isLt, BitVec.getLsbD_eq_getElem, show i.val < 270 by omega,
+    show i.val + 135 < 270 by omega, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:260:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hp.mem_iff]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:378:71: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:418:60: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:448:28: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:717:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:724:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:731:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:738:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:745:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:752:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:759:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:766:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:773:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:780:20: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:787:21: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:794:21: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:801:21: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:808:21: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean:815:69: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold

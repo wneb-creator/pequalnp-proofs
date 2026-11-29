@@ -1,0 +1,32 @@
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:208:4: warning: This simp argument is unused:
+  show 135 + i.val < 270 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sep, separates, i.isLt, BitVec.getLsbD_eq_getElem, show i.val < 270 by omega,
+    show i.val + 135 < 270 by omega, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:257:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hp.mem_iff]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:375:71: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:415:60: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:445:28: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:695:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:702:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:709:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:716:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:723:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:730:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:737:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:744:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:751:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:758:36: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:765:37: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:772:37: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:779:37: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:786:37: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oec/pnp-54212-bound/search/Integration270.lean:793:102: warning: exponent 270 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold

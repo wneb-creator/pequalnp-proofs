@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libuv.a",
+    "bytes": 362414
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libgmp.a",
+    "bytes": 1668288
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libcrypto.a",
+    "bytes": 10990460
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libc++.a",
+    "bytes": 2480040
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libc++abi.a",
+    "bytes": 722742
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/glibc/libpthread_nonshared.a",
+    "bytes": 1836
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/glibc/libc_nonshared.a",
+    "bytes": 23508
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libStd.a",
+    "bytes": 29400554
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libleanrt.a",
+    "bytes": 1301258
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libinitialize_minimal.a",
+    "bytes": 14802
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLeanExport.a",
+    "bytes": 972790
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLean.a",
+    "bytes": 323318154
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLeanc.a",
+    "bytes": 38412
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLeanIR.a",
+    "bytes": 283584
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLake.a",
+    "bytes": 22688882
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libleanmanifest.a",
+    "bytes": 872
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libinitialize_minimal_shim.a",
+    "bytes": 1412
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libLeanChecker.a",
+    "bytes": 69102
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libInit.a",
+    "bytes": 26018412
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libcadical.a",
+    "bytes": 2359146
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libmimalloc_paranoid.a",
+    "bytes": 382740
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libunwind.a",
+    "bytes": 136662
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/clang/23/lib/x86_64-unknown-linux-gnu/libclang_rt.builtins.a",
+    "bytes": 282396
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libssl.a",
+    "bytes": 2031304
+  },
+  {
+    "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/lean/libleancpp.a",
+    "bytes": 1969300
+  }
+]

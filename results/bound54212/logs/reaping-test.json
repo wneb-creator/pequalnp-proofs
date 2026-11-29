@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python3",
+    "results/bound54212/monitor_memory.py",
+    "--prefix",
+    "/tmp/oec/pnp-54212-bound/reap-test-memory",
+    "--unreclaimable-gib",
+    "3.0951309204101562",
+    "--",
+    "python3",
+    "/tmp/oec/pnp-54212-bound/reap-test.py"
+  ],
+  "cwd": "/workspace/pequalnp-proofs",
+  "exit_code": 124,
+  "timed_out": false,
+  "wall_seconds": 0.22073716600061744,
+  "peak_rss_kib": 21248,
+  "user_seconds": 0.089001,
+  "system_seconds": 0.08520699999999999,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

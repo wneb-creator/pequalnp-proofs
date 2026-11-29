@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "results/bound54212/monitor_memory.py",
+    "--prefix",
+    "results/bound54212/logs/checker-refined-memory",
+    "--",
+    "node",
+    "tools/check-lean.mjs",
+    "lean/PEqualNP/Outside/L_meta_54212.lean",
+    "results/bound54212/statement.txt",
+    "refute"
+  ],
+  "cwd": "/workspace/pequalnp-proofs",
+  "exit_code": 124,
+  "timed_out": false,
+  "wall_seconds": 56.87384824499986,
+  "peak_rss_kib": 896884,
+  "user_seconds": 2.776443,
+  "system_seconds": 2.8257820000000002,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

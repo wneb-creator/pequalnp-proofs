@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "pid": 55047,
+  "archive_holder_pid": 50831,
+  "memfd_files": 15014,
+  "memfd_bytes": 2835277168,
+  "materialized_files": 75,
+  "materialized_bytes": 139999992,
+  "disk_free": 138133504,
+  "wall_seconds": 8.308896777999507
+}

@@ -1,0 +1,19 @@
+{
+  "prior_commit": "52d4bfa02fe6f9084a7031e69719321d807491cd",
+  "base_commit": "71e4a56caf5b96a017cb24bafb2fcc20b3ed1e85",
+  "statement_sha256": "2429ce2af00128f9400367be8da6d449835d5f4b5b9dd57890be8c1862fd5c13",
+  "start_utc": "2026-11-29T00:40:52Z",
+  "kit_message_id": "msg-fe08a4fc3cce933ae42a66c7",
+  "delivery_row_read_utc": "2026-11-29T01:51:13.411168+00:00",
+  "delivery_row_url": "https://pequalnp.com/desk/row?gap=L-meta-54212",
+  "proof_sha256": "973fdae678a0302779ca66d71325d2aaa8397070f3a0a1b9cde3319654d46ede",
+  "verdict": "inconclusive: repository checker memory-guard fault; full Lean target build passed",
+  "cgroup_memory_events_at_completion": {
+    "low": "0",
+    "high": "0",
+    "max": "776318",
+    "oom": "0",
+    "oom_kill": "0",
+    "oom_group_kill": "0"
+  }
+}

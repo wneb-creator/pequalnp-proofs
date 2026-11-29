@@ -1,0 +1,1726 @@
+{
+  "files": [
+    {
+      "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libLLVM.so.23.1",
+      "bytes": 78564368,
+      "sha256": "9782146aaa7aa7e523806c149b2e375150cf2d1932e67c98e31b1eb9a771d891"
+    },
+    {
+      "path": "/tmp/oec/pnp-54212-bound/setup/lean-4.36.0-linux/lib/libclang-cpp.so.23.1",
+      "bytes": 67766536,
+      "sha256": "dc2a21dbb868fc34e331645546b765efe0ca0b4025c30a275dbc3344813745f6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.c.hash",
+      "bytes": 16,
+      "sha256": "b19cdaa7ca2970f1ba4f6a01c0c72e67507d560adcda85b07088493a85b0874c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.setup.json",
+      "bytes": 5877,
+      "sha256": "181a2aa2111a08d8bbbcff2c5e50264a9582022417a331e238e6a06af119ee33"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.setup.json",
+      "bytes": 548,
+      "sha256": "42d8b8c776fa6c11b3a93a4b0684f763110900ce72bdad22d2cfc0e14b8bd33f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.c.o.export",
+      "bytes": 31472,
+      "sha256": "a220d5c6fa56b1552f040fa0350d3e60441f3fc1f1840349388b751296a6c85f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c",
+      "bytes": 25952,
+      "sha256": "0cdbcbe29eb1bf6be1c3711983191d3a2f22a2abb174b53382a1ef769fbf75dd"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.setup.json",
+      "bytes": 7596,
+      "sha256": "695f3366015e5831b786619e7b52131cbe652859bd1b3855a64457529c6a7f78"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.c.o.export.trace",
+      "bytes": 1259,
+      "sha256": "ddc2d9c4b8b0fec5310b3b4a088fca60d86ef8b09f8c9423ffef9fc0bb61fd81"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "ac13cfd4386ba17b25f51c140a0239bd4de4a4ff3fe9152ba459b4f251528f78"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.c.hash",
+      "bytes": 16,
+      "sha256": "22b801e461c2e4223c3d19dd0bf644b35b370291ab07d7804d72405e26848595"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.c.hash",
+      "bytes": 16,
+      "sha256": "0a052947357ae7a40832684130ee3763b6ddc82d299fb3dabd444bae42e3e6df"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.c.o.export",
+      "bytes": 141248,
+      "sha256": "d1eed7c47b15f5e08b96936a9977fb62a2dccf72dce169a78bc1c4907209dc07"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.c.o.export.trace",
+      "bytes": 1259,
+      "sha256": "a0d89c3b6884b7e982b5b8fa9452ea44ba272a8916d4c7a6b7850e233b5faf85"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.c.hash",
+      "bytes": 16,
+      "sha256": "f8f43d30e35f6ce4597727ae5e6fb61864fa71eb38aad102321e802f1fe70f07"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.c.o.export",
+      "bytes": 23704,
+      "sha256": "424222c0d7b3ca95919b17080c57c48e586a176a286d249c26dbca5f5f198fb8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "249e2174432cca547369d64d48e62ce7eb21b63aed1fd95ce5e4b16321247a17"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c.o.export",
+      "bytes": 18880,
+      "sha256": "f980729fdec2800d945d0b3d0face522ff58108b59f08f32a984f64092ab6a6e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "7f376fc3f3f72408b2bdeaf3404b132e3d4f8af276151e91b328c04e17b26a8a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.c.o.export",
+      "bytes": 90824,
+      "sha256": "3e8bc93013cc5de753c895a70160cbed3b00851d5e867438678824cf70596624"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.c",
+      "bytes": 79690,
+      "sha256": "dcc4a07b187de2a8722518a011cb37021d03a1358378cc0de3e99656cc6718c6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.setup.json",
+      "bytes": 130,
+      "sha256": "c5b90baf6afc8a4ee87598babfedc8c9b445ed6ba5b4344cd49a9544577c2f81"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.setup.json",
+      "bytes": 131,
+      "sha256": "330aa439ab866f2141d4365b1edaf668db87db54859b09640923c1325b60e639"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.c.o.export.trace",
+      "bytes": 1251,
+      "sha256": "9ddc0a01e23890dc3d5b7c3a888f0698a5412ea65a84c717389cf9ed5315bd85"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "ca39a5283e0e5bf88cbb3537b8309ae2d58354034fb5a9ae7ab58caf32fc45f0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.setup.json",
+      "bytes": 3143,
+      "sha256": "6e85f0d76879502142693ebe57f7235e86e44c4dce217bdc1d25036f28122d4e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.c.hash",
+      "bytes": 16,
+      "sha256": "d674f220a26e01152342474e0e26651f57c259c3227f9615e3ed3eb74ba2d484"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.setup.json",
+      "bytes": 1072,
+      "sha256": "baa59eb3783fbeec84dbd6225428253ac40ecd2f3c994cc50a6f4ee1d2731053"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "92b5664fdd8caaf9fe779245029b4c357206e564c8d69cf06925fb1d2ea92432"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.c",
+      "bytes": 246072,
+      "sha256": "4efefbebd60d935f6edcb321efb230bc868482cc6ca95b45af3466b68cdda728"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c.o.export",
+      "bytes": 19200,
+      "sha256": "3f9ad62dd99dbe10957c74eb4d4598dbed2654414b5106dd293fa92c6add03d1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c.o.export.trace",
+      "bytes": 1243,
+      "sha256": "93fd2840ac8a4129c111c727d9323a2dc81dab8c0c1573911e19f50b5f733ad7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.c.hash",
+      "bytes": 16,
+      "sha256": "0582a50e8ac34e8fa4f81db329abf1760dae02a089d2dd6a9fe066dbd5825077"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c.o.export.trace",
+      "bytes": 1239,
+      "sha256": "44944db99874098f1b7343a2c10b84f52255fad2da15fdc975c51ed8e031e085"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.c",
+      "bytes": 100700,
+      "sha256": "b1377bea57bced7e2c00f8097276ff73fd182052ee30cc94b6c969206db7fcc9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Main.c.o.export.trace",
+      "bytes": 1243,
+      "sha256": "751c59a9c80180e17fc54a7e34d624e8ec287f1c145461c1307ba39da2c4fc05"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.setup.json",
+      "bytes": 2701,
+      "sha256": "66d96d2e1d8c178e9b11bc3a1165f525468ed4330309654868093bdaf63c6510"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.c",
+      "bytes": 24714,
+      "sha256": "ca6fe609453fe7fce2be88be7ab6111a761ce946a8f39fab604fe3e1c0768a1f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c.o.export",
+      "bytes": 18664,
+      "sha256": "292fd30241477aeecfee84e93b0a9567280688bbacc84d8ccc4933600f5bdcac"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c",
+      "bytes": 22486,
+      "sha256": "7ef5effeb245e1a00219bad2c250581c5f27fbc2a9cdcb177e674f268b680e90"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c.o.export.trace",
+      "bytes": 1239,
+      "sha256": "459782355bf1a67a347d7bc7ed714affe71e6d88c9d4fbdc855b64fc4bc4043c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "951daed7da9997d325cde6593c77972ecf8d34bc4ab5978aae50a2caddb93b5a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "bd8428d636b253af8c3990541d8a2d7eb0283c80194a65367866ccd4c569e27c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.setup.json",
+      "bytes": 3576,
+      "sha256": "82df7f10fc7ebd2297b103361ad68393001044a396eb6ed356226645db277d46"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c.hash",
+      "bytes": 16,
+      "sha256": "d36f924a89982e4081f82aa629a8646cc56bb4dca5009533fb072aa1effab057"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.setup.json",
+      "bytes": 980,
+      "sha256": "14490de777a1a6338b891ed28e9e984bf2ca891138e6dd8dc2231b9fe3a4734a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "ee82229289dfee1a889a875b07e867f17edbe2ee9fac84281fa5f9afa7275de3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.setup.json",
+      "bytes": 4007,
+      "sha256": "23f4ff92c4a0d043d92f847cee085cfb94e848b44cc67d945387d14cd1cbeebf"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.c",
+      "bytes": 913666,
+      "sha256": "fc81d6ec4b3f343cbb935f12e88a38de22c2463c173cd858160f96b4159482eb"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "cc61771760d329fd9c8389c5090a5e94dd49bc1d58baeb7651a782e0e9fe4431"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c",
+      "bytes": 21498,
+      "sha256": "5bf6f7aacf148f9a3f7592f8fd5abc0f56e585fe00c4ba00b7f70f45ff5b8a5c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "2e971ee8bdf987cffb56c43ffbb2950c551e9ee3a28b5457595c928f19716a07"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c.hash",
+      "bytes": 16,
+      "sha256": "40eb5e7948ec79148f14e3a48d213191ef2fe2c30d6b594535566143ca15d28c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.c.hash",
+      "bytes": 16,
+      "sha256": "274beed13418f8eca0ec5c5e625efff6057da8fb9fc592cb010974452edb3400"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.c.o.export",
+      "bytes": 50064,
+      "sha256": "e41948448376791d36007c5563e542b36595731d0d4e4e4aaa94746f7b96df06"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.c.o.export.trace",
+      "bytes": 1247,
+      "sha256": "4cc0b29a70a224dbdeed082f62bcbccc952ee27e5283ecd0e9c39c4d0360c2ab"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.c",
+      "bytes": 154674,
+      "sha256": "dba7442a4611ba5aa4a817d4a9ee5c910165b8e2d35d0b54da82c380963edbd9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.c.o.export",
+      "bytes": 519568,
+      "sha256": "be440c170cd4f6a3a48c9ce8b81deb673104624ff26188bcd7ed917e6b2c45cc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.c",
+      "bytes": 559058,
+      "sha256": "356869bcaf3673ebd7a44fb323e08aa6560d388698fefb7dc3de145b5fbb687b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.c.o.export.trace",
+      "bytes": 1247,
+      "sha256": "62a027c3f65c8f81bc8addedd2f5be714ad3059f5d169439f1e7d5eded810ea4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.c.o.export",
+      "bytes": 15824,
+      "sha256": "17d17ee2e87f860ac662be37fdedf95b950675af881d547a5d4b1f12f2c26f85"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.c.o.export.trace",
+      "bytes": 1251,
+      "sha256": "7e2c43d56abc334e8ab2d81a202a9e86d297135d3e6fc0da67ec7327e80a222b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.c.o.export",
+      "bytes": 57776,
+      "sha256": "11a13b1d84fdc30e5663c804889abe5b4296330638f7b33bc53092d1eadbab1c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.c.o.export",
+      "bytes": 316680,
+      "sha256": "cb2d4db0eb2b545a443c13c1f968b347e45a179abd595bc4d22df6df431d7cf2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.c.o.export.trace",
+      "bytes": 1255,
+      "sha256": "aa2a36d7f767cc559ea12bb70ce6283b8f0b111a3922f905a1f133e18bb0d5cc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Requests.c.hash",
+      "bytes": 16,
+      "sha256": "8f6703e158e87c0c2d52424195e6bcb236bc92405092686a55590bcdf3212c88"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.c.hash",
+      "bytes": 16,
+      "sha256": "8319f86ff06542cb78e95cd25abeb3213c426f3884f60341f14df931035e4acc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Warning.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "74e77760e6957b8a3732f9c69990d301d7c80fe752db144935c167d145cd0e83"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.c.o.export.trace",
+      "bytes": 1255,
+      "sha256": "d3775e7c9ee3f237d7dd49aada219376040d33eb357d54a0d379a3dfa33b6a75"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Location.c.o.export",
+      "bytes": 55888,
+      "sha256": "10b8bbaca2f2abe9715da36decc165c9a81b0384226be9cb744923eb9fced64e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "eb108e9c07df5fd939f9fe8979bb2e0885750508271021c2f3f4b1b9b0e504d4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.setup.json",
+      "bytes": 130,
+      "sha256": "b0533b2bb86a5e99e9e86593e27ca55878ba5ccd22f40f3322238b664582daea"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c.hash",
+      "bytes": 16,
+      "sha256": "349878e3154bc3b80777bffa891307a5377f1b38b5902d7bf738240d2a03e49e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Infra.c",
+      "bytes": 41252,
+      "sha256": "494bb4381d634192207879f18e8a143a03f49ba89467f4e60246593110e7bc5f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.c.hash",
+      "bytes": 16,
+      "sha256": "86f08d0794dfa440565589c892251ce52f437dfbcd6bcbc580913700d09840d3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/IO.c.o.export.trace",
+      "bytes": 1235,
+      "sha256": "d72279664c2aa254dbf6b946847075ffa4641fe3aa20b8b99cae4d07ab70ecd7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Marker.c",
+      "bytes": 30295,
+      "sha256": "1a63676a470d1c5ee8641fb2e637fe07f21b84aa7904094f0575c5985d90b0a0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "816d80a16f5365d67549a19ea3057e715ee96b6843f349bed6c23be385f3d274"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Query.c",
+      "bytes": 84927,
+      "sha256": "9c5e61b30d696d73d24cf65a2320147c6f3180a6e44b119897b8ea88bacaa443"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Hashing.setup.json",
+      "bytes": 969,
+      "sha256": "1ba14a7827231375b1794ff444b0b0ba15f534bfe7cd043ba426e433acee549b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.c.o.export",
+      "bytes": 42032,
+      "sha256": "40f1a4da04536c43d070f9eb06bdb330a70c95c6d7feac7e0528f44287ab3b7f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.c.hash",
+      "bytes": 16,
+      "sha256": "08a34f04f03185484dc597936166ef88e69cbf0de1d5e5818413a9de4eb4cb3b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.c.hash",
+      "bytes": 16,
+      "sha256": "31d05b82482f9e44a150037db45be03f23ef5ed47f3f90d1672b3c1d0dbfbbe2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.c.hash",
+      "bytes": 16,
+      "sha256": "b0008bd1aad67eb33a9e8f207250f7e0b1e2561d33788527cd005bb8fa58e99c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.setup.json",
+      "bytes": 4508,
+      "sha256": "23ffe98a6174b76f55b835aa5dd54da921408449d67f52f3b8408e21cb6e2560"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.c",
+      "bytes": 30018,
+      "sha256": "a9a006b3697263f832bdc12599b79478b700324736a11a39964d319a665caf2e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "a1d203bc33fddc3e109f43112f13b6782bcea64600288ec2de289e086f46fe3a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.c.o.export",
+      "bytes": 41176,
+      "sha256": "08ff3245ea8a635de90b8b4f85757b977e12d9814a7b5b15c53224d1c33dc517"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "24c55171cf40d5425bc97e62190ac714f7e4993528d9cbeced4753f592acf3b8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.c",
+      "bytes": 42251,
+      "sha256": "de19483cd4a5cd7a9673286e8b5ec1cc5c60474e9c9fa1f1d73462a42b9e4016"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.setup.json",
+      "bytes": 3584,
+      "sha256": "80983d50772f78b726f26a57a9e3a3e29f6470084d180717ee41991a4ff05887"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.c.hash",
+      "bytes": 16,
+      "sha256": "47ec73056bc9dc40c38c7c31f43d1b8f24edc138c79afb3b9e0d295a9b6a279b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.c.o.export",
+      "bytes": 21696,
+      "sha256": "71a50e865642d987fb5b2f6e83ede0a3b750317903af992702d02056cbc1cbc5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.c.o.export.trace",
+      "bytes": 1263,
+      "sha256": "242b497a17ada01d9d6dfe36394aea120a45e8948ec9609384bc59b88943a8bf"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "95a4d554c0cf166c0b4c37c617f531e8de870cdc61ccc5b0734b00fa5ffe5a8e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.c.o.export",
+      "bytes": 70976,
+      "sha256": "4b0179423ab62a1eaa67db696fc561dc9d098f8eee1c11a3c391ab9adf239f87"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.c",
+      "bytes": 59555,
+      "sha256": "9c7a9ea89c0e0e2234c7c00b6c925a7bc776d4c9a9c7d03eb883bed8c10c4762"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.setup.json",
+      "bytes": 5423,
+      "sha256": "4f313c62fbd0f2a2fc1642bb5c063c2cc49114aeba3c7a0aac55b5bdcf928044"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.c",
+      "bytes": 104295,
+      "sha256": "7492b63a12915d57864cb696df03f0d617dffbcfeb5d69d884b5cc61a778f303"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.c.o.export.trace",
+      "bytes": 1271,
+      "sha256": "d082fd76a36ab7e19af7c47611848263407d548c95b3e221e6e8477ab0ffd447"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.c",
+      "bytes": 65673,
+      "sha256": "ed78635e883c249bfac98275edc537ca9af69ac2a2fc34725f650c83a7f02252"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.setup.json",
+      "bytes": 3582,
+      "sha256": "15d9e661c7b81c1e60f4b75a5b836f00b07f9c5c404e50ae8f585ec1a22b8f04"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "6db478c0dcdc67edd433983457a1b1afc4ee458ade89cbdf8c6eed1649dc2142"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.c.o.export.trace",
+      "bytes": 1275,
+      "sha256": "d54e530a8ecd011a03f26be2efefb227a4c4d88764feddcf116e61306d837ae6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Azure.setup.json",
+      "bytes": 4042,
+      "sha256": "007bbe524f1dfed8e178518b0df3a8bfce5736092a381f72d5d94bfbd1aef043"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.c.hash",
+      "bytes": 16,
+      "sha256": "24a3023fe6b6a9e2af7bdc00db568fb4a1b1743594e9526d54c533841af1881c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Defs.c.o.export",
+      "bytes": 28248,
+      "sha256": "73943ab1798268117ff9111456c723fd2792c0f4c3a13b8f398dd967ec4f15d3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Rclone.c.o.export.trace",
+      "bytes": 1279,
+      "sha256": "48c04a037bd9cf5dda2de3a36232dcdadf2e653f932f8020da219b2aa5f48769"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/S3.c.o.export.hash",
+      "bytes": 16,
+      "sha256": "d4985f0549a90c42f6c25adf598a4e96d9e2c2e3e216902e0d64221f3dfee931"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/ir/Cache/Upload/Curl.c.o.export.trace",
+      "bytes": 1271,
+      "sha256": "7312fec9acb54b6fc61f06af0352a61d89b9c0acd2c59ab9fea63b215a7da2b1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean.private.hash",
+      "bytes": 16,
+      "sha256": "6bcd3754602c55f3e8a86677e1f35d2e75b1344b5c45b2b267c9973d528c2cbc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ilean",
+      "bytes": 92564,
+      "sha256": "84a1e78307aafea89ae4effb50787b2fb13e70cd279390e3aa63dc782188d1a0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean.private.hash",
+      "bytes": 16,
+      "sha256": "b9980299f867d345e6f5cdc6ddfa83647938c1473e12eca029c8bd018ba7320d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ir",
+      "bytes": 58240,
+      "sha256": "c9fdd32a0750e0ded98834a0f9a76cf83922689096b300348571de980266b450"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ilean.hash",
+      "bytes": 16,
+      "sha256": "a03568702a114a2cf623d8e88a34bace827b36dcfb6e75cde5b2e9cf8722be09"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ilean.hash",
+      "bytes": 16,
+      "sha256": "534584de45eca92bd63a715f530c4794f8d79801d2e1cc514df2ec68405e61d4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean.private.hash",
+      "bytes": 16,
+      "sha256": "d413bcf36e1c575916e2b6b4491407df4d13a986c1832f2d3f4f39a62be65fe5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ir.hash",
+      "bytes": 16,
+      "sha256": "8bd1c72f01cb51b50bd73aec3658921fff837559e983a7b7e557b081723d2ca3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ilean.hash",
+      "bytes": 16,
+      "sha256": "1d9e4922d34ef79917d7a27edba0129af27e7c59299f560cdffeb9c19efc4b98"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ir.hash",
+      "bytes": 16,
+      "sha256": "b438e946c47f1f817adc22fb66b775bfe3b83fd0f14e3d2d8627c5c9df5cbac9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean",
+      "bytes": 24680,
+      "sha256": "948311e7586dd5fcebf61f812009200df58cf01be28289c9db0a689b7161c918"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ilean",
+      "bytes": 9963,
+      "sha256": "b55c3210ef7c23b431c38e80203a4aa00918d75af55d8fe0f2e89a4e4940c13a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean.private.hash",
+      "bytes": 16,
+      "sha256": "1208e151e2058e409f7752b58dcc22eb32a1f59789c8c88bab77fd811753fffb"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.hash",
+      "bytes": 16,
+      "sha256": "e9b40a8d950342160b19359fe5a8b9f35aa54187b8dcf86a3ed5f19b655a495d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ir",
+      "bytes": 35448,
+      "sha256": "3ee4677f6dd90b89ed762e7bd4bec9595476bae18094f0746d4bf1b767fdcfdc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ilean",
+      "bytes": 3340,
+      "sha256": "601f1a0d929973fbde8805eabbbec75a28af0c93a097a7220d36005a5d8636af"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ir.sig",
+      "bytes": 176,
+      "sha256": "e017f9c694950ee6f2f17de57f17d773e71bd96d3954eae2eb929162b5ef2aef"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean.private",
+      "bytes": 88920,
+      "sha256": "bda0cdf454fffeea3e11f606b9c3343b03f81bf6e5831ccf94a72f52958514d0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean",
+      "bytes": 10048,
+      "sha256": "dfb3a4d2bfeae1db2467c5ec48a293e206d79b44de84a7076d70462775809afc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean",
+      "bytes": 283688,
+      "sha256": "063c573c323680fe8c91e262f3a6ba12583be587c7eb8d47adc8793971355673"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ir",
+      "bytes": 88928,
+      "sha256": "a0d2429526564126ce7a402b3eb3017412c5cae2afe27eb12070f5ee2563c115"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ir.hash",
+      "bytes": 16,
+      "sha256": "48a2b419ce93d33e0168a38ff8a870c5b92149545a409a774c1dc7df9393a6c0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.trace",
+      "bytes": 2682,
+      "sha256": "1e97490bfa38f43bb970563c79241ab16b45563d36bc5e19058cfb9567b46e45"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ir",
+      "bytes": 132808,
+      "sha256": "0e90bbb14c67d7e7c250c01d7e500bd59d3129e317677e482a78e2ee14177c2c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean.private",
+      "bytes": 206584,
+      "sha256": "717047a823f391f2010635c999913fb1e153c3fd30baa7354d17ce13c7f057c8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.trace",
+      "bytes": 2429,
+      "sha256": "6fc47032b28ba4ac321e964a01f9f7773ef0e7d4c3754f0ee0a4fa77fc858f83"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean.hash",
+      "bytes": 16,
+      "sha256": "86f2a145234acb3fcc7224fc879f83a959e661b4284bc053e0319f12e263e25c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean.private",
+      "bytes": 672040,
+      "sha256": "3f9fe048e7bb83352a7e458a9000c1d233f99aa596936f00cbbc142445e4b13a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ilean.hash",
+      "bytes": 16,
+      "sha256": "ceea01a7aaff31c3919f792c48156c01bd24d21442a0832d9dd6b4099e4fcf5f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean.server",
+      "bytes": 11184,
+      "sha256": "14821e3b4b6fa02567838475c32728f872388808a4b3c67dbf785202bd2eff06"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean.private",
+      "bytes": 366472,
+      "sha256": "1757844a5f5433f8e94d9149aa03446c61e4ccc00ba418aa65fe8baaba99b236"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ilean",
+      "bytes": 57260,
+      "sha256": "7fc763224f6507b5e67af6c3b82104735bd5f18c005cfabe242cff7dae8232c9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean.private.hash",
+      "bytes": 16,
+      "sha256": "a83f478dd3d9ae7fe88447a6d15d3b00c4e03d807005aab13bbb512e98a34dc4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ir.sig",
+      "bytes": 176,
+      "sha256": "3871bbdb89569794edd225a7737af676cd8eaa683c13484bf108cb439e2aa9d9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.hash",
+      "bytes": 16,
+      "sha256": "64689d3e7f2167885e684731b8e73c96792f2bc152de2b434f74c2d3c1a7e8ab"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean",
+      "bytes": 45184,
+      "sha256": "560d05b8b7f5787e5a62c20ab767c174c307ec35e77b19adc58873860afcdcc3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ir",
+      "bytes": 15624,
+      "sha256": "310aaddf2b4dd62881184ef18e4a9e3c49a0f0817b0a55b9362b30c6d1edca58"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean.hash",
+      "bytes": 16,
+      "sha256": "c3bc5b1c0d6680384a16c28c3a8e231ed135d07ae2a1b02ade3d8f2c5e20a23e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ilean",
+      "bytes": 3312,
+      "sha256": "bb76fe6bb713b71082897564a8c9a37061788f2ab4275ec6edb4c98f9dc7e18f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.trace",
+      "bytes": 2563,
+      "sha256": "bbd628a1027b2a01cc79a0ea65b2751c0029faea9c504e9fe8fb4422319daa00"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ir.hash",
+      "bytes": 16,
+      "sha256": "b25c504c24a0a3ea6c977ca06efd1143c9958a0b4ef31b4a2caa598190c7df09"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean.private",
+      "bytes": 163512,
+      "sha256": "3cd30f657e9f3d5fdca207336af613da9f5013d63db1a207ba939f5b6a829992"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.server.hash",
+      "bytes": 16,
+      "sha256": "8e6e82c0a372e9b0dc81e82e26f789bd3909344ece3f269bfb766b02554aa791"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "52d4dd59a831227601aa010cf3f291bcc1dc5a533643bf072abf6a000b35ed81"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean.server.hash",
+      "bytes": 16,
+      "sha256": "4b0ad125d1cbde2f18b87aeb8c309bde5f3d24aeffaa9e4fdaf87b7788db53c5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean.private.hash",
+      "bytes": 16,
+      "sha256": "0f219b47eee92ea5293e6677cdd5777fc1901424aecdf320eee7b34e728caba0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean.server",
+      "bytes": 8344,
+      "sha256": "cdb953f1f27223372619f1a8cb4511a42e0986622f7b9bf93d42606f5fe2e7ee"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean.server",
+      "bytes": 9832,
+      "sha256": "8fe35ca745085812b3836e3734b5f94c6c406f1d103399789b799803290d226b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "359a4215763e36c2e721006a7e3dbf499c0cf94f3aa7472b070f06ee18ee6dbe"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ir",
+      "bytes": 684072,
+      "sha256": "6c9d70356bd57893831a541de2df20af3024b32d7d2aebe4c6c136edc922aa08"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ir",
+      "bytes": 20520,
+      "sha256": "0da01089bc5c2cc6b66ed0e7dda39cf0257d6d765d1d38046105aa783e196b2c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ilean",
+      "bytes": 15015,
+      "sha256": "bbf56b14a33648e179c273d8c992caa869c83a36f862c8fe2df73c3fb2703d46"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean.server.hash",
+      "bytes": 16,
+      "sha256": "dd0d726780287969bfc0f296ee56d33efe68c734448037dbf4884b4247622767"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "6183aaa179445335a9bc3401ef4f4b8930e9a60b3ed129dc1de77b19ad192e7e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ir",
+      "bytes": 30248,
+      "sha256": "894dba53957326683cbf538a6fbd4889b6e94058c2410263b83865aa78278c4a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ir.hash",
+      "bytes": 16,
+      "sha256": "0010a642bdfa3c97e2d164bc4051b033cd9fa7ca6aaebbf24f68598724d66cb9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean.server.hash",
+      "bytes": 16,
+      "sha256": "8b0b84b438d5e5e7a1819dc872fb2e50cdfb518340f3d4b364856187e8c94fa2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ilean.hash",
+      "bytes": 16,
+      "sha256": "899d9198feba7acf5e6165c77ccb7b8488b8f568e1a791bf2dba90dbf72ad6aa"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ir.sig",
+      "bytes": 176,
+      "sha256": "207ba481badf9f92f00b5636a1c573cfa5d9fe786c6cefbbb44e3376141740b7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.server.hash",
+      "bytes": 16,
+      "sha256": "b8949ec6b2e012f5844bb3c1f50a1308d4cd2565cf841baf6c00f3cfd546965d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.trace",
+      "bytes": 2436,
+      "sha256": "f3359833bb92a1b8f0ea47766e049a7d7c527423be6c4666fd19179733665330"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean",
+      "bytes": 134896,
+      "sha256": "082039fd22ace5112e1cf0952517bb94c4020e67f7bc2d46802709147be871f1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean.server.hash",
+      "bytes": 16,
+      "sha256": "0767b6bcdec7d7a1384df077d8465f7e8a3e961aaf4bec8166cf05e920bf06c7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean",
+      "bytes": 18648,
+      "sha256": "0308c788fe1c7d0e556e8abb84efc52699ec76cf0a5fde89b6d2cdab7d231c81"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.trace",
+      "bytes": 2705,
+      "sha256": "8ad2d70d82c16ac94abde0b75bb32f995fea0dc8ef5e36914425b30ed36a9bd0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.trace",
+      "bytes": 2568,
+      "sha256": "aaa37b4026fac0743c704247eca017594d9100964315c873e16a2833d66ce66a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean.private",
+      "bytes": 88888,
+      "sha256": "58281b3d9ea8d7fd36229034d1105c05b521a619ba9c5e80769d4011a7132c8a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.trace",
+      "bytes": 2562,
+      "sha256": "23b043bde507ce6636ee0c241fe8b5e76de0a5097f5ab5ca3bc04744d32286d6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ilean.hash",
+      "bytes": 16,
+      "sha256": "af998b19d2a4e3bd9835a0daf77c06d3130d9b1d855e5e7a6d11f8c86ae18cd6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ir.sig",
+      "bytes": 176,
+      "sha256": "4f0e1480e9ea269a9f107c41623a7d77d76f1c2c806d4bf69dbe755da1378fb0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean.hash",
+      "bytes": 16,
+      "sha256": "e7c7de9623bbe74de2d8db64763ca5c2c635ecba412362e2f193f63bf2318ed3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ilean",
+      "bytes": 4707,
+      "sha256": "ca8520cec4869eb83f96a34bdb464f037e94e9a06f0809519baf629522dc09f2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.server",
+      "bytes": 28024,
+      "sha256": "2cd438103590ec212c6d4549c511c09fccc097b3f1d29c516843f96c5d3ecdd8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean.private.hash",
+      "bytes": 16,
+      "sha256": "1235fef3ae26b7537010bb8dd27286540708a7b8798078a3a4c8e0f04b412218"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ir",
+      "bytes": 260136,
+      "sha256": "7361433dd79ffb9f561f2dc59424d3116cdecec3cc9276eb1f5e7d99ca1fc56d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean.server.hash",
+      "bytes": 16,
+      "sha256": "d5de44529a6fecf551f750aaf8a6ed0407268a8e1425e437b7010e9772845efd"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ir.sig",
+      "bytes": 176,
+      "sha256": "be82897a8c57e283baa4ba9e1b2eeca0d1d207e07f001b55c5bdec4d95e769ee"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ilean",
+      "bytes": 14448,
+      "sha256": "a87b4f79cdc43bfcf592827e349420e6d4252aaa77fa1993688bec4394002095"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.private.hash",
+      "bytes": 16,
+      "sha256": "46400c0d798939427aa427318a486f6973a70c06b8d67a76a7c0708ac2c1303d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean.hash",
+      "bytes": 16,
+      "sha256": "afee4a929fa295f2326794751352b1e7f691a451c3425bbc55b170d317c71b03"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ilean",
+      "bytes": 3962,
+      "sha256": "e4d84af35f2f5f93f619d71011573a052422fb33a6f027ac29c61f3842e77eff"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean.server",
+      "bytes": 3720,
+      "sha256": "ceb299133626758f283537602b6d7aa310533e17b5c37cc7506c014203ddb204"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean.server.hash",
+      "bytes": 16,
+      "sha256": "9cd103e6aeb0999fd984c30903d0725d692e14767854a934f99625b0f5a3976e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ilean.hash",
+      "bytes": 16,
+      "sha256": "45bccbeb33cb56bfb720430669e83784a7150779948ee585365da22e808190c5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ir.sig",
+      "bytes": 176,
+      "sha256": "d45f2080816f5e8b6194805c090c95e952415a97b8d5542da9d569de11528cf8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ir",
+      "bytes": 24896,
+      "sha256": "6500d431a00203768fa180d8c1d78290222799d4d98e711706969db44f1e1209"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean.private",
+      "bytes": 26320,
+      "sha256": "7580603e88a10e4e510ff10d705390ebc34c95b46d4487ef64fd876309273176"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean.hash",
+      "bytes": 16,
+      "sha256": "dd7651fd3ff194f067e066f84c940aa277ffed132c8e96ce4b22bdc5324b2716"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean.private",
+      "bytes": 62944,
+      "sha256": "69b972d7fdb2268574663e1d9f7919f8f3a2401fa242dd05ac4f14970f0214e5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean.private",
+      "bytes": 197544,
+      "sha256": "847eb46249643af5537e8cd99481461efb76859d66a28fa02262365bcddcd64e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean.private.hash",
+      "bytes": 16,
+      "sha256": "04d4db38227d7934b9f5dea20c1edc54f8aaef6b873c2b7a7a5cc2426376343b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ir.sig",
+      "bytes": 176,
+      "sha256": "16b2c9ab449715292d6a27f23dc75a98f7017ba1a5ac3883ea38425ec67a21f0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ir.hash",
+      "bytes": 16,
+      "sha256": "b9e9db4e041a421ba96c1c2111a6c309b5d69da920f064e3d0a803d5d5a8cd9b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ir.hash",
+      "bytes": 16,
+      "sha256": "f090ea27fcafdfd5eb2fb2cfac66d9a2e9086a8e0513e31832b9990cae227407"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ir.sig",
+      "bytes": 176,
+      "sha256": "79d83d3e0bf6a12c6ff6eed2a180cdd77482592ef6591ee0b704638483f0cec0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean.hash",
+      "bytes": 16,
+      "sha256": "a71b53ddb9d3807bafeb50ee994daeeb9f518625902b71975aed05a56cf0c72e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "64dec04873662d9399ebb420502ad5ec4ecd51b77c6d9f0e3c6b846b71a3994a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean.server",
+      "bytes": 4504,
+      "sha256": "4b87f2aa7771569edd7bfdd1a25bfecca34f10d3399613f3e76ddb89c215cdfb"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ir.sig",
+      "bytes": 176,
+      "sha256": "f9452320d11fe9314480bf478758441974a89651e5d7fbc54133556514830900"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ir.hash",
+      "bytes": 16,
+      "sha256": "e1add5e93980b0bcfbc742e372814358fbbfe1bda4e1715170f3d0bafb8aedd9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "9c8bfecd22953c7c6eac3839cc191e1e2cad4e62d5a022cf0d6a56f72be4233c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.olean.server",
+      "bytes": 1832,
+      "sha256": "75a35499b28708f7fd596c7796703e0c7b2e723ab96441a6798f7cb006b05fa3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "f2a0add7729d95a0d7156ab000c8e447a3f6ad9c460ae0410e1e528fa148f74b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.trace",
+      "bytes": 3050,
+      "sha256": "dcb4d074ede1bd7da3f3e66caebfe42dd185e967aad546e28a8b2ff62cc7e62e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean.private.hash",
+      "bytes": 16,
+      "sha256": "c2bdbb577db9c04a66f8e17ab0a7ab4c4f3389c23aceab1ae68b67f14b92912e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.server",
+      "bytes": 37456,
+      "sha256": "eb38b9f92d93bf9181e74287240744b9850212172260785acacc35eb69d1a1df"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean",
+      "bytes": 28056,
+      "sha256": "5428aaa992210365b11f1a8f6edbd651b52a2eb918c5f0a025752c998121840f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "c2dda89bc50e23299657feac9d5d1027ec70b742f3e847c0bf1ca1cddab33fe0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean.server.hash",
+      "bytes": 16,
+      "sha256": "f2d82f9b957f9477ea0519d4f4b4d4f055930e033987d4e67802d4a7a0596479"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.trace",
+      "bytes": 2545,
+      "sha256": "bf835fbf718678337c798fd69d3e74350b323f3e07729665147a799555cccf94"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.ir",
+      "bytes": 463904,
+      "sha256": "0d5b84b0967021f86fe721019390884d7d7dac142f3575974d5f6fa1182da75e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean.server",
+      "bytes": 3400,
+      "sha256": "eba6bf57fdc00206fac330ac177ef1d740768b91ac73e4fc5596d0a60c9c9865"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean",
+      "bytes": 26136,
+      "sha256": "fb1c2d48112f032b3cdf806619329d2275110c2824dd36165b1daba8aff65fa8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.olean.hash",
+      "bytes": 16,
+      "sha256": "d5abe18be81b2dfadf6ef227573d6be0fddabe36479037f7df0d304b33d74256"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean.server.hash",
+      "bytes": 16,
+      "sha256": "81c2722aeac08632ef4c6a1e29a9bdf4dd355709ff02873dc4c88fea10e03653"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ilean",
+      "bytes": 8168,
+      "sha256": "1fc0ec70c15a542b59183bb2ed1d35d699d5b23efb7f1c659c46564e1c86a5c2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ilean.hash",
+      "bytes": 16,
+      "sha256": "3664520a8dcedf7e5af61a935b25de03f0a3b7d310c3a7956d0fcfc7d976c68f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean.server",
+      "bytes": 8376,
+      "sha256": "ff3b2c069e6ab345ed05872f833a5487a8e862d6a723fc27ff119cf6c04c1736"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean.server.hash",
+      "bytes": 16,
+      "sha256": "dd01f14bb35d70ed069640f7b80d0f45a7799591543347e8b8ae1c8afc2853c9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.private.hash",
+      "bytes": 16,
+      "sha256": "1290fb63119919e380beeb587b6cc426d19aead88f5a892da74dcc0fcbf5fd15"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ilean.hash",
+      "bytes": 16,
+      "sha256": "9b24dcf1dfe58862ac9b3592cc5f15072397a4c6061205ff8845e73c12992746"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ir.hash",
+      "bytes": 16,
+      "sha256": "14e7c7434552550dc1515da0b1299f989965c0399517403cf136384ed3457042"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.olean",
+      "bytes": 9968,
+      "sha256": "ef7bf9ae8fcadc0ff7e0cf62c637a201ca2c00545253c0c644a8ea769e045b2b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.trace",
+      "bytes": 2429,
+      "sha256": "c8fc69dc1238697f1296f801ba32b33d199a9dfee2b948cabf165f792eb1bd0f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ir.sig",
+      "bytes": 176,
+      "sha256": "f747b8cb4fc2fe51952a412f0c62b0095d6f2ccef21ee56405b76114132a0901"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.trace",
+      "bytes": 2557,
+      "sha256": "32745963b8af7384035bf4378d302d33d22488d2f457b2fae1321a35bb467f98"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ilean",
+      "bytes": 17618,
+      "sha256": "08291ca565c1033e3fe35206814e7817bb1867f6ee8894f1a4ac4fc12d5db6a2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.ilean.hash",
+      "bytes": 16,
+      "sha256": "55cff0553b313569a7e91e759f316a85b63b597271bbcd57299c2babfebcaf89"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.olean",
+      "bytes": 90688,
+      "sha256": "d72f2d36e132b0d129b1f810c38aa79a996f7d2d2065be78c2c8c171029d56e9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "6f09c05e42a501ef335c9c2f7ef5a94b17e98af876afe60e39c399dcc1c276f3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean.server.hash",
+      "bytes": 16,
+      "sha256": "f3eeaeefda414f78f5dba510581135570c11a4f227b95021f3bc6ae7354da8a2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.trace",
+      "bytes": 2570,
+      "sha256": "7957a9c9b70a75999444481e75b3d2ad6b8cff5fc63122ae224ee714598887a8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "94fc0db85d08a95e170ac3ab05eb1ae8b36fa10e4d854ebd35aa59bd21606518"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean.server",
+      "bytes": 2520,
+      "sha256": "dc4dfa45134ffa504c861cb12777532fb7219a0d1f1e57074a22c657f63793a0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.private",
+      "bytes": 2070784,
+      "sha256": "3f8260d8363f883ffca0eb449125a85a256b61d5562939f119200cb4f815383a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean.hash",
+      "bytes": 16,
+      "sha256": "e3fa5b6142908f42c7b73b80daa51570abc31a32a8d04183cca7bfab38e66564"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ir.sig",
+      "bytes": 176,
+      "sha256": "713a87e7e1b49466fd4bfaa246ef477bbd02ff00734f9d4d1e6eafaa4c4344a0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "6cb3544fae3234c962dc0dd77869dc1eace0f7b80d1d1fa911a22584863df2ba"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean",
+      "bytes": 12856,
+      "sha256": "bb632940656b4e69196a67129afa0982e69ce2a6dc43501f92032c7fc0a7ad05"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ilean",
+      "bytes": 7924,
+      "sha256": "285089cb53c4b16512a5486c309c77c3e94fe4cc25e58da2c7f3587c2646abe1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean",
+      "bytes": 11432,
+      "sha256": "45e3cf3c1e137ba25d39bbec32ffdc9fa4453c01fd96ae2188cc64ced4ec22d9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean.private",
+      "bytes": 88520,
+      "sha256": "8623c49c99cb04425a40ee0c334ffc0e95328d06ab4ad41f54049ca458869335"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean.private",
+      "bytes": 103576,
+      "sha256": "84e7d2fa9f5c99ce72eeebc71d5bff2c82217bd5d660c4d85446a430fdada238"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ir.hash",
+      "bytes": 16,
+      "sha256": "209249c0146698e8a15994d873205ebd91d36cbb445372c6014d1265f0dfed5a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Marker.ir",
+      "bytes": 31864,
+      "sha256": "7f8fad716b8462a1580dba2ffbacc0628fc06621dead7b20b235dd5632778db2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ilean.hash",
+      "bytes": 16,
+      "sha256": "c98a4173e7853b2d2adfdbe48edb162ea2809a7223eb40c64c6cb7fd1167c44c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean.private.hash",
+      "bytes": 16,
+      "sha256": "371e8fd0761ddb9bcc5de8fc33037333b1fe829e5cd441bc8f37e691327cb1a2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.private",
+      "bytes": 1252816,
+      "sha256": "b14689c7ec8f1da4d55924aa89a3b54102577bbcace2725793fc8b98bd0600f5"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ir.sig",
+      "bytes": 176,
+      "sha256": "063bfc1514679038a215395ff45c3303ab0ee36ce47a72e38db5dd17b91f8bb8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Location.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "da139f82c79253ea927db08da875149f2ac64f2980218a79ca2d0858ecfcfd34"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Infra.olean",
+      "bytes": 60984,
+      "sha256": "fec8d5081f296ed1508470fe8e007137c3e28c44e7ec96db9c57cd9f548be98b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ir",
+      "bytes": 84216,
+      "sha256": "8a80455517872952ab89f92d7cc7c865348944acccb95ac9c56e6f83af23e09d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "97abe7dc66ca28510e454219a588959da538c9f927438ec180226541e9db9c1b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean.private.hash",
+      "bytes": 16,
+      "sha256": "786f8cdfbb25a28de3c02f7371766d0fe49cdf5672b6da33ec1b78f550addd70"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ir.sig",
+      "bytes": 176,
+      "sha256": "a6ad60076c3137b2dc16819489316cde5850bfe27bb0137c362aabb8c28df06b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Main.ir.hash",
+      "bytes": 16,
+      "sha256": "2d3178f003bca9a1d31c34c9d44bb201ffd00b5175be7ed7d52a0afebd383f00"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "a43a84f1d8e83ec36f034a1f96e5ddbfdbdc8472bd02267b9fcfa83e04ced522"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean.server",
+      "bytes": 3520,
+      "sha256": "c07649b56d1d2156ac6cd430261bd26f721014af8c30a0bf227d226df92678b9"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ir.hash",
+      "bytes": 16,
+      "sha256": "8361f4185e354dbd933139d7296016547b4d56a42492550ead65b82e77b13579"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.ilean.hash",
+      "bytes": 16,
+      "sha256": "ffd9bcf22c5d604627d581f8e702cbe977da4c30d3a761e1806ccf023cd317f8"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean.hash",
+      "bytes": 16,
+      "sha256": "b001ad49450501375ff4ca943733e4d9b1c2699ec679edad39125edcba27d3a4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean.server.hash",
+      "bytes": 16,
+      "sha256": "8ea4771e703e4cef039e09d26dbdd5787ab3ae558fe8bda53911ddf85075b1ec"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ilean",
+      "bytes": 11592,
+      "sha256": "9a8d3ff9544af152df1a4be6752137195061e97dba5b99e39de6e298a2fa42ba"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Hashing.olean.server",
+      "bytes": 6808,
+      "sha256": "231318868b57d198cc5d474541dacfc97b8797f70fad7257eb4ca543364fa200"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.olean.hash",
+      "bytes": 16,
+      "sha256": "a30846317edf7ef41682a72682853257c164ca9a1a453ecaed0f3c6e26c8f2f0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Query.olean.hash",
+      "bytes": 16,
+      "sha256": "0cf0c40e6a2b262b3ea67d87e6bc74250a32a79db1a5c82c94a8564a7b9f009f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload.ir.hash",
+      "bytes": 16,
+      "sha256": "37df76f88084c584c4c718e98706c796a4fc152c89661d03cb9fc4a9eb0dc07e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.trace",
+      "bytes": 2692,
+      "sha256": "da6254eeeb7f5a52b9be52da11ecd9556b0f0bbdbe1f78aca7614eadc8f16510"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Warning.ilean.hash",
+      "bytes": 16,
+      "sha256": "75dee1367cb69d8a599f15ee48acc3317410fd50c930d9bfac064908e3d60a8e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "b18fe738d94669b84a69efc16c378a0b11cc06105201dacff5ecafaed747c962"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ilean.hash",
+      "bytes": 16,
+      "sha256": "d2e2ce9fd6afe43a536c43248620b09295b02c66156b532db9254fd1fb995c4b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean.private",
+      "bytes": 96424,
+      "sha256": "6c32fe9bfdb1fb5f8419b6504c280d76c4bcf9d64ef9d0f6bf2178bf194d42dd"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ir.hash",
+      "bytes": 16,
+      "sha256": "13ad1715b699b6d9bb322b18f95e6b54a216d1241c9906fb67f5347b61e8bf23"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean.server",
+      "bytes": 9744,
+      "sha256": "10f288737ff8fbfdf1ac61ed9eafa99c39f27f0f511896b9b6687dbc5202aa71"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean.private.hash",
+      "bytes": 16,
+      "sha256": "fb3d33b1f7e9c73b347fea24e287d014a44ac348099436e7cce0df13e27260b0"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.trace",
+      "bytes": 2738,
+      "sha256": "414bcd584163b48286bd5f7ad4c568e0295f6b9d431a3606a972abf71c788d64"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.trace",
+      "bytes": 2610,
+      "sha256": "974848935b0df016e840c0c72ff4129c4117ce95f6746918b6dbee844e6bbb9e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ir",
+      "bytes": 55712,
+      "sha256": "a6ce811de68c7dbad7ca0326f4b7deb511c6196a7a562a16d3043baae498efe1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean.server",
+      "bytes": 6192,
+      "sha256": "8a7667d1c481983c7158fd5eb3284f4283bfaa66cb4a64cccd85238b774b8c18"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ir.sig",
+      "bytes": 176,
+      "sha256": "4fc45a9d7e541a0f71d970d1d838233309080be46cb55bc95e87313f6d3781ec"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ir",
+      "bytes": 65872,
+      "sha256": "99a0cf0b3a0a9e53aa8b6fabdfec3a187e6482e3685dc5c64df9c53fdd15b3af"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ir",
+      "bytes": 29152,
+      "sha256": "ddb03257925fa6b6072c89a5367a6989fb3c31a0d61f4a1bd3d3dbb51536fa83"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean.hash",
+      "bytes": 16,
+      "sha256": "f276b88728c667b9c67f5ff7df96864c946b0f7de5bf08dccfb251afe1cf3236"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean.hash",
+      "bytes": 16,
+      "sha256": "20f157b8ef1bb994db7462848d3b9de4986ef6d56d9cb952acde214fa7658e1e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean",
+      "bytes": 14696,
+      "sha256": "4d20ea8d4e405f768314d5745ba06e4fad3beabf958117d6df5916ba0c5f28e7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "3a40ac95c0b8c574d11954638b0d7b9cf8f4e8aa4231aa68f1dc01f70546674c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean.private",
+      "bytes": 66440,
+      "sha256": "1080bc2a7291996d197ee477ee1aa2e86ab3f94202aa09bc4a31a4ee9f517dc4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean.private.hash",
+      "bytes": 16,
+      "sha256": "9600dbf849b71ddfacda52512703971b14b7d1b058514b6d1c1e120b09c97c83"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean.server",
+      "bytes": 4952,
+      "sha256": "9e165a7dec99196d7122f2b0e8f2aecf21bdd7219243c3c29b629ca265488f5d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean.private.hash",
+      "bytes": 16,
+      "sha256": "1278fc746d23e41d910d954becd864b09a3c89eb135f56163d42aa353fb0825b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean.server",
+      "bytes": 3472,
+      "sha256": "7ff686258229e4c591770a52475fdd8ef8f1c8e8d6d4eec4ab5ba5372a86a935"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean",
+      "bytes": 18216,
+      "sha256": "a5749d7917ad4f3aaaf2c102f87e3a25cd3bb5ff00e4ecd192b8725e60d4aad3"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ilean.hash",
+      "bytes": 16,
+      "sha256": "07f4278be1ad32ed9026c4cb47031f28c50c0d0f16a01e600b843b806d0ec4b1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ir.hash",
+      "bytes": 16,
+      "sha256": "ecc138867a926ea1cdb2b1493349715c770a8e7c27801536ef16677effefe79b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean",
+      "bytes": 90200,
+      "sha256": "71eb551e0b5e98c6cc1709d400897160a01ad82bcfa3b7ba57de48724d512081"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ilean",
+      "bytes": 8227,
+      "sha256": "d0184d904411aad41abcdc7c87d36b4d45e5d150e4ff0cc0442b7fbfcea09366"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ir.sig",
+      "bytes": 176,
+      "sha256": "4db13df0b12cd7f1fbd20d0525b001e8d6ca07c7dd2c56141c974ee9f7996607"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean",
+      "bytes": 59152,
+      "sha256": "8badea57a8fa2a72857365cdcf0140fdef9c27df978c116cab784843e3c4a308"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean.private",
+      "bytes": 174016,
+      "sha256": "3c268848a4c093a78ea57830773006073f7f0da662eb11a682bc62837d48bc10"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ilean.hash",
+      "bytes": 16,
+      "sha256": "96479e430228dce117879931424f050b9f85f57a9e19ee286481b6b009d4d7fa"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean.server",
+      "bytes": 4064,
+      "sha256": "bc198a2d3569d48e5d5ed4bdf59de0d73994b583b7124dee8788d05001e159ce"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.trace",
+      "bytes": 2724,
+      "sha256": "d0d18adf69af7685b13a942389362ae4e5d4e0f5cc5d26ea32e9c336c594ca79"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ilean",
+      "bytes": 5611,
+      "sha256": "725177fbc766da8070f5138bb8f22a5b64798e7f20d27fe2bab312321fd92a7b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean.server.hash",
+      "bytes": 16,
+      "sha256": "f8d7d4c9037a9e37e361ef08ad56532d06966b61f725274ec81ce333396d34bb"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ir.sig",
+      "bytes": 176,
+      "sha256": "fa912172de4935ca7e3db62ce7785ae39e00439f4fe1f70293a1aea67763a4dc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ir.sig",
+      "bytes": 176,
+      "sha256": "64ec27f69522b523eeaccf6fe63c5f82edd9eb6af9abfc77666e18ad955ad1dc"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean.private",
+      "bytes": 231192,
+      "sha256": "778e72600ce1539edf2c207afb57c519dee947eae3e556896997149d1b5677a2"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ir.hash",
+      "bytes": 16,
+      "sha256": "a66f94faff2679c362db3360dc6d0dfdee4726f37c1fda66b62229b4cc8a3bb4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ir.hash",
+      "bytes": 16,
+      "sha256": "da9f453fb353dea0a7f958ee710a9c60abd47f4afc2251ca9b4ffa1333b92bd1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean.private",
+      "bytes": 145128,
+      "sha256": "6a8b9b6ca521a846d796f18f799f663a46f516c6ceff494cccd3209e44bf39e1"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ir.hash",
+      "bytes": 16,
+      "sha256": "d112c861c3bde9c0d5c7cccb7eb9581f9e79015bfc2057d9ca64f6baa6d02dae"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.ilean.hash",
+      "bytes": 16,
+      "sha256": "a77bb6184f112e23f5cb0b76f4cb6be05ea82180e1c9a9ad8e44800fe0f6e80c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean.private.hash",
+      "bytes": 16,
+      "sha256": "f972f8f54bdff7d288e6aceb79047406083cd45ead9a28b148d234b3e9d59a1d"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ilean",
+      "bytes": 11477,
+      "sha256": "d35dfc444199d1eb531e7ea2631399f7075da797c60f0adc2ffafbc43b378f4b"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "c88a656ea4873c032a6ff3ea238a77fee0dfccf47c970ad459fe49141df16190"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ir.sig",
+      "bytes": 176,
+      "sha256": "11595889af4eba112cf709f1cdd2369fc1c8516b0a41c938a7c3cde04047b1d4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.olean.server.hash",
+      "bytes": 16,
+      "sha256": "cde59819767c2a40098154736cbade779f3f6b0f2cb853cbf08f145a56788f46"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ilean.hash",
+      "bytes": 16,
+      "sha256": "8a11c2ae0f7ea025b5ba419263c01aae4b35300a32ab4e2a4a28259c40f6228f"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "755f05226b12b168857d58c6c5b900e2f23fd7eae74b120b850f1f1afa980d9c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.ir.sig.hash",
+      "bytes": 16,
+      "sha256": "e8315010335587dce4921de07b997f9510edc45051a1270e0f211eb8b4f1a88a"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.ir",
+      "bytes": 82696,
+      "sha256": "9d85646980a001a3a1fce1cf974d8ae7cabdaa09c537bbaeb61135de146eff1c"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Curl.olean.hash",
+      "bytes": 16,
+      "sha256": "182fe92d48c460152fbe2caf273a94c1eb732ef2da2ae25bbd1d1801daebf786"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean",
+      "bytes": 14544,
+      "sha256": "7fdaee0996db9216c3a982714c7f77962c18a56def5cd96de484f26e4b5af761"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean.server.hash",
+      "bytes": 16,
+      "sha256": "8589d8e7e3a63a22dee6e28a7670741a8c8f29bb3de8f7457293ee5954a476f7"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Azure.olean.hash",
+      "bytes": 16,
+      "sha256": "a029421f09a50b7508cc8bea016eeba1564c45eed2b7962afb681e8484dedeaf"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.trace",
+      "bytes": 2738,
+      "sha256": "8a3f7cf3316a3ab1be5207d18acf58f13694abd9f5927815a1a1f2abf01777d4"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean.private.hash",
+      "bytes": 16,
+      "sha256": "2f1f346e0912440d43cfaf14a2e7691467297214fa39d6af6fdc6136ac432b6e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.trace",
+      "bytes": 2730,
+      "sha256": "a197707c9e804f908662bd90850d7d15b8fc61a7d6aed12c2581efe249daa816"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.ilean",
+      "bytes": 10161,
+      "sha256": "5896788d337aaeada488a8ecb7003a02c89812762e55938069434d61a688a252"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean.hash",
+      "bytes": 16,
+      "sha256": "771ea4de5b8866bd0c69189a35a5170a1245ee23d909741bfab7fb83689bc75e"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Rclone.olean.server.hash",
+      "bytes": 16,
+      "sha256": "77668bc8d8d063e262d96e760a0e23c0baf0568964af5607b7c0ed53967ae363"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ilean",
+      "bytes": 6897,
+      "sha256": "e6483892048b2c18969ff6773abe8b5880f40fbcfdaf3ef5b36a4ad61e3052b6"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/S3.olean.server.hash",
+      "bytes": 16,
+      "sha256": "537aa14acb791bc8b9c66d5a95178804b48e5f2a595e1df0419f618126307376"
+    },
+    {
+      "path": "/workspace/pequalnp-proofs/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Upload/Defs.ir",
+      "bytes": 37728,
+      "sha256": "60254eee48ca193b1beb6933650d815254b4f5659b16a96e308b57f2b92c4e67"
+    }
+  ],
+  "bytes_freed": 160337427,
+  "disk_free": 316145664
+}

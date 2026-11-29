@@ -1,0 +1,14 @@
+{
+  "verifier-runtime-install.jsonl": {
+    "archives": 2182,
+    "new_files": 7850,
+    "uncompressed_bytes": 1025273720,
+    "manifest_sha256": "214fe1cb84a66512438e6828aae21721e3b8809a0e0cdc3da792279a2c4c4ed6"
+  },
+  "verifier-memfd-manifest.jsonl": {
+    "archives": 6935,
+    "new_files": 25298,
+    "uncompressed_bytes": 3363761672,
+    "manifest_sha256": "39d325bc0ff1485f2a1c03487c37da9f5f3d1ba2d8c02a382a44cbdda69d4acf"
+  }
+}

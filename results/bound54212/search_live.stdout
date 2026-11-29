@@ -1,0 +1,12 @@
+found=0 calls=14149 states=4240 memo=9909 transitions=217690 elapsed=0.008096
+k=0 states=0 separation_prunes=0
+k=1 states=0 separation_prunes=0
+k=2 states=0 separation_prunes=36
+k=3 states=3 separation_prunes=1241
+k=4 states=63 separation_prunes=15680
+k=5 states=537 separation_prunes=59563
+k=6 states=1491 separation_prunes=80753
+k=7 states=1522 separation_prunes=39845
+k=8 states=563 separation_prunes=6214
+k=9 states=60 separation_prunes=210
+k=10 states=1 separation_prunes=0

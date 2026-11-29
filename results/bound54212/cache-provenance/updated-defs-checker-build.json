@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/workspace/pequalnp-proofs/tools/bin/lake",
+    "build",
+    "+PEqualNP.Defs",
+    "checklemma"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 23.421795299999985,
+  "peak_rss_kib": 2924252,
+  "user_seconds": 32.480585,
+  "system_seconds": 10.652296,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

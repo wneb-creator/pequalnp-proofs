@@ -1,0 +1,28 @@
+Task: pnp-54212-bound
+Gap: L-meta-54212
+Branch: pnp/54212-bound
+Base: 71e4a56caf5b96a017cb24bafb2fcc20b3ed1e85
+Prior research: 52d4bfa02fe6f9084a7031e69719321d807491cd
+Proof: lean/PEqualNP/Outside/L_meta_54212.lean
+Proof SHA256: 973fdae678a0302779ca66d71325d2aaa8397070f3a0a1b9cde3319654d46ede
+Format/import guard: GUARD OK: imports
+Real checker: INCONCLUSIVE; CHECKER FAULT: verifier ended without a verdict (exit 143), after memory guard.
+Final checker wall seconds: 63.594598
+Final checker peak RSS KiB: 6557972
+Final monitor: largest checker child terminated and normally reaped; no group fallback.
+Guard: 7.4 GiB estimated unreclaimable memory; container hard limit 8 GiB. No hard OOM claimed.
+Checker command: node tools/check-lean.mjs lean/PEqualNP/Outside/L_meta_54212.lean results/bound54212/statement.txt refute
+Compact target build wall seconds: 920.118933
+Compact target build peak RSS KiB: 6632128
+First checker wall seconds: 1245.056226
+First checker peak RSS KiB: 5779136
+Measurement: Linux RUSAGE_CHILDREN maximum descendant RSS; not aggregate simultaneous RSS.
+Independent search: no ten-gate candidate; 4240 canonical failed states; 217690 transitions.
+Independent graph enumeration: 1023 nonempty subsets; 29 eligible supports; all retain induced P4.
+Upper bound: explicit eleven-gate helper passed Lean against actual repository definitions.
+Independent red-team review: review.md; research delivery only, no accepted-proof claim or PR.
+Desk: initially withdrawn; latest row reserved and not offerable, no twin listed. Exact refute request acquired no lease and supplied no twin.
+Upstream PR: none.
+Sub-agents: independent_search (enumeration/certificate), lower_bound_review (review/Lean framework), lean_setup (toolchain/cache), sat_route (independent audit/upper witness), lean_import_files (verifier cache analysis; delegated by lean_setup).
+TIMING total=88.6 subagents=5
+Kit message acknowledged: msg-fe08a4fc3cce933ae42a66c7

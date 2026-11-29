@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "MIMALLOC_PURGE_DELAY": "0",
+    "MIMALLOC_ALLOW_THP": "0"
+  },
+  "pinned_mimalloc": "3.4.5",
+  "used_for": [
+    "checker-purge",
+    "checker-measured"
+  ],
+  "semantic_effect": "Allocator page purging and huge-page policy only; no checker, proof, pinned library, or build configuration changes.",
+  "sources_read_2026_11_29": [
+    "https://github.com/leanprover/lean4/blob/v4.36.0/CMakeLists.txt",
+    "https://github.com/microsoft/mimalloc/blob/v3.4.5/readme.md#environment-options"
+  ]
+}

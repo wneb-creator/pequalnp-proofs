@@ -1,0 +1,2 @@
+imports allowed: Mathlib.Data.Finset.Card Mathlib.Tactic.FinCases PEqualNP.Defs
+GUARD OK: imports

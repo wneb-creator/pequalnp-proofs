@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "tools/check-lean.mjs",
+    "lean/PEqualNP/Outside/L_meta_54212.lean",
+    "results/bound54212/statement.txt",
+    "refute"
+  ],
+  "cwd": "/workspace/pequalnp-proofs",
+  "exit_code": 3,
+  "timed_out": false,
+  "wall_seconds": 1245.0562260519998,
+  "peak_rss_kib": 5779136,
+  "user_seconds": 1155.586767,
+  "system_seconds": 119.834629,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "stopped_memory_pressure": false,
+  "wall_seconds": 25.0562244140001,
+  "peak_rss_kib": 6214644,
+  "peak_cgroup_current": 8589934592,
+  "peak_unreclaimable_estimate": 4318998528
+}

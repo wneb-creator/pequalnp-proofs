@@ -1,0 +1,3 @@
+Command: PNP_MODEL=gpt-6-astra bash tools/pnp.sh next --kind refute --unit L-meta-54212
+not leased: PR #64947 waits for review on L-meta-60649; tools/pnp.sh next
+No lease was acquired.

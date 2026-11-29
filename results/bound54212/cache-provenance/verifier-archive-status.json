@@ -1,0 +1,12 @@
+{
+  "state": "compressed",
+  "pid": 50831,
+  "fd": 3,
+  "old_holder_pid": 48879,
+  "archive_path": "/proc/50831/fd/3",
+  "archive_bytes": 931171233,
+  "archive_sha256": "b06066cb2947c0b5a9c6e2de4aea7084164329a509ea69e13436e8d423389ab5",
+  "uncompressed_bytes": 2975277160,
+  "files": 15089,
+  "verification_seconds": 3.987506329000098
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "/tmp/oec/pnp-54212-bound/reap-test.py"
+  ],
+  "exit_code": 0,
+  "stopped_memory_pressure": true,
+  "stopped_process": {
+    "pid": 56074,
+    "name": "python3",
+    "rss_kib": 21316,
+    "hwm_kib": 21316
+  },
+  "group_fallback": false,
+  "wall_seconds": 0.11953491099939129,
+  "samples": 2,
+  "peak_cgroup_current": 4288016384,
+  "peak_unreclaimable_estimate": 3326570496,
+  "unreclaimable_limit_bytes": 3323371520
+}

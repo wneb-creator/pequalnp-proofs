@@ -1,0 +1,10 @@
+{
+  "FDSize": "16384",
+  "VmHWM": "36248 kB",
+  "VmRSS": "36248 kB",
+  "RssAnon": "31600 kB",
+  "RssFile": "4648 kB",
+  "RssShmem": "0 kB",
+  "pid": 55047,
+  "memfd_backing_bytes": 2835277168
+}

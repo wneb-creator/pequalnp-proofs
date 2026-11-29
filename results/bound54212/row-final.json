@@ -1,0 +1,37 @@
+{
+ "updated_at": "2026-11-29T01:07:22.166Z",
+ "gaps": [
+  {
+   "id": "L-meta-54212",
+   "title": "One-a-side promise: the 4 by 6 bipartite graph with mask 288361 has a fan-in-two AND/OR circuit of at most 10 gates",
+   "statement": "PEqualNP.Represents.RepSizeAtMost (fun (u : Fin 4) (v : Fin 6) => (288361 : ℕ).testBit (6 * u.val + v.val)) 10",
+   "file": "lean/PEqualNP/Outside/L_meta_54212.lean",
+   "module": "PEqualNP.Outside.L_meta_54212",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "unlocks": "the AND/OR cost of 4 by 6 graphs off the square, where the checked twin merge sends square graphs, for the silent-line work",
+   "context": null,
+   "dead": [],
+   "weight": 60,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 0,
+   "reserved": true,
+   "takes_cuts": false,
+   "faithful_by_template": {
+    "template": "rect46-andor-search",
+    "hash": "6b37298d01ab8a8502bed0c9d857201de48e60c4bd7fcc8d247fdedcc815bf0b"
+   },
+   "sketch": "A search unit. We hold a circuit of 11 AND/OR gates (three plain forms, full lines taken out, equal gates merged and unread gates dropped); at this size those forms are weak; we hold none of 10; this is a search. Our count of unread rows and columns gives a floor of 9 (on paper), a gap of 2. Answer with a gate list (AND or OR, each reading at most two wires; wires 0 to 3 left, 4 to 9 right, gate j writes wire 10 + j, each gate reading only earlier wires) and its output wire, judged on all 24 inputs with one vertex on each side.",
+   "pr_open": 0,
+   "pr_numbers": [],
+   "held_now": false,
+   "holders_now": 0,
+   "offerable_now": false,
+   "posted_at": "2026-11-28T18:17:39.771Z"
+  }
+ ],
+ "checked": [],
+ "withdrawn": {}
+}

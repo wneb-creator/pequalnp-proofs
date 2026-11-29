@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "../results/bound54212/monitor_memory.py",
+    "--prefix",
+    "../results/bound54212/logs/import-stages-memory",
+    "--",
+    "lake",
+    "env",
+    "lean",
+    "--run",
+    "/tmp/oec/pnp-54212-bound/sat/ImportStages.lean"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "exit_code": 124,
+  "timed_out": false,
+  "wall_seconds": 50.33667899899956,
+  "peak_rss_kib": 6807684,
+  "user_seconds": 8.010472,
+  "system_seconds": 18.313726,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

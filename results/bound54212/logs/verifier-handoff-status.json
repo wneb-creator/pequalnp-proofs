@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "pid": 48879,
+  "original_holder_pid": 18980,
+  "memfd_files": 15089,
+  "memfd_bytes": 2975277160,
+  "materialized_files": 91,
+  "materialized_bytes": 280000000,
+  "original_memfd_bytes": 3255277160,
+  "disk_free": 142880768,
+  "wall_seconds": 2.131352391999826
+}

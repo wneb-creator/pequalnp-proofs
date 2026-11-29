@@ -1,0 +1,14 @@
+{
+  "command": [
+    "lake",
+    "build",
+    "+PEqualNP.Outside.L_meta_54212"
+  ],
+  "exit_code": 1,
+  "stopped_memory_pressure": false,
+  "wall_seconds": 141.50563271700003,
+  "samples": 1397,
+  "peak_cgroup_current": 8589934592,
+  "peak_unreclaimable_estimate": 6649843712,
+  "unreclaimable_limit_bytes": 7945689497
+}

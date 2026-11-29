@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "tools/check-lean.mjs",
+    "lean/PEqualNP/Outside/L_meta_54212.lean",
+    "results/bound54212/statement.txt",
+    "refute"
+  ],
+  "exit_code": 3,
+  "stopped_memory_pressure": true,
+  "wall_seconds": 59.62430168800074,
+  "samples": 586,
+  "peak_cgroup_current": 8589934592,
+  "peak_unreclaimable_estimate": 7949824000,
+  "unreclaimable_limit_bytes": 7945689497
+}

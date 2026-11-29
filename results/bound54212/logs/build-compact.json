@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "../results/bound54212/monitor_memory.py",
+    "--prefix",
+    "../results/bound54212/logs/build-compact-memory",
+    "--",
+    "lake",
+    "build",
+    "+PEqualNP.Outside.L_meta_54212"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 920.1189331229998,
+  "peak_rss_kib": 6632128,
+  "user_seconds": 854.408633,
+  "system_seconds": 172.785788,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}

@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 18980,
+  "archives": 6934,
+  "memfd_files": 15180,
+  "memfd_bytes": 3255277160,
+  "new_disk_bytes": 108484512,
+  "disk_free": 429248512,
+  "wall_seconds": 126.56839665999996,
+  "cgroup_memory": {
+    "anon": 78303232,
+    "file": 5276819456,
+    "kernel": 363790336,
+    "shmem": 3286724608
+  }
+}

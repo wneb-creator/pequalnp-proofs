@@ -1,0 +1,16 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "/tmp/oec/pnp-54212-bound/sat/Compact4000Sample.lean"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 19.927753000999928,
+  "peak_rss_kib": 3389132,
+  "user_seconds": 17.369952,
+  "system_seconds": 1.832227,
+  "measurement": "Linux RUSAGE_CHILDREN ru_maxrss; maximum child/descendant RSS, not simultaneous aggregate RSS"
+}
