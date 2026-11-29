@@ -3440,35 +3440,36 @@ theorem SL (b:Fin 1):segment (QB 12) (b.val*16) 16=true:=by
   fin_cases b <;> decide +kernel
 theorem T1:QP RT RU Ql:=by
   intro k hk i hi
+  change k ≤ 12 at hk
   interval_cases k
   · exact False.elim (Nat.not_lt_zero i hi)
   · exact False.elim (Nat.not_lt_zero i hi)
   · exact False.elim (Nat.not_lt_zero i hi)
   · exact False.elim (Nat.not_lt_zero i hi)
   · exact False.elim (Nat.not_lt_zero i hi)
-  · change i<26 at hi
-    have h:=segmentRange (Sd ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<26:=hi
+    have h:=segmentRange (start:=i/16*16) (Sd ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<568 at hi
-    have h:=segmentRange (Se ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<568:=hi
+    have h:=segmentRange (start:=i/16*16) (Se ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<3514 at hi
-    have h:=segmentRange (Sf ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<3514:=hi
+    have h:=segmentRange (start:=i/16*16) (Sf ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<13634 at hi
-    have h:=segmentRange (Sg ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<13634:=hi
+    have h:=segmentRange (start:=i/16*16) (Sg ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<9599 at hi
-    have h:=segmentRange (Sh ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<9599:=hi
+    have h:=segmentRange (start:=i/16*16) (Sh ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<961 at hi
-    have h:=segmentRange (SJ ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<961:=hi
+    have h:=segmentRange (start:=i/16*16) (SJ ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<34 at hi
-    have h:=segmentRange (SK ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<34:=hi
+    have h:=segmentRange (start:=i/16*16) (SK ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
-  · change i<1 at hi
-    have h:=segmentRange (SL ⟨i/16,by omega⟩) i (by omega) (by omega)
+  · have hI:i<1:=hi
+    have h:=segmentRange (start:=i/16*16) (SL ⟨i/16,by omega⟩) i (by omega) (by omega)
     simpa only [QB,if_pos hi] using h
 end PEqualNP.Outside.L_meta_48825
 namespace PEqualNP.Outside.L_meta_48825
