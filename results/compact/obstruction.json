@@ -1,0 +1,884 @@
+{
+  "gap": "L-meta-54212",
+  "n": 4,
+  "m": 6,
+  "mask": 288361,
+  "budget": 10,
+  "matrix": [
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "row_neighborhoods": [
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0
+    ]
+  ],
+  "column_neighborhoods": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "no_isolated_or_full_vertices": true,
+  "nonempty_subsets_examined": 1023,
+  "eligible_sets": 29,
+  "all_deletions_have_induced_P4": true,
+  "certificates": [
+    {
+      "deleted_rows": [
+        0
+      ],
+      "deleted_cols": [],
+      "remaining_induced_P4": {
+        "rows": [
+          1,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        1
+      ],
+      "deleted_cols": [],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        2
+      ],
+      "deleted_cols": [],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        0
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          3,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        2
+      ],
+      "deleted_cols": [
+        0
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          3,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        1
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        0
+      ],
+      "deleted_cols": [
+        1
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          1,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        1
+      ],
+      "deleted_cols": [
+        1
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        1
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        0
+      ],
+      "deleted_cols": [
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          1,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        1
+      ],
+      "deleted_cols": [
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        1,
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        0
+      ],
+      "deleted_cols": [
+        1,
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          1,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        1
+      ],
+      "deleted_cols": [
+        1,
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        1,
+        2
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        3
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        2
+      ],
+      "deleted_cols": [
+        3
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        3
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        4
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          5
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        0
+      ],
+      "deleted_cols": [
+        4
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          1,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        2
+      ],
+      "deleted_cols": [
+        4
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          5
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        4
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          5
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [],
+      "deleted_cols": [
+        5
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        1
+      ],
+      "deleted_cols": [
+        5
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          3
+        ],
+        "cols": [
+          0,
+          3
+        ],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        2
+      ],
+      "deleted_cols": [
+        5
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "deleted_rows": [
+        3
+      ],
+      "deleted_cols": [
+        5
+      ],
+      "remaining_induced_P4": {
+        "rows": [
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "qualification": "Finite enumeration only. Structural lemmas are in obstruction.md and are not Lean-checked."
+}

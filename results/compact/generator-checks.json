@@ -1,0 +1,169 @@
+{
+  "positive_synthetic_cases": [
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 0,
+      "budget": 4,
+      "gates": 0,
+      "method": "constant-false"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 1,
+      "budget": 4,
+      "gates": 1,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 2,
+      "budget": 4,
+      "gates": 1,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 3,
+      "budget": 4,
+      "gates": 0,
+      "method": "input-wire"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 4,
+      "budget": 4,
+      "gates": 1,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 5,
+      "budget": 4,
+      "gates": 0,
+      "method": "input-wire"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 6,
+      "budget": 4,
+      "gates": 3,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 7,
+      "budget": 4,
+      "gates": 4,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 8,
+      "budget": 4,
+      "gates": 1,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 9,
+      "budget": 4,
+      "gates": 3,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 10,
+      "budget": 4,
+      "gates": 0,
+      "method": "input-wire"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 11,
+      "budget": 4,
+      "gates": 4,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 12,
+      "budget": 4,
+      "gates": 0,
+      "method": "input-wire"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 13,
+      "budget": 4,
+      "gates": 4,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 14,
+      "budget": 4,
+      "gates": 4,
+      "method": "row-cover"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 15,
+      "budget": 4,
+      "gates": 1,
+      "method": "constant-true"
+    },
+    {
+      "n": 2,
+      "m": 3,
+      "mask": 11,
+      "budget": 3,
+      "gates": 3,
+      "method": "z3-finite-vector"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 7,
+      "budget": 2,
+      "gates": 1,
+      "method": "z3-finite-vector"
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "mask": 14,
+      "budget": 2,
+      "gates": 2,
+      "method": "z3-finite-vector"
+    }
+  ],
+  "negative_cases": [
+    "wrong stride: rejected",
+    "wrong module: rejected",
+    "injected source: rejected",
+    "forward wire: rejected",
+    "NOT: rejected",
+    "incorrect output: rejected",
+    "false: verified",
+    "true: verified",
+    "input: verified"
+  ],
+  "selected_unit_over_budget_witness": "11 gates verified for truth values; rejected against posted budget 10",
+  "scope": "Python generator checks only; no second posted unit was built"
+}

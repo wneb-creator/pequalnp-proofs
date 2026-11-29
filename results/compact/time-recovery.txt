@@ -1,0 +1,11 @@
+GNU time 1.9 recovery for compact-witness job
+/usr/bin/time was absent; UID 1000 cannot write /usr/bin and sudo is absent.
+Equivalent genuine GNU time executable: /tmp/oec/pnp-compact-witness/timing-tool/time-dist/time
+Source distribution: https://github.com/ctfhubio/GNU-time commit f0a3d312fe5273b12a1fcc232db3fcb50783151b
+Upstream GNU time v1.9: https://github.com/GitMirroring/time commit d0a4b03f564a282da1efa981dc806b47c94871a2
+All five src files matched upstream v1.9 byte-for-byte before building.
+Configured and compiled with ./configure and make; only generated-file mtimes adjusted, no source changes.
+Build emitted harmless clock-skew warnings from adjusted mtimes; executable passed smoke tests.
+Smoke test: Python bytearray(64 MiB); GNU time and resource.getrusage both report 71808 KiB max RSS; wall time 0.12 seconds; exit 0.
+Negative smoke test: /bin/false; executable propagated exit status 1.
+Binary SHA256: 9c2472bdc0c77516d61c2721c3df9fc48a5ea990162a2cab865efe2b87f78953

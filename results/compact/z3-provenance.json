@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Z3Prover/z3",
+  "tag": "z3-5.3.3",
+  "asset": "z3_solver-5.3.3.0-py3-none-manylinux_2_27_x86_64.whl",
+  "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.3.3/z3_solver-5.3.3.0-py3-none-manylinux_2_27_x86_64.whl",
+  "sha256": "0431023a82278dab706c02a320f63178ee0755fb8f10a5c980f0bfe3c84f6f96",
+  "source": "Official GitHub release; extracted wheel locally without contacting PyPI",
+  "pythonpath": "/tmp/oec/pnp-compact-witness/synthesis/z3-python"
+}

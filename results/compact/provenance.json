@@ -1,0 +1,16 @@
+{
+  "base_commit": "a3bd9f1e8796a927a155814d2adeccd30f94f791",
+  "analysis_commit": "c433774d3a7d9d5da992d76b9c24d8c7ba82f0f5",
+  "row_url": "https://pequalnp.com/desk/row?gap=L-meta-54212",
+  "row_updated_at": "2026-11-28T23:40:50.123Z",
+  "raw_row_sha256": "801003a13a4ff2dbe1430697d958f89ccc0a3e13aca42a9c217161e0155a53d0",
+  "board_url": "https://pequalnp.com/desk/board",
+  "board_updated_at": "2026-11-28T23:40:50.123Z",
+  "raw_board_sha256": "df5a2e89f912ae58fff408eda6958f2e9e0e3a634b6c933894bb3a4784f14ef6",
+  "saved_row_fields": "id, file, module, statement, imports, kind when present; holder details omitted",
+  "verification": "UNVERIFIED as rendered-page availability figures; derived from public JSON fetched read-only",
+  "selection_title_regex": "the (\\d+) by (\\d+) bipartite graph with mask (\\d+).*?AND/OR circuit of at most (\\d+) gates",
+  "matching_rows": 342,
+  "matching_offerable_rows": 1,
+  "selection_rule": "Among matching offerable rows, minimum n*m*gates; no calibrated RSS predictor exists."
+}

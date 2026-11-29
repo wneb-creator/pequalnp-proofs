@@ -1,0 +1,13 @@
+Kissat setup for compact-witness job
+Source: https://github.com/arminbiere/kissat
+Commit: 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+Version: 4.0.4
+Executable: /tmp/oec/pnp-compact-witness/kissat/source/build/kissat
+Executable SHA256: c8e78dcabe7b401375f8e30208423327fe63ca6b92dd8f76e890810acb19f37d
+Build: ./configure --safe && make -j 2
+Complete build stdout/stderr remain under /tmp/oec/pnp-compact-witness/kissat/ in scratch; they are not bundled beside this delivered note.
+Help confirms DIMACS positional input and complete satisfying assignments by default.
+Smoke test SAT: two variables, clauses (1), (-1 or 2); exit 10 and complete model v 1 2 0.
+Smoke test UNSAT: clauses (1), (-1); exit 20.
+Target solve target.stdout was deliberately canceled to remove a duplicate worker; exit 143, NOT a solver verdict.
+The synthesis agent owns all subsequent target solving and measurements.

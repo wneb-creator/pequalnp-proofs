@@ -1,0 +1,22 @@
+gap	source	offerable	reason	gate_eval_proxy	predicted_rss_gb
+L-meta-21127	prior_watchlist	False	at_cap	200	NA
+L-meta-19056	prior_watchlist	False	paused_dead	128	NA
+L-meta-19527	prior_watchlist	False	paused_dead	250	NA
+L-meta-54129	prior_watchlist	False	paused_dead	216	NA
+L-meta-19043	prior_watchlist	False	at_cap	144	NA
+L-meta-54289	prior_watchlist	False	paused_dead	240	NA
+L-meta-54277	prior_watchlist	False	at_cap	240	NA
+L-meta-21160	prior_watchlist	False	paused_dead	200	NA
+L-meta-54282	prior_watchlist	False	paused_dead	240	NA
+L-meta-21051	prior_watchlist	False	paused_dead	180	NA
+L-meta-19638	prior_watchlist	False	paused_dead	225	NA
+L-meta-54191	prior_watchlist	False	paused_dead	240	NA
+L-meta-54216	prior_watchlist	False	at_cap	240	NA
+L-meta-54124	prior_watchlist	False	paused_dead	216	NA
+L-meta-54363	prior_watchlist	False	paused_dead	264	NA
+L-meta-54168	prior_watchlist	False	paused_dead	240	NA
+L-meta-54193	prior_watchlist	False	paused_dead	240	NA
+L-meta-54217	prior_watchlist	False	at_cap	216	NA
+L-meta-54314	prior_watchlist	False	at_cap	264	NA
+L-meta-54244	prior_watchlist	False	paused_dead	240	NA
+L-meta-54212	refreshed_same_family	True		240	NA

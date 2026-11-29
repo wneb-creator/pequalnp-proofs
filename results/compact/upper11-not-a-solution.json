@@ -1,0 +1,86 @@
+{
+  "mask": 288361,
+  "n": 4,
+  "m": 6,
+  "gates": [
+    {
+      "op": "or",
+      "inputs": [
+        4,
+        7
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        10,
+        9
+      ]
+    },
+    {
+      "op": "and",
+      "inputs": [
+        0,
+        11
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        10,
+        8
+      ]
+    },
+    {
+      "op": "and",
+      "inputs": [
+        1,
+        13
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        5,
+        6
+      ]
+    },
+    {
+      "op": "and",
+      "inputs": [
+        2,
+        15
+      ]
+    },
+    {
+      "op": "and",
+      "inputs": [
+        3,
+        4
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        12,
+        14
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        18,
+        16
+      ]
+    },
+    {
+      "op": "or",
+      "inputs": [
+        19,
+        17
+      ]
+    }
+  ],
+  "output": 20,
+  "scalar_cases_checked": 24
+}

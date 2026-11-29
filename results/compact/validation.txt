@@ -1,0 +1,54 @@
+Job: pnp-compact-witness
+Message acknowledged: msg-ee9acbce725676b56ee466eb
+Base: a3bd9f1e8796a927a155814d2adeccd30f94f791
+Branch: pnp/compact-witness
+Delivery scope: fork-side generator and report; no upstream PR and no desk lease.
+
+PASS: Read root CONTRIBUTING.md and README.md before work, and reread after
+fast-forwarding the branch to fetched upstream main. Read requested diagnosis,
+candidates, memfit analysis, and memfit48117 results.
+PASS: Pinned Lean 4.36.0 recovered; lake exe cache get completed before project
+builds; lake build --no-build +Mathlib confirmed cached artifacts. No Mathlib
+mathematical source build and no lake update.
+PASS: lake build +PEqualNP.Defs checklemma. This prepares definitions and checker;
+it does not build or check the selected theorem.
+FAILURE RECORDED: Actual generator on L-meta-54212 returned Z3 unknown: timeout.
+No Lean file emitted. Three bounded independent Kissat configurations returned
+UNKNOWN too; their exit 0 is not SAT, UNSAT, or checker acceptance.
+PASS: 19 synthetic positive generator cases, including SAT-only and padding
+cases, passed a separate scalar evaluator; negative metadata, wire, operation,
+output and budget checks rejected invalid data. See generator-checks.json.
+PASS: GNU-time wrapper success and memory-cutoff smoke tests. Independent review
+identified orphan cleanup; the fix kills the private process group even after
+the timing process exits. A parent/child cutoff case confirmed no running child.
+See measurement-checks.json. Sampled RSS is not a hard physical-memory limit.
+PASS: The eleven-gate near miss matches all 24 scalar promise inputs, and is
+rejected against the posted ten-gate bound. It is not a solution to that bound.
+PASS: Three independent finite enumerations agree on all 29 eligible shared
+supports; each leaves an induced P4. Delivered obstruction.py regenerates the
+complete finite certificate and checks the recorded row's exact parameters.
+MATHEMATICAL REVIEW: patterns and lean_setup independently audited the circuit
+normalization, essential-input count, read-once biclique lemma, simplified
+F(h,x)=h OR F(0,x) argument, and handwritten P4 cases. Both found no gap. Root
+also checked these steps. This supports the false-statement exception to the
+90-minute minimum; it is not a Lean-checked refutation.
+CHECKER: NOT RUN for the target. No valid ten-gate witness exists by the supplied
+unformalized argument; no ACCEPTED(check), ACCEPTED(refute), REJECTED or CHECKER
+FAULT verdict is claimed. Target checker RSS and wall time are unavailable.
+
+RAW DATA NOTE: Full staged whitespace diagnostics were saved in scratch. They
+flag standard CSV/TSV CRLF endings and literal whitespace in the raw Kissat
+stdout logs only. Those raw data bytes are preserved; source/documentation
+whitespace checks pass.
+
+Final independent delivery review: PASS, no blocking issues; see review.md and
+final-reviewed-hashes.json. Subsequent changes are this review record and timing
+metadata only. Core source/configuration is unchanged. The saved statement
+byte-equals the public row, origin is the authorized HTTPS fork, and the work
+branch is pnp/compact-witness. No credential-pattern matches in delivered text.
+Timing recorded at pre-push validation: 2026-11-29T00:19:01.829528+00:00.
+Sub-agents: timing_tool (GNU time/Kissat setup), lean_setup (cache/preparation and
+independent mathematical audit), patterns (research and independent red-team
+reviews), synthesis (bounded circuit search), synthesis/factor (independent
+search, obstruction and source checks); five distinct sub-agents total.
+TIMING total=39.20 subagents=5

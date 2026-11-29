@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-28T23:40:50.123Z",
+  "gaps": [
+    {
+      "id": "L-meta-54212",
+      "file": "lean/PEqualNP/Outside/L_meta_54212.lean",
+      "module": "PEqualNP.Outside.L_meta_54212",
+      "statement": "PEqualNP.Represents.RepSizeAtMost (fun (u : Fin 4) (v : Fin 6) => (288361 : \u2115).testBit (6 * u.val + v.val)) 10",
+      "imports": [
+        "PEqualNP.Defs"
+      ]
+    }
+  ],
+  "checked": [],
+  "withdrawn": {}
+}

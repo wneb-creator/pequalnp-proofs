@@ -1,0 +1,60 @@
+{
+  "measure-pass": {
+    "command": [
+      "python3",
+      "-c",
+      "x = bytearray(16000000); print(len(x))"
+    ],
+    "cwd": "/workspace/pequalnp-proofs",
+    "gnu_time_path": "/tmp/oec/pnp-compact-witness/timing-tool/time-dist/time",
+    "returncode": 0,
+    "stopped": null,
+    "stop_at_s": null,
+    "elapsed_s": 0.12,
+    "gnu_time_peak_rss_kib": 21888,
+    "sampled_peak_process_hwm_kib": 5248,
+    "sampled_peak_aggregate_rss_kib": 5892,
+    "rss_cutoff_kib": 100000,
+    "wall_cutoff_s": 5.0,
+    "accounting": "GNU time is maximum process RSS; aggregate samples can double-count shared pages. The sampled cutoff is not a hard cgroup limit."
+  },
+  "measure-cutoff": {
+    "command": [
+      "python3",
+      "-c",
+      "import time; x = bytearray(64000000); time.sleep(3)"
+    ],
+    "cwd": "/workspace/pequalnp-proofs",
+    "gnu_time_path": "/tmp/oec/pnp-compact-witness/timing-tool/time-dist/time",
+    "returncode": 137,
+    "stopped": "aggregate_rss_cutoff",
+    "stop_at_s": 0.14823500900001818,
+    "elapsed_s": 0.258,
+    "gnu_time_peak_rss_kib": 42624,
+    "sampled_peak_process_hwm_kib": 42712,
+    "sampled_peak_aggregate_rss_kib": 43356,
+    "rss_cutoff_kib": 32000,
+    "wall_cutoff_s": 5.0,
+    "accounting": "GNU time is maximum process RSS; aggregate samples can double-count shared pages. The sampled cutoff is not a hard cgroup limit."
+  },
+  "measure-orphan": {
+    "command": [
+      "python3",
+      "-c",
+      "import subprocess,sys,time; child = subprocess.Popen([sys.executable, \"-c\", \"import time; time.sleep(10)\"]); print(child.pid, flush=True); x = bytearray(64000000); time.sleep(3)"
+    ],
+    "cwd": "/workspace/pequalnp-proofs",
+    "gnu_time_path": "/tmp/oec/pnp-compact-witness/timing-tool/time-dist/time",
+    "returncode": 137,
+    "stopped": "aggregate_rss_cutoff",
+    "stop_at_s": 0.37991959700002553,
+    "elapsed_s": 0.499,
+    "gnu_time_peak_rss_kib": 33280,
+    "sampled_peak_process_hwm_kib": 33224,
+    "sampled_peak_aggregate_rss_kib": 40248,
+    "rss_cutoff_kib": 35000,
+    "wall_cutoff_s": 5.0,
+    "accounting": "GNU time is maximum process RSS; aggregate samples can double-count shared pages. The sampled cutoff is not a hard cgroup limit."
+  },
+  "orphan_cleanup": "The child was no longer running after process-group cleanup; only its unreaped zombie status remained at observation."
+}
