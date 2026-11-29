@@ -1,0 +1,84 @@
+{
+  "core_mask": 94,
+  "one_shared_cases_checked": 1653,
+  "six_gate_witnesses": [],
+  "twin_deletion_stages": [
+    {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_vertices_nonisolated_nonfull": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_vertices_nonisolated_nonfull": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "cols": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_vertices_nonisolated_nonfull": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "cols": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "all_vertices_nonisolated_nonfull": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "cols": [
+        0,
+        2,
+        3
+      ],
+      "all_vertices_nonisolated_nonfull": true
+    }
+  ],
+  "seconds": 0.0926051550000011,
+  "qualification": "Independent finite enumeration plus restriction checks; written structural gate-count argument remains outside Lean."
+}

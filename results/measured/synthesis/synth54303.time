@@ -1,0 +1,24 @@
+Command exited with non-zero status 1
+	Command being timed: "python3 /tmp/oec/pnp-measured-fit/prior/compact/gen.py L-meta-54303 --row /tmp/oec/pnp-measured-fit/candidate/row54303.json --z3-python /tmp/oec/pnp-measured-fit/environment-candidates/synthesis/z3-python --timeout 600 --output /tmp/oec/pnp-measured-fit/environment-candidates/synthesis/L_meta_54303.lean --receipt /tmp/oec/pnp-measured-fit/environment-candidates/synthesis/witness54303.json"
+	User time (seconds): 323.89
+	System time (seconds): 0.53
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:25.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 74608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 17828
+	Voluntary context switches: 9
+	Involuntary context switches: 8629
+	Swaps: 0
+	File system inputs: 9352
+	File system outputs: 2176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

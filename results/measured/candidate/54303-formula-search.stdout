@@ -1,0 +1,110 @@
+CASE [1, 2, 7, 8, 9] leaves 7
+size 2 total-values 41 elapsed 0.00012591999995947845
+size 3 total-values 252 elapsed 0.0002858320000314052
+size 4 total-values 1007 elapsed 0.0011363339999661548
+size 5 total-values 2212 elapsed 0.0032548259999884976
+size 6 total-values 2512 elapsed 0.007964605999973173
+size 7 total-values 1071 elapsed 0.011745346999987305
+UNSAT CASE [1, 2, 7, 8, 9]
+CASE [1, 2, 7, 8] leaves 8
+size 2 total-values 55 elapsed 0.012053165999986959
+size 3 total-values 406 elapsed 0.012258565000024646
+size 4 total-values 2044 elapsed 0.013285863999954017
+size 5 total-values 6320 elapsed 0.018827380999937304
+size 6 total-values 12093 elapsed 0.036863895000010416
+size 7 total-values 13124 elapsed 0.0712012159999631
+size 8 total-values 5455 elapsed 0.10262591699995482
+UNSAT CASE [1, 2, 7, 8]
+CASE [1, 2, 7, 9] leaves 8
+size 2 total-values 55 elapsed 0.10386758200002078
+size 3 total-values 406 elapsed 0.10412127199992938
+size 4 total-values 2044 elapsed 0.10538217199996325
+size 5 total-values 6320 elapsed 0.11097117799999978
+size 6 total-values 12093 elapsed 0.12801786399995763
+size 7 total-values 13124 elapsed 0.16077480299998115
+size 8 total-values 5455 elapsed 0.19073111199998039
+UNSAT CASE [1, 2, 7, 9]
+CASE [1, 2, 8, 9] leaves 8
+size 2 total-values 55 elapsed 0.1921475089999376
+size 3 total-values 406 elapsed 0.19236626099996101
+size 4 total-values 2044 elapsed 0.19341899599999124
+size 5 total-values 6320 elapsed 0.20058100599999307
+size 6 total-values 12093 elapsed 0.21783633600000485
+size 7 total-values 13124 elapsed 0.25018721200001437
+size 8 total-values 5455 elapsed 0.2798385969999799
+UNSAT CASE [1, 2, 8, 9]
+CASE [0, 4, 5] leaves 9
+size 2 total-values 71 elapsed 0.28099026699999285
+size 3 total-values 622 elapsed 0.2815682250000009
+size 4 total-values 3896 elapsed 0.2838437509999494
+size 5 total-values 16359 elapsed 0.29865288799999234
+size 6 total-values 46665 elapsed 0.35790486500002316
+size 7 total-values 87561 elapsed 0.5546441870000081
+size 8 total-values 95646 elapsed 0.9728236019999486
+size 9 total-values 42327 elapsed 1.3339117429999305
+UNSAT CASE [0, 4, 5]
+CASE [1, 2, 7] leaves 9
+size 2 total-values 71 elapsed 1.3445181470000307
+size 3 total-values 607 elapsed 1.3448725519999698
+size 4 total-values 3650 elapsed 1.3471225139999206
+size 5 total-values 14282 elapsed 1.3602297319999934
+size 6 total-values 37801 elapsed 1.4151888100000178
+size 7 total-values 66565 elapsed 1.5738446629999316
+size 8 total-values 67716 elapsed 1.8706675849999783
+size 9 total-values 27143 elapsed 2.1370465950000153
+UNSAT CASE [1, 2, 7]
+CASE [1, 2, 8] leaves 9
+size 2 total-values 71 elapsed 2.14399400100001
+size 3 total-values 607 elapsed 2.144346225999925
+size 4 total-values 3650 elapsed 2.146596942999963
+size 5 total-values 14282 elapsed 2.159432706999951
+size 6 total-values 37801 elapsed 2.21477912499995
+size 7 total-values 66565 elapsed 2.374849064999921
+size 8 total-values 67716 elapsed 2.669277395999984
+size 9 total-values 27143 elapsed 2.956862226999988
+UNSAT CASE [1, 2, 8]
+CASE [1, 2, 9] leaves 9
+size 2 total-values 71 elapsed 2.9673569320000297
+size 3 total-values 607 elapsed 2.967743407999933
+size 4 total-values 3650 elapsed 2.9699956229999316
+size 5 total-values 14282 elapsed 2.9858373710000023
+size 6 total-values 37801 elapsed 3.0403372839999747
+size 7 total-values 66565 elapsed 3.199850529999935
+size 8 total-values 67716 elapsed 3.485736524999993
+size 9 total-values 27143 elapsed 3.7600562970000055
+UNSAT CASE [1, 2, 9]
+CASE [1, 2] leaves 10
+size 2 total-values 89 elapsed 3.7674799359999724
+size 3 total-values 854 elapsed 3.768201857000008
+size 4 total-values 5622 elapsed 3.7728820510000105
+size 5 total-values 24088 elapsed 3.797466917999941
+size 6 total-values 70324 elapsed 3.9178152339999315
+size 7 total-values 144096 elapsed 4.3635630539999966
+size 8 total-values 198971 elapsed 5.543552422999937
+size 9 total-values 162100 elapsed 7.376564584999983
+size 10 total-values 54664 elapsed 8.807157017000009
+UNSAT CASE [1, 2]
+CASE [3, 6] leaves 10
+size 2 total-values 89 elapsed 8.827745898999979
+size 3 total-values 887 elapsed 8.828287921999959
+size 4 total-values 6451 elapsed 8.832227454999952
+size 5 total-values 32538 elapsed 8.859651104000022
+size 6 total-values 117890 elapsed 9.031442826999978
+size 7 total-values 306577 elapsed 9.663292442999932
+size 8 total-values 539792 elapsed 11.555736905999993
+size 9 total-values 560878 elapsed 15.49473138399992
+size 10 total-values 245349 elapsed 19.253162249999946
+UNSAT CASE [3, 6]
+CASE [6] leaves 11
+size 2 total-values 109 elapsed 19.41562992799993
+size 3 total-values 1173 elapsed 19.416523510999923
+size 4 total-values 9006 elapsed 19.422587801999953
+size 5 total-values 47330 elapsed 19.47341785499998
+size 6 total-values 178714 elapsed 19.77116819799994
+size 7 total-values 495918 elapsed 21.078675695000015
+size 8 total-values 997335 elapsed 25.762922129999993
+size 9 total-values 1368939 elapsed 37.761924146999945
+size 10 total-values 1119401 elapsed 57.46298225499993
+size 11 total-values 381136 elapsed 75.87138064299995
+UNSAT CASE [6]
+ALL CASES UNSAT

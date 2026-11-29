@@ -1,0 +1,12 @@
+{
+  "input": "/tmp/oec/pnp-measured-fit/control/L_meta_53581.umbrella.lean",
+  "input_bytes": 526,
+  "input_sha256": "b33e4c81926f08d19f6b555e460c1e8d0b64ec9674852f013071283404f830f1",
+  "minimal_imports": true,
+  "output": "lean/PEqualNP/Outside/L_meta_53581.lean",
+  "output_bytes": 624,
+  "output_sha256": "56980157294e2c4e8984069c45d5394305dbf12795fee290d6205c5a2a18329a",
+  "posted_theorem_sha256": "fffae1d1b194e47f43ea03854a303533595a0998efdb8855497ee56222d866bf",
+  "posted_theorem_unchanged": true,
+  "within_512_kib": true
+}

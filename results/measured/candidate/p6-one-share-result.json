@@ -1,0 +1,9936 @@
+{
+  "n": 3,
+  "m": 3,
+  "target": 94,
+  "input_signatures": [
+    7,
+    56,
+    448,
+    73,
+    146,
+    292
+  ],
+  "found": null,
+  "cases": [
+    {
+      "subset": 1,
+      "shared_signature": 7,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 2,
+      "shared_signature": 56,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 3,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 3,
+      "shared_signature": 63,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 4,
+      "shared_signature": 448,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 5,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 5,
+      "shared_signature": 455,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 6,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 6,
+      "shared_signature": 504,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 7,
+      "shared_signature": 0,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 7,
+      "shared_signature": 448,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 7,
+      "shared_signature": 511,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 7,
+      "shared_signature": 56,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 7,
+      "shared_signature": 7,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 8,
+      "shared_signature": 73,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 9,
+      "shared_signature": 1,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 9,
+      "shared_signature": 79,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 10,
+      "shared_signature": 8,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 10,
+      "shared_signature": 121,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 73,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 9,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 127,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 57,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 8,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 15,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 11,
+      "shared_signature": 1,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 12,
+      "shared_signature": 64,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 12,
+      "shared_signature": 457,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 73,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 65,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 463,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 449,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 64,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 71,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 13,
+      "shared_signature": 1,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 73,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 72,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 505,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 456,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 64,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 120,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 14,
+      "shared_signature": 8,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 73,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 64,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 457,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 8,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 121,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 1,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 79,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 505,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 72,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 463,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 65,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 448,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 456,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 449,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 127,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 9,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 56,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 120,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 57,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 7,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 71,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 15,
+      "shared_signature": 15,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 16,
+      "shared_signature": 146,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 17,
+      "shared_signature": 2,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 17,
+      "shared_signature": 151,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 18,
+      "shared_signature": 16,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 18,
+      "shared_signature": 186,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 146,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 18,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 191,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 58,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 16,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 23,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 19,
+      "shared_signature": 2,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 20,
+      "shared_signature": 128,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 20,
+      "shared_signature": 466,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 146,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 130,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 471,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 450,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 128,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 135,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 21,
+      "shared_signature": 2,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 146,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 144,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 506,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 464,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 128,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 184,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 22,
+      "shared_signature": 16,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 146,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 128,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 466,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 16,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 186,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 2,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 151,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 506,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 144,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 471,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 130,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 448,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 464,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 450,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 191,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 18,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 56,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 184,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 58,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 7,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 135,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 23,
+      "shared_signature": 23,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 24,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 24,
+      "shared_signature": 219,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 147,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 2,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 223,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 75,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 1,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 7,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 25,
+      "shared_signature": 3,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 154,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 16,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 251,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 89,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 8,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 56,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 26,
+      "shared_signature": 24,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 219,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 155,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 18,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 255,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 16,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 187,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 154,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 2,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 159,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 147,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 10,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 123,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 17,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 95,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 91,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 9,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 8,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 89,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 1,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 75,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 63,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 27,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 58,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 24,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 57,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 59,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 23,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 3,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 15,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 27,
+      "shared_signature": 31,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 210,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 128,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 475,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 201,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 64,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 448,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 28,
+      "shared_signature": 192,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 219,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 211,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 130,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 479,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 128,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 467,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 210,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 2,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 215,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 147,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 66,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 459,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 129,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 207,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 203,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 65,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 64,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 201,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 1,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 75,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 455,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 195,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 450,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 192,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 449,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 451,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 135,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 3,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 71,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 29,
+      "shared_signature": 199,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 219,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 218,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 144,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 507,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 128,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 474,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 210,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 16,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 250,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 154,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 80,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 473,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 136,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 249,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 217,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 72,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 64,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 201,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 8,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 89,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 504,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 216,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 464,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 192,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 456,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 472,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 184,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 24,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 120,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 30,
+      "shared_signature": 248,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 146,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 219,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 210,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 128,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 475,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 154,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 16,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 251,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 147,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 2,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 223,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 144,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 507,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 218,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 130,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 479,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 211,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 466,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 474,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 467,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 18,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 255,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 155,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 186,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 250,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 187,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 151,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 215,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 159,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 75,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 1,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 74,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 145,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 458,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 66,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 122,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 10,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 89,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 8,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 81,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 138,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 465,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 80,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 87,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 17,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 64,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 82,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 457,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 137,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 473,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 459,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 201,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 185,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 136,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 143,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 129,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 121,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 249,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 123,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 79,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 207,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 95,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 73,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 72,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 217,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 65,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 203,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 9,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 91,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 448,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 192,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 56,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 24,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 7,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 3,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 504,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 506,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 216,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 505,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 455,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 471,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 195,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 463,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 464,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 450,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 456,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 449,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 472,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 451,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 63,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 191,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 27,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 127,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 184,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 58,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 120,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 57,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 248,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 59,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 135,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 23,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 71,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 15,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 199,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 31,
+      "shared_signature": 31,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 32,
+      "shared_signature": 292,
+      "outer_signatures": 392,
+      "found": false
+    },
+    {
+      "subset": 33,
+      "shared_signature": 4,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 33,
+      "shared_signature": 295,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 34,
+      "shared_signature": 32,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 34,
+      "shared_signature": 316,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 292,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 36,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 319,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 60,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 32,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 39,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 35,
+      "shared_signature": 4,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 36,
+      "shared_signature": 256,
+      "outer_signatures": 85,
+      "found": false
+    },
+    {
+      "subset": 36,
+      "shared_signature": 484,
+      "outer_signatures": 199,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 292,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 260,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 487,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 452,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 256,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 263,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 37,
+      "shared_signature": 4,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 292,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 288,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 508,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 480,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 256,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 312,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 38,
+      "shared_signature": 32,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 292,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 256,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 484,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 32,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 316,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 4,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 295,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 508,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 288,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 487,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 260,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 448,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 480,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 452,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 319,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 36,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 56,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 312,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 60,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 7,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 263,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 39,
+      "shared_signature": 39,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 40,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 40,
+      "shared_signature": 365,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 293,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 4,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 367,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 77,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 1,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 7,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 41,
+      "shared_signature": 5,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 300,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 32,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 381,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 105,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 8,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 56,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 42,
+      "shared_signature": 40,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 365,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 301,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 36,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 383,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 32,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 317,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 300,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 4,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 303,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 293,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 12,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 125,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 33,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 111,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 109,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 9,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 8,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 105,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 1,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 77,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 63,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 45,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 60,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 40,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 57,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 61,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 39,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 5,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 15,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 43,
+      "shared_signature": 47,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 356,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 256,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 493,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 329,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 64,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 448,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 44,
+      "shared_signature": 320,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 365,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 357,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 260,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 495,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 256,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 485,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 356,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 4,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 359,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 293,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 68,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 461,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 257,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 335,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 333,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 65,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 64,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 329,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 1,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 77,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 455,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 325,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 452,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 320,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 449,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 453,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 263,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 5,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 71,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 45,
+      "shared_signature": 327,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 365,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 364,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 288,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 509,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 256,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 492,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 356,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 32,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 380,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 300,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 96,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 489,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 264,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 377,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 73,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 361,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 72,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 64,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 329,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 8,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 105,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 504,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 360,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 480,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 320,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 456,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 488,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 312,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 40,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 120,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 46,
+      "shared_signature": 376,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 292,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 365,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 356,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 256,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 493,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 300,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 32,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 381,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 293,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 4,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 367,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 288,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 509,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 364,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 260,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 495,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 357,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 484,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 492,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 485,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 36,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 383,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 301,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 316,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 380,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 317,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 295,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 359,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 303,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 77,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 1,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 76,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 289,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 460,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 68,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 124,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 12,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 105,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 8,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 97,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 268,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 481,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 96,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 103,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 33,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 64,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 100,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 457,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 265,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 489,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 461,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 329,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 313,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 264,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 271,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 257,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 121,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 377,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 125,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 79,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 335,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 111,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 73,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 72,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 361,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 65,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 333,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 9,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 109,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 448,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 320,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 56,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 40,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 7,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 5,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 504,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 508,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 360,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 505,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 455,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 487,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 325,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 463,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 480,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 452,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 456,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 449,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 488,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 453,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 63,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 319,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 45,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 127,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 312,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 60,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 120,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 57,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 376,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 61,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 263,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 39,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 71,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 15,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 327,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 47,
+      "shared_signature": 47,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 48,
+      "shared_signature": 0,
+      "outer_signatures": 27,
+      "found": false
+    },
+    {
+      "subset": 48,
+      "shared_signature": 438,
+      "outer_signatures": 64,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 294,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 4,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 439,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 150,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 2,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 7,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 49,
+      "shared_signature": 6,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 308,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 32,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 446,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 178,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 16,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 56,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 50,
+      "shared_signature": 48,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 438,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 310,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 36,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 447,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 32,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 318,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 308,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 4,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 311,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 294,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 20,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 190,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 34,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 183,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 182,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 18,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 16,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 178,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 2,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 150,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 63,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 54,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 60,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 48,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 58,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 62,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 39,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 6,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 23,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 51,
+      "shared_signature": 55,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 0,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 420,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 256,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 502,
+      "outer_signatures": 33,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 402,
+      "outer_signatures": 42,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 128,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 448,
+      "outer_signatures": 26,
+      "found": false
+    },
+    {
+      "subset": 52,
+      "shared_signature": 384,
+      "outer_signatures": 25,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 438,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 422,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 260,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 503,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 256,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 486,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 420,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 4,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 423,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 294,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 132,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 470,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 258,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 407,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 406,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 130,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 128,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 402,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 2,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 150,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 455,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 390,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 452,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 384,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 450,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 454,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 7,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 263,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 6,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 135,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 53,
+      "shared_signature": 391,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 0,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 292,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 438,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 436,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 288,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 510,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 256,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 500,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 420,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 32,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 444,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 308,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 160,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 498,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 272,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 442,
+      "outer_signatures": 13,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 146,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 434,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 144,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 128,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 402,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 16,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 178,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 504,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 432,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 448,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 480,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 384,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 464,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 496,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 56,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 312,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 48,
+      "outer_signatures": 9,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 184,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 54,
+      "shared_signature": 440,
+      "outer_signatures": 11,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 292,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 438,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 420,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 256,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 502,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 308,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 32,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 446,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 294,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 4,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 439,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 288,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 510,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 436,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 260,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 503,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 422,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 484,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 500,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 486,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 36,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 447,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 310,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 316,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 444,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 318,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 295,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 423,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 311,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 150,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 2,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 148,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 290,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 468,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 132,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 188,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 20,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 178,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 16,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 162,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 276,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 482,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 160,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 167,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 34,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 128,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 164,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 466,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 274,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 498,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 470,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 402,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 314,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 272,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 279,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 258,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 186,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 442,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 190,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 151,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 407,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 183,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 146,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 144,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 434,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 130,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 406,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 18,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 182,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 448,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 384,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 56,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 48,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 7,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 6,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 504,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 508,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 432,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 506,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 455,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 487,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 390,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 471,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 480,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 452,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 464,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 450,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 496,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 454,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 63,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 319,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 54,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 191,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 312,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 60,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 184,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 58,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 440,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 62,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 263,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 39,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 135,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 23,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 391,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 55,
+      "shared_signature": 55,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 56,
+      "shared_signature": 0,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 56,
+      "shared_signature": 292,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 56,
+      "shared_signature": 511,
+      "outer_signatures": 8,
+      "found": false
+    },
+    {
+      "subset": 56,
+      "shared_signature": 146,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 56,
+      "shared_signature": 73,
+      "outer_signatures": 24,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 292,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 439,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 294,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 4,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 367,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 293,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 295,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 223,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 3,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 2,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 151,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 5,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 146,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 150,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 147,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 1,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 79,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 6,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 73,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 77,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 75,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 57,
+      "shared_signature": 7,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 292,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 446,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 308,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 32,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 381,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 300,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 316,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 251,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 24,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 16,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 186,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 40,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 146,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 178,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 154,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 8,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 121,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 48,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 73,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 105,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 89,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 58,
+      "shared_signature": 56,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 292,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 438,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 447,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 310,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 36,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 308,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 32,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 446,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 294,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 4,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 439,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 302,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 383,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 309,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 365,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 301,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 300,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 381,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 293,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 367,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 319,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 316,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 318,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 317,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 295,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 311,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 303,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 158,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 2,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 20,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 255,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 35,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 93,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 1,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 12,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 60,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 28,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 179,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 16,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 34,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 107,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 8,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 33,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 39,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 219,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 27,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 24,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 251,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 3,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 223,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 146,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 18,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 191,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 45,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 58,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 40,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 23,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 5,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 17,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 21,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 186,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 190,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 42,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 187,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 10,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 151,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 183,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 159,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 182,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 178,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 150,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 155,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 154,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 147,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 73,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 9,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 127,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 54,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 57,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 48,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 15,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 6,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 14,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 121,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 125,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 49,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 123,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 79,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 111,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 95,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 109,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 105,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 77,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 91,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 89,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 75,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 63,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 56,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 59,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 61,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 62,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 7,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 31,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 47,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 59,
+      "shared_signature": 55,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 0,
+      "outer_signatures": 4,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 292,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 502,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 420,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 256,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 511,
+      "outer_signatures": 5,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 493,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 356,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 484,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 475,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 192,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 128,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 466,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 320,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 146,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 402,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 210,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 64,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 457,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 384,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 73,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 329,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 201,
+      "outer_signatures": 10,
+      "found": false
+    },
+    {
+      "subset": 60,
+      "shared_signature": 448,
+      "outer_signatures": 7,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 292,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 438,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 503,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 422,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 260,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 420,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 256,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 502,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 294,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 4,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 439,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 358,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 495,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 421,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 365,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 357,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 356,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 493,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 293,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 367,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 487,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 484,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 486,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 485,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 295,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 423,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 359,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 214,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 2,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 132,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 479,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 259,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 205,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 1,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 68,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 452,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 196,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 403,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 128,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 258,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 331,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 64,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 257,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 263,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 219,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 195,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 192,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 475,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 3,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 223,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 146,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 130,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 471,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 325,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 450,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 320,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 135,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 5,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 129,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 133,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 466,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 470,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 322,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 467,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 66,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 151,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 407,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 215,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 406,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 402,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 150,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 211,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 210,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 147,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 73,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 65,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 463,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 390,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 449,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 384,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 71,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 6,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 70,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 457,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 461,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 385,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 459,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 79,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 335,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 207,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 333,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 329,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 77,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 203,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 201,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 75,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 455,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 448,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 451,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 453,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 454,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 7,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 199,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 327,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 61,
+      "shared_signature": 391,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 0,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 292,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 438,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 511,
+      "outer_signatures": 2,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 510,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 436,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 288,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 420,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 256,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 502,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 308,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 32,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 446,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 372,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 509,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 428,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 365,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 364,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 356,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 493,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 300,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 381,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 508,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 484,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 500,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 492,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 316,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 444,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 380,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 242,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 16,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 160,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 507,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 280,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 233,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 8,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 96,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 480,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 224,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 410,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 128,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 272,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 345,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 64,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 264,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 312,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 219,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 216,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 192,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 475,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 24,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 251,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 146,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 144,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 506,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 360,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 464,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 320,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 184,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 40,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 136,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 168,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 466,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 498,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 336,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 474,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 80,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 186,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 442,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 250,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 434,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 402,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 178,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 218,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 210,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 154,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 73,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 72,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 505,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 432,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 456,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 384,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 120,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 48,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 112,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 457,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 489,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 392,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 473,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 121,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 377,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 249,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 361,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 329,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 105,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 217,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 201,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 89,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 504,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 448,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 472,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 488,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 496,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 56,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 248,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 376,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 62,
+      "shared_signature": 440,
+      "outer_signatures": 3,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 0,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 292,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 438,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 511,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 502,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 420,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 256,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 446,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 308,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 32,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 439,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 294,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 4,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 436,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 288,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 510,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 422,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 260,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 503,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 310,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 36,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 447,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 367,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 293,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 366,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 437,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 494,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 358,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 382,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 302,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 381,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 300,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 373,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 430,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 501,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 372,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 375,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 309,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 356,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 374,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 493,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 429,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 509,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 495,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 445,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 428,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 431,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 421,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 383,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 365,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 364,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 357,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 301,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 484,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 316,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 295,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 508,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 487,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 500,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 486,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 492,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 485,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 319,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 444,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 318,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 380,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 317,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 423,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 311,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 359,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 303,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 150,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 2,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 223,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 3,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 222,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 148,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 291,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 132,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 478,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 258,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 214,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 20,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 254,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 34,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 158,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 84,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 477,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 257,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 140,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 253,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 33,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 77,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 1,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 221,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 76,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 68,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 205,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 12,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 93,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 220,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 452,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 468,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 196,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 460,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 476,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 60,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 188,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 28,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 124,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 252,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 178,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 16,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 251,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 24,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 243,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 162,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 284,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 160,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 499,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 272,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 242,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 247,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 179,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 98,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 491,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 264,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 161,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 239,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 105,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 8,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 235,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 97,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 96,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 233,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 107,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 227,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 480,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 482,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 224,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 481,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 483,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 39,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 167,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 35,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 103,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 231,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 210,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 246,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 18,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 128,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 164,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 475,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 283,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 507,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 479,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 201,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 237,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 9,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 64,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 100,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 448,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 192,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 228,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 402,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 411,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 274,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 443,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 410,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 415,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 403,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 266,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 379,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 273,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 351,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 329,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 347,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 265,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 345,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 331,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 312,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 314,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 280,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 313,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 315,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 263,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 279,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 259,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 271,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 287,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 154,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 414,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 130,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 276,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 255,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 89,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 349,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 65,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 268,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 56,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 147,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 435,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 144,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 290,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 75,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 363,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 72,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 289,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 7,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 219,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 216,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 195,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 27,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 146,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 466,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 320,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 186,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 40,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 151,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 5,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 506,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 360,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 471,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 325,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 464,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 450,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 191,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 45,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 184,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 58,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 135,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 23,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 145,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 149,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 362,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 465,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 469,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 129,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 133,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 185,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 189,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 17,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 21,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 138,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 170,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 341,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 458,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 490,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 136,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 168,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 143,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 175,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 10,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 42,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 137,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 173,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 338,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 498,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 470,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 80,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 66,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 474,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 467,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 82,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 122,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 378,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 336,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 87,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 343,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 322,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 81,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 442,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 190,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 250,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 187,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 74,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 407,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 183,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 215,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 159,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 434,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 406,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 182,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 218,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 211,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 155,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 73,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 457,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 384,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 121,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 48,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 79,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 6,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 505,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 432,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 463,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 390,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 456,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 449,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 127,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 54,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 120,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 57,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 71,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 15,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 78,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 433,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 462,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 70,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 126,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 14,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 113,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 398,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 497,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 112,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 119,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 49,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 118,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 393,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 489,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 461,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 473,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 459,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 441,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 392,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 399,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 385,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 377,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 125,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 249,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 123,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 335,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 111,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 207,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 95,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 361,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 333,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 109,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 217,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 203,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 91,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 504,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 455,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 472,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 451,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 488,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 453,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 496,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 454,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 63,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 248,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 59,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 376,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 61,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 440,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 62,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 199,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 31,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 327,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 47,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 391,
+      "outer_signatures": 1,
+      "found": false
+    },
+    {
+      "subset": 63,
+      "shared_signature": 55,
+      "outer_signatures": 1,
+      "found": false
+    }
+  ],
+  "seconds": 0.1175100760000305,
+  "scope": "All binary AND/OR circuits using all six input wires and at most six gates, after pruning and constant/unary elimination. At most one wire has fanout two; its cone and remaining duplicated-leaf formula are enumerated exactly."
+}

@@ -1,0 +1,5 @@
+{
+  "status": "no_witness_returned",
+  "reason": "bounded synthesis returned unsat: no witness in this encoding",
+  "seconds": 1.649019912999961
+}

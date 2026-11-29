@@ -1,0 +1,7 @@
+{
+  "verdict": "No <=6-gate circuit for the P6 promise; original54303 therefore needs >=11 by four restriction savings; explicit11 witness checked on all24 inputs. Mathematical/computational audit only, not Lean-checked.",
+  "case_count": 1653,
+  "all_case_counts_match_independent_enumerator": true,
+  "upper11_scalar_cases": 24,
+  "seconds": 0.14856802700001026
+}

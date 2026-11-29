@@ -1,0 +1,37 @@
+{
+ "updated_at": "2026-11-29T00:44:09.757Z",
+ "gaps": [
+  {
+   "id": "L-meta-4123",
+   "title": "A step toward: Cubic piece, cycles at least 7, edge function plus OR-variables: a vertex whose deletion lowers fan-in-two AND/OR/NOT size by at least 4 (step 3 of 3)",
+   "statement": "∀ (x1 x2 : ℕ) (x3 x4 : SimpleGraph (Fin x1)) (x5 : Fin x1) (x6 : (Fin x1 → Bool) → Bool), (∀ (x7 : Fin x1), (x3.neighborSet x7).ncard = (0 : ℕ) ∨ (x3.neighborSet x7).ncard = (3 : ℕ)) → (x3.neighborSet x5).ncard = (3 : ℕ) → (∀ (x9 : Fin x1) (x10 : x3.Walk x9 x9), x10.IsCycle → (7 : ℕ) ≤ x10.length) → x4 = x3.deleteEdges (x3.incidenceSet x5) → (∀ (x11 : Fin x1 → Bool), x6 x11 = Bool.true ↔ ∃ (x12 : Fin x1) (x13 : Fin x1), x4.Adj x12 x13 ∧ x11 x12 = Bool.true ∧ x11 x13 = Bool.true) → PEqualNP.MetaComplexity.HasCircuitSize x1 x6 x2 → ∃ (x13 : Fin (x2 + (1 : ℕ)) → Fin x1 → Fin x1 → Prop) (x14 : Fin (x2 + (1 : ℕ)) → Fin x1 → Fin x1 → Prop) (x15 : Fin (x2 + (1 : ℕ)) → Fin x1), ∀ (x16 x17 x18 x19 : Fin x1), x4.Adj x16 x17 → x18 = x19 ∨ x4.Adj x18 x19 → (∃! x22 : Fin (x2 + (1 : ℕ)), x13 x22 x16 x17 ∧ x14 x22 x18 x19) ∧ ∀ (x22 : Fin (x2 + (1 : ℕ))), x13 x22 x16 x17 → x14 x22 x18 x19 → (x15 x22 = x16 ∨ x15 x22 = x17) ∧ ¬((x4.Adj x18 (x15 x22) ∨ x4.Adj x19 (x15 x22)) ∧ x15 x22 ≠ x18 ∧ x15 x22 ≠ x19)",
+   "file": "lean/PEqualNP/Outside/L_meta_4123.lean",
+   "module": "PEqualNP.Outside.L_meta_4123",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "unlocks": "With its 2 sibling(s) it proves a posted step.",
+   "context": "A hypothesis of a checked reduction, as Lean printed it.",
+   "dead": [],
+   "weight": 40,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 3,
+   "reductions": true,
+   "takes_cuts": false,
+   "reductions_live": 3,
+   "sketch": "Step 3 of 3 of a checked cut of L-meta-2638. Its sibling steps: L-meta-4119, L-meta-4121. Together they give the parent; the parent's own sketch: Step 2 of 2 of a checked cut of L-meta-2084. Its sibling steps: L-meta-2636. Together they give the parent; the parent's own sketch: none recorded..",
+   "pr_open": 0,
+   "pr_numbers": [],
+   "unlocks_ids": [
+    "L-meta-2638"
+   ],
+   "level": "solid",
+   "held_now": false,
+   "holders_now": 0,
+   "offerable_now": true
+  }
+ ],
+ "checked": [],
+ "withdrawn": {}
+}

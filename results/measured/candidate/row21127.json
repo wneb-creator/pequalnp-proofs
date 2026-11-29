@@ -1,0 +1,32 @@
+{
+ "updated_at": "2026-11-29T00:44:09.757Z",
+ "gaps": [
+  {
+   "id": "L-meta-21127",
+   "title": "One-a-side promise: the 4 by 5 bipartite graph with mask 36247 has a fan-in-two AND/OR circuit of at most 10 gates",
+   "statement": "PEqualNP.Represents.RepSizeAtMost (fun (u : Fin 4) (v : Fin 5) => (36247 : ℕ).testBit (5 * u.val + v.val)) 10",
+   "file": "lean/PEqualNP/Outside/L_meta_21127.lean",
+   "module": "PEqualNP.Outside.L_meta_21127",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "weight": 1,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 0,
+   "reserved": true,
+   "takes_cuts": false,
+   "faithful_by_template": {
+    "template": "rect45b-andor-search",
+    "hash": "981756a792357b108cc9dceea09166c18ea63dfaa8a969a6e05f2650f8471dc0"
+   },
+   "pr_open": 0,
+   "pr_numbers": [],
+   "posted_at": "2026-11-26T15:30:38.835Z"
+  }
+ ],
+ "checked": [],
+ "withdrawn": {
+  "L-meta-21127": "a search question our own one-second search settles; off general offer, a numbered opposite follows where the cap is excluded"
+ }
+}

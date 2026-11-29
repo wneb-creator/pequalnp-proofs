@@ -1,0 +1,37 @@
+{
+ "updated_at": "2026-11-29T00:44:09.757Z",
+ "gaps": [
+  {
+   "id": "L-meta-19043",
+   "title": "The 4 by 4 bipartite graph with mask 5805 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 9 gates",
+   "statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C ∧ C.size ≤ 9 ∧ PEqualNP.Represents.Represents (fun u v : Fin 4 => (5805 : ℕ).testBit (4 * u.val + v.val)) C",
+   "file": "lean/PEqualNP/Outside/L_meta_19043.lean",
+   "module": "PEqualNP.Outside.L_meta_19043",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "unlocks": "A witness prices the gate saving from negation on mask 5805. Compare its shared and negated wires with the checked AND/OR minimum for the same graph.",
+   "context": null,
+   "dead": [],
+   "weight": 110,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 0,
+   "find": true,
+   "takes_cuts": false,
+   "faithful_by_template": {
+    "template": "not44-find",
+    "hash": "3653ed558530cbdbcc2b85eb911ac24738167c661250cd020fc8f7e07de3c194"
+   },
+   "sketch": "Encode the 16 promised input pairs as wire truth tables. Start with the 4 row masks and 4 column masks. For each of at most 9 gates choose earlier wires and AND, OR or NOT. Order binary operands to remove duplicates. Match every output bit to mask 5805. Among circuits of this size at least one NOT is needed by the checked AND/OR floor. Return a gate list and replay all 16 output bits.",
+   "pr_open": 0,
+   "pr_numbers": [],
+   "held_now": true,
+   "holders_now": 1,
+   "offerable_now": false,
+   "posted_at": "2026-11-26T07:55:47.654Z"
+  }
+ ],
+ "checked": [],
+ "withdrawn": {}
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/workspace/pequalnp-proofs/tools/bin/lake",
+    "build",
+    "+PEqualNP.Defs",
+    "checklemma"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "started_unix_s": 1795913314.8516448,
+  "started_monotonic_s": 506.294278422,
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_s": 119.643,
+  "gnu_time_max_rss_kib": 2996348,
+  "sampled_tree_peak_kib": 3858144,
+  "sampled_lean_hwm_kib": 2957956,
+  "files": {
+    "stdout": "/tmp/oec/pnp-measured-fit/preparation.stdout",
+    "stderr": "/tmp/oec/pnp-measured-fit/preparation.stderr",
+    "time": "/tmp/oec/pnp-measured-fit/preparation.time.txt",
+    "samples": "/tmp/oec/pnp-measured-fit/preparation.rss.csv",
+    "result": "/tmp/oec/pnp-measured-fit/preparation.json"
+  }
+}

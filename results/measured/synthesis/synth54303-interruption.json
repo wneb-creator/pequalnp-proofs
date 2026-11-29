@@ -1,0 +1,11 @@
+{
+  "gap": "L-meta-54303",
+  "n": 4,
+  "m": 6,
+  "mask": 815612,
+  "budget": 10,
+  "search_status": "interrupted_after_independent_obstruction",
+  "reason": "Parent requested clean stop after independent complete enumeration excluded the posted10-gate bound. This interrupted Z3 search is not an UNSAT certificate.",
+  "elapsed_seconds_at_interrupt": 325.37837862968445,
+  "witness_found": false
+}

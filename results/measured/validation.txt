@@ -1,0 +1,43 @@
+Measured-fit validation
+KIT-MESSAGE-ID msg-9cca6dc5bdf6412058ae1d4d acknowledged.
+Base: 902dcb7f9a3c9ca53ae1e1dc6a424a8f82557473 (fetched upstream main).
+Branch: pnp/measured-fit. Publication target: fork origin only.
+
+No qualifying newly leased proof. No PR will be opened for research artifacts.
+L-meta-48117 was returned by the warmup request and immediately released as other.
+L-meta-19056 exact lease request refused: paused_dead.
+L-meta-54303 exact lease request refused: unrelated PR 64941 waiting for review.
+L-meta-54303 posted bound 10 is false by independently audited mathematical/finite
+argument: minimum 11. This is not a Lean-checker verdict. It meets the brief's
+false-statement exception to the minimum 90-minute working time.
+
+Pinned Lean 4.36.0 recovered; lake exe cache get completed before project builds.
+lake --no-build build +Mathlib succeeded; Mathlib mathematics not built from source.
+Defs/checklemma preparation exited 0.
+Control L-meta-53581 (already merged), requested minimal-import transform:
+  direct Lean: exit 0, 3,081,224 KiB peak RSS, GNU time wall 6.30 s.
+  real node checker: ACCEPTED (check), exit 0, 12,735,808 KiB peak RSS,
+  GNU time wall 59.29 s (monitor elapsed 59.556 s).
+  Standard theorem axioms: propext, Quot.sound.
+  Fails approximately 5.5 GiB fit threshold; no 6.5 GiB cgroup-cap claim.
+GNU Time 1.9 used from scratch because /usr/bin/time is unavailable.
+Container cgroup peak was preexisting/mixed and cannot be assigned to the checker.
+Measured Lean file restored byte-for-byte; no Lean/definition/checker/config diff.
+
+Independent P6 enumerators reproduced all 1,653 cases after portable-path changes.
+Matching 11-gate witness independently checked on all 24 promise inputs.
+Original ten-variable formula enumeration also completed with no witness.
+Interrupted ten-gate Z3 search is explicitly not an UNSAT result.
+All diagnostic stdout and stderr retained; candidate and control clearly separated.
+Credential-pattern scan of deliverables: 0 matches (values never printed).
+Initial staged whitespace check flagged only CSV CRLF endings.
+CSV endings normalized to LF; all rows/cells independently verified unchanged.
+Final staged diff whitespace check must pass before commit.
+Final independent review: PASS for report-only publication; see review.md.
+Requested path and stale-snapshot corrections applied before commit.
+Publication policy: commit and push these research artifacts only to
+origin/pnp/measured-fit. No upstream PR; the final response records push outcome.
+Ride-along refactor: none.
+
+Sub-agents: 3 (candidate audit; checker/red-team review; environment and synthesis).
+TIMING total=17.65 subagents=3

@@ -1,0 +1,36 @@
+{
+ "updated_at": "2026-11-29T00:44:09.757Z",
+ "gaps": [
+  {
+   "id": "L-meta-17729",
+   "title": "A step toward: Search: a fan-in-two AND/OR circuit with at most 21 gates for the edge function of an 11-vertex graph with no 4-cycle, 16 edges and cover number 7 (step 3 of 3)",
+   "statement": "∃ (x1 : PEqualNP.CircuitLowerBounds.Circuit) (x2 : List (ℕ × ℕ)) (x3 : Finset (Fin (11 : ℕ))),   have x4 : List ℕ := [(513 : ℕ), (1025 : ℕ), (18 : ℕ), (258 : ℕ), (36 : ℕ), (1028 : ℕ), (72 : ℕ), (136 : ℕ), (272 : ℕ), (1040 : ℕ), (288 : ℕ), (544 : ℕ), (192 : ℕ), (1088 : ℕ), (640 : ℕ), (768 : ℕ)];   have x5 : List ℕ := [(15 : ℕ), (29 : ℕ), (43 : ℕ), (57 : ℕ), (71 : ℕ), (85 : ℕ), (99 : ℕ), (113 : ℕ), (135 : ℕ), (149 : ℕ), (163 : ℕ), (177 : ℕ), (269 : ℕ), (325 : ℕ), (389 : ℕ), (526 : ℕ), (540 : ℕ), (582 : ℕ), (596 : ℕ), (1066 : ℕ), (1186 : ℕ), (1288 : ℕ), (1408 : ℕ), (1546 : ℕ)];   have x6 : ℕ → ℕ → Bool := fun (x6 x7 : ℕ) => PEqualNP.BlindGate.wireValue x1 (11 : ℕ) (fun (x8 : Fin (11 : ℕ)) => x6.testBit ↑x8) x7;   have x7 : ℕ → Bool := fun (x7 : ℕ) => x2.any fun (x8 : ℕ × ℕ) => x6 x7 x8.1 && x6 x7 x8.2;   have x8 : List ℕ := List.filter (fun (x8 : ℕ) => !x7 x8) x4;   PEqualNP.TopForm.IsAO2 (11 : ℕ) x1 ∧ x2 ≠ [] ∧ (3 : ℕ) ≤ PEqualNP.ReadTwo.nAnd x1 ∧ x1.size + (2 : ℕ) * x2.length + x8.length + x3.card ≤ (22 : ℕ) ∧ (∀ x9 ∈ x8, ∃ x11 ∈ x3, x9.testBit ↑x11 = Bool.true) ∧ (∀ x9 ∈ x2, x9.1 < (11 : ℕ) + x1.size ∧ x9.2 < (11 : ℕ) + x1.size ∧ ((11 : ℕ) ≤ x9.1 ∨ (11 : ℕ) ≤ x9.2)) ∧ (∀ x9 < x1.size, (x4.any fun (x11 : ℕ) => x6 x11 ((11 : ℕ) + x9)) = Bool.true ∧ (x5.any fun (x11 : ℕ) => x6 x11 ((11 : ℕ) + x9)) = Bool.true) ∧ (∀ x9 < x1.size, PEqualNP.ReadTwo.isAnd x1 x9 → ∃ x12 ∈ x2, ∃ x13 ∈ [x12.1, x12.2], x13 = (11 : ℕ) + x9 ∨ (11 : ℕ) ≤ x13 ∧ PEqualNP.EdgeOwnership.InCone (11 : ℕ) x1 x9 (x13 - (11 : ℕ))) ∧ ∀ x9 ∈ x5, x7 x9 = Bool.false",
+   "file": "lean/PEqualNP/Outside/L_meta_17729.lean",
+   "module": "PEqualNP.Outside.L_meta_17729",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "unlocks": "With its 2 sibling(s) it proves a posted step.",
+   "context": "A hypothesis of a checked reduction, as Lean printed it.",
+   "dead": [],
+   "weight": 40,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 3,
+   "reductions": true,
+   "takes_cuts": false,
+   "sketch": "Step 3 of 3 of a checked cut of L-meta-8174. Its sibling steps: L-meta-17725, L-meta-17727. Together they give the parent; the parent's own sketch: Step 2 of 2 of a checked cut of L-meta-6796. Its sibling steps: L-meta-8172. Together they give the parent; the parent's own sketch: Step 2 of 2 of a checked cut of L-meta-1342. Its sibling steps: L-meta-6794. Together they give the parent; the parent's own sketch: no proof is expected here: propose a cut: by first gates up to symmetry, by a structural invariant, by cases. a search for a top-form AND/OR circuit of at most 21 gates for this 11-verte",
+   "pr_open": 0,
+   "pr_numbers": [],
+   "unlocks_ids": [
+    "L-meta-8174"
+   ],
+   "level": "hard",
+   "held_now": false,
+   "holders_now": 0,
+   "offerable_now": true
+  }
+ ],
+ "checked": [],
+ "withdrawn": {}
+}

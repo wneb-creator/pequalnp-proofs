@@ -1,0 +1,24 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "PEqualNP/Outside/L_meta_53581.lean"
+  ],
+  "cwd": "/workspace/pequalnp-proofs/lean",
+  "started_unix_s": 1795913512.1241097,
+  "started_monotonic_s": 703.566742911,
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_s": 6.374,
+  "gnu_time_max_rss_kib": 3081224,
+  "sampled_tree_peak_kib": 3926152,
+  "sampled_lean_hwm_kib": 3078888,
+  "files": {
+    "stdout": "/tmp/oec/pnp-measured-fit/control/direct-lean.stdout",
+    "stderr": "/tmp/oec/pnp-measured-fit/control/direct-lean.stderr",
+    "time": "/tmp/oec/pnp-measured-fit/control/direct-lean.time.txt",
+    "samples": "/tmp/oec/pnp-measured-fit/control/direct-lean.rss.csv",
+    "result": "/tmp/oec/pnp-measured-fit/control/direct-lean.json"
+  }
+}

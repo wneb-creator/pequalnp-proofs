@@ -1,0 +1,35 @@
+{
+ "updated_at": "2026-11-29T00:44:09.757Z",
+ "gaps": [
+  {
+   "id": "L-meta-19527",
+   "title": "The 5 by 5 bipartite graph with mask 3187468 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+   "statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C ∧ C.size ≤ 10 ∧ PEqualNP.Represents.Represents (fun u v : Fin 5 => (3187468 : ℕ).testBit (5 * u.val + v.val)) C",
+   "file": "lean/PEqualNP/Outside/L_meta_19527.lean",
+   "module": "PEqualNP.Outside.L_meta_19527",
+   "imports": [
+    "PEqualNP.Defs"
+   ],
+   "unlocks": "Whether a NOT gate pays under a checked AND/OR floor of 11 on a side-5 graph with no twin class and no single line to negate; a yes would be a kind of saving we have not seen.",
+   "dead": [],
+   "weight": 100,
+   "parallel": 1,
+   "lane": "main",
+   "depth": 0,
+   "takes_cuts": false,
+   "faithful_by_template": {
+    "template": "n55c-notwin",
+    "hash": "987accca6eaaec2e9ceb1a6e7e0a2a9a4a5c27bb408635ce8912867f74cfb76c"
+   },
+   "sketch": "We hold no circuit of 10 gates; this is a search. We see no class of equal rows or columns here and no single line whose negation would pay; a yes would be a kind of saving we have not seen. Give a gate list of AND, OR and NOT gates of fan-in two, at most 10 gates, judged by evaluation on the 25 promise inputs. The graph needs at least 11 AND/OR gates by a checked floor row (search 'mask 3187468'). An exhausted search is a report, not a proof.",
+   "pr_open": 0,
+   "pr_numbers": [],
+   "held_now": true,
+   "holders_now": 1,
+   "offerable_now": false,
+   "posted_at": "2026-11-26T12:49:04.233Z"
+  }
+ ],
+ "checked": [],
+ "withdrawn": {}
+}

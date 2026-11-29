@@ -1,0 +1,10 @@
+{
+  "version": "time (GNU Time) 1.9\nCopyright (C) 2018 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n\nWritten by David Keppel, David MacKenzie, and Assaf Gordon.",
+  "binary": "/tmp/oec/pnp-measured-fit/provision/time-dist/time",
+  "binary_sha256": "4b80e07690538e97ed452d730fb9e6e0ed891fc7e7bbc66c021b21dc9b0c054c",
+  "upstream_git_commit": "d0a4b03f564a282da1efa981dc806b47c94871a2",
+  "source_distribution_git_commit": "f0a3d312fe5273b12a1fcc232db3fcb50783151b",
+  "smoke_resource_ru_maxrss_kib": 71808,
+  "smoke_gnu_time_maxrss_kib": 71808,
+  "negative_exit_status": 1
+}

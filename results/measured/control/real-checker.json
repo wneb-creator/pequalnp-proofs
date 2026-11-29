@@ -1,0 +1,25 @@
+{
+  "command": [
+    "node",
+    "tools/check-lean.mjs",
+    "lean/PEqualNP/Outside/L_meta_53581.lean",
+    "/tmp/oec/pnp-measured-fit/control/statement.txt",
+    "check"
+  ],
+  "cwd": "/workspace/pequalnp-proofs",
+  "started_unix_s": 1795913524.795024,
+  "started_monotonic_s": 716.237657727,
+  "returncode": 0,
+  "stopped": null,
+  "elapsed_s": 59.556,
+  "gnu_time_max_rss_kib": 12735808,
+  "sampled_tree_peak_kib": 13602492,
+  "sampled_lean_hwm_kib": 12735808,
+  "files": {
+    "stdout": "/tmp/oec/pnp-measured-fit/control/real-checker.stdout",
+    "stderr": "/tmp/oec/pnp-measured-fit/control/real-checker.stderr",
+    "time": "/tmp/oec/pnp-measured-fit/control/real-checker.time.txt",
+    "samples": "/tmp/oec/pnp-measured-fit/control/real-checker.rss.csv",
+    "result": "/tmp/oec/pnp-measured-fit/control/real-checker.json"
+  }
+}

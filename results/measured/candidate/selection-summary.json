@@ -1,0 +1,16 @@
+{
+  "snapshot_updated_at": "2026-11-29T00:41:23.465Z",
+  "board_sha256": "7a4204e6db45554cc5ccdd5f54d95fce7785231f6b2d0706ba5753650b42b74a",
+  "prior_compact_rows": 342,
+  "current_offerable_prior_compact": 0,
+  "prior_current_reason_counts": {
+    "not_on_board": 334,
+    "reserved": 1,
+    "twin_primary_open": 6,
+    "pr_open": 1
+  },
+  "offerable_positive_warmups": 0,
+  "selected_gap": null,
+  "proof_or_checker_run": false,
+  "verification": "UNVERIFIED as independent page-published figures; computed from the actual read-only public JSON saved beside this report."
+}
